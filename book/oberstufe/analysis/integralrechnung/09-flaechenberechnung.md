@@ -42,7 +42,7 @@ $$$
 
 ![Fläche A](/assets/oberstufe/analysis/integralrechnung/FlaecheA.png)
 
-::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons widht="800"}
+::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons width="800" id="5394cb2acf584f5b5b62deebce514218763a7781ac60485369fbcc26794ea789"}
 
 ### Aufgabe B
 
@@ -54,7 +54,7 @@ $$$
 
 ![Fläche B](/assets/oberstufe/analysis/integralrechnung/FlaecheB.png)
 
-::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons widht="800"}
+::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons width="800" id="5394cb2acf584f5b5b62deebce514218763a7781ac60485369fbcc26794ea789-2"}
 
 ### Aufgabe C
 
@@ -66,7 +66,7 @@ $$$
 
 ![Fläche C](/assets/oberstufe/analysis/integralrechnung/FlaecheC.png)
 
-::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons widht="800"}
+::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons width="800" id="5394cb2acf584f5b5b62deebce514218763a7781ac60485369fbcc26794ea789-3"}
 
 ### Aufgabe D
 
@@ -78,7 +78,7 @@ $$$
 
 ![Fläche D](/assets/oberstufe/analysis/integralrechnung/FlaecheD.png)
 
-::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons widht="800"}
+::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons width="800" id="5394cb2acf584f5b5b62deebce514218763a7781ac60485369fbcc26794ea789-4"}
 
 ### Aufgabe E
 
@@ -90,4 +90,4 @@ $$$
 
 ![Fläche E](/assets/oberstufe/analysis/integralrechnung/FlaecheE.png)
 
-::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons widht="800"}
+::geogebra{showToolBar showAlgebraInput algebraInputPosition="bottom" enableUndoRedo showMenuBar enableFileFeatures showZoomButtons width="800" id="5394cb2acf584f5b5b62deebce514218763a7781ac60485369fbcc26794ea789-5"}

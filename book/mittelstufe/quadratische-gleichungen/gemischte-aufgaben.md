@@ -50,3 +50,5 @@ Runde auf zwei Nachkommastellen.
     - $x_1$: {t{NV}}, $x_2$: {t{NV}}
 - $f(x) = 2x^2 + 3x - 2$
     - $x_1$: {z{0,5}}, $x_2$: {z{-2}}
+
+:::

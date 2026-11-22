@@ -60,3 +60,4 @@ board.create('functiongraph', [g], {
     strokeWidth: 2
 });
 ```
+:::

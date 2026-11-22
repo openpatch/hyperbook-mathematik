@@ -49,3 +49,4 @@ $$ P_{K}(\overline{U}) = \frac{P(K \cap \overline{U})}{P(K)} $$
 
 In der Vierfeldertafel findest du die Werte für $ P(K \cap \overline{U}) $ und $ P(K) $.
 :::
+::::

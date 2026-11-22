@@ -16,7 +16,7 @@ lang: de
 Starte mit der Grundaufgabe "Tischebene". Danach kannst du frei wählen, welche Aufgaben du bearbeiten möchtest.
 :::
 
-::excalidraw{src="pinball.excalidraw" aspectRatio="16/9" autoZoom=true center=true edit=false}
+::excalidraw{src="pinball.excalidraw" aspectRatio="16/9" autoZoom=true edit=false id="4583746237afd19fa3bbfc8c73b5b11ffa71fdd56b5959ac4556c16ea5bd0490"}
 
 - Basisaufgabe: [Tischebene](pinball3d-a)
 - Aufgabe: [Soundcheck](pinball3d-b)
