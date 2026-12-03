@@ -31,7 +31,7 @@ Mit der Zahl $5$: $5 \cdot 3 + 20 - 25 =$ {z{10}}
 
 Mit der Zahl $8$: Ergebnis {z{16}}
 
-Mit der Zahl $x$ lautet der Term $x \cdot (x - 2) + 4x - x^2$. Vereinfacht ergibt er {z{2}} $x$.
+Mit der Zahl $x$ lautet der Term $x \cdot (x - 2) + 4x - x^2$. Vereinfacht ergibt er {m{\placeholder{2} x}}.
 
 So findest du die gedachte Zahl: Du musst das Ergebnis {A{verdoppeln|!halbieren|um 2 verkleinern}}.
 

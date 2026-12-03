@@ -42,10 +42,10 @@ Zusammen: $x^2 + 3x + 3x + 9 = x^2 + 6x + 9$
 
 | $\cdot$ | $x$ | $-3$ |
 | :---: | :---: | :---: |
-| $x$ | $x^2$ | {z{-3}} $x$ |
-| $-3$ | {z{-3}} $x$ | {z{9}} |
+| $x$ | $x^2$ | {m{\placeholder{-3} x}} |
+| $-3$ | {m{\placeholder{-3} x}} | {m{\placeholder{9}}} |
 
-Zusammen: $(x - 3)^2 = x^2$ $+$ ( {z{-6}} ) $x$ $+$ {z{9}}
+Zusammen: {m{(x - 3)^2 = x^2 + ( \placeholder{-6} ) x + \placeholder{9}}}
 
 Das letzte Glied ist positiv, weil {A{!minus mal minus plus ergibt|man die Zahl nur abschreibt|3 positiv ist}}.
 
@@ -96,10 +96,10 @@ Genauso geht es allgemein: $(a - b)^2 = a^2 - ab - ab + b^2$.
 
 | $\cdot$ | $x$ | $-3$ |
 | :---: | :---: | :---: |
-| $x$ | $x^2$ | {z{-3}} $x$ |
-| $+3$ | {z{3}} $x$ | {z{-9}} |
+| $x$ | $x^2$ | {m{\placeholder{-3} x}} |
+| $+3$ | {m{\placeholder{3} x}} | {m{\placeholder{-9}}} |
 
-Die beiden gemischten Glieder ergeben zusammen {z{0}} $x$. Sie heben sich auf.
+Die beiden gemischten Glieder ergeben zusammen {m{\placeholder{0} x}}. Sie heben sich auf.
 
 Übrig bleibt: $(x + 3)(x - 3) = x^2$ $-$ {z{9}}
 
@@ -179,8 +179,8 @@ $$
 
 | | |
 | --- | --- |
-| $(x + 2)^2 = x^2 +$ {z{4}} $x +$ {z{4}} | $(x + 8)^2 = x^2 +$ {z{16}} $x +$ {z{64}} |
-| $(y + 1)^2 = y^2 +$ {z{2}} $y +$ {z{1}} | $(a + 0{,}5)^2 = a^2 +$ {z{1}} $a +$ {z{0,25}} |
+| {m{(x + 2)^2 = x^2 + \placeholder{4} x + \placeholder{4}}} | {m{(x + 8)^2 = x^2 + \placeholder{16} x + \placeholder{64}}} |
+| {m{(y + 1)^2 = y^2 + \placeholder{2} y + \placeholder{1}}} | $(a + 0{,}5)^2 = a^2 +$ {z{1}} $a +$ {z{0,25}} |
 
 :::
 
@@ -192,8 +192,8 @@ $$
 
 | | |
 | --- | --- |
-| $(x - 4)^2 = x^2 -$ {z{8}} $x +$ {z{16}} | $(x - 9)^2 = x^2 -$ {z{18}} $x +$ {z{81}} |
-| $(z - 1)^2 = z^2 -$ {z{2}} $z +$ {z{1}} | $(b - 1{,}5)^2 = b^2 -$ {z{3}} $b +$ {z{2,25}} |
+| {m{(x - 4)^2 = x^2 - \placeholder{8} x + \placeholder{16}}} | {m{(x - 9)^2 = x^2 - \placeholder{18} x + \placeholder{81}}} |
+| {m{(z - 1)^2 = z^2 - \placeholder{2} z + \placeholder{1}}} | $(b - 1{,}5)^2 = b^2 -$ {z{3}} $b +$ {z{2,25}} |
 
 :::
 
@@ -206,7 +206,7 @@ $$
 | | |
 | --- | --- |
 | $(x + 4)(x - 4) = x^2 -$ {z{16}} | $(y + 11)(y - 11) = y^2 -$ {z{121}} |
-| $(a - 0{,}3)(a + 0{,}3) = a^2 -$ {z{0,09}} | $(2x + 3)(2x - 3) =$ {z{4}} $x^2 -$ {z{9}} |
+| $(a - 0{,}3)(a + 0{,}3) = a^2 -$ {z{0,09}} | {m{(2x + 3)(2x - 3) = \placeholder{4} x^2 - \placeholder{9}}} |
 
 :::
 
@@ -218,9 +218,9 @@ $$
 
 | |
 | --- |
-| $(3x + 2)^2 =$ {z{9}} $x^2 +$ {z{12}} $x +$ {z{4}} |
-| $(5a - 1)^2 =$ {z{25}} $a^2 -$ {z{10}} $a +$ {z{1}} |
-| $(x + 2y)^2 = x^2 +$ {z{4}} $xy +$ {z{4}} $y^2$ |
+| {m{(3x + 2)^2 = \placeholder{9} x^2 + \placeholder{12} x + \placeholder{4}}} |
+| {m{(5a - 1)^2 = \placeholder{25} a^2 - \placeholder{10} a + \placeholder{1}}} |
+| {m{(x + 2y)^2 = x^2 + \placeholder{4} xy + \placeholder{4} y^2}} |
 
 {b{Denk dir eine Klammer um 3x, 5a und 2y: (3x)² = 9x², 2 · 3x · 2 = 12x usw.}}
 

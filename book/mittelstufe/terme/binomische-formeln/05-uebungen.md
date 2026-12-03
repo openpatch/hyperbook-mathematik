@@ -48,11 +48,11 @@ Lena hat ihre Hausaufgaben gemacht. Prüfe jede Rechnung. Ist sie falsch, verbes
 
 | Lenas Rechnung | Prüfung | Verbesserung |
 | --- | --- | --- |
-| $(x + 6)^2 = x^2 + 36$ | {A{richtig|!falsch}} | $x^2 +$ {z{12}} $x + 36$ |
+| $(x + 6)^2 = x^2 + 36$ | {A{richtig|!falsch}} | {m{x^2 + \placeholder{12} x + 36}} |
 | $(x - 2)^2 = x^2 - 4x - 4$ | {A{richtig|!falsch}} | $x^2 - 4x +$ {z{4}} |
-| $(3x + 1)^2 = 3x^2 + 6x + 1$ | {A{richtig|!falsch}} | {z{9}} $x^2 + 6x + 1$ |
+| $(3x + 1)^2 = 3x^2 + 6x + 1$ | {A{richtig|!falsch}} | {m{\placeholder{9} x^2 + 6x + 1}} |
 | $(x + 5)(x - 5) = x^2 - 25$ | {A{!richtig|falsch}} | – |
-| $(a - b)^2 = a^2 - b^2$ | {A{richtig|!falsch}} | $a^2 -$ {z{2}} $ab + b^2$ |
+| $(a - b)^2 = a^2 - b^2$ | {A{richtig|!falsch}} | {m{a^2 - \placeholder{2} ab + b^2}} |
 
 {b{Typische Fehler: Mittelglied vergessen, (−2)² = +4 statt −4, und die Zahl vor dem x nicht mit quadriert.}}
 
@@ -68,10 +68,10 @@ Multipliziere zuerst aus. Fasse dann zusammen. Achte auf das Minus vor einer Kla
 
 :::multievent
 
-- $(x + 2)^2 - (x - 2)^2 =$ {z{8}} $x$
-- $(x + 3)^2 + (x + 3)(x - 3) =$ {z{2}} $x^2 +$ {z{6}} $x$
-- $(a - 1)^2 - a^2 =$ {z{-2}} $a +$ {z{1}}
-- $2 \cdot (x + 1)^2 =$ {z{2}} $x^2 +$ {z{4}} $x +$ {z{2}}
+- {m{(x + 2)^2 - (x - 2)^2 = \placeholder{8} x}}
+- {m{(x + 3)^2 + (x + 3)(x - 3) = \placeholder{2} x^2 + \placeholder{6} x}}
+- {m{(a - 1)^2 - a^2 = \placeholder{-2} a + \placeholder{1}}}
+- {m{2 \cdot (x + 1)^2 = \placeholder{2} x^2 + \placeholder{4} x + \placeholder{2}}}
 
 {b{Beispiel: (x + 2)² − (x − 2)² = x² + 4x + 4 − (x² − 4x + 4) = x² + 4x + 4 − x² + 4x − 4 = 8x}}
 
@@ -103,9 +103,9 @@ Ein Quadrat hat die Seitenlänge $x$ cm. Jede Seite wird um $3$ cm länger.
 
 :::multievent
 
-Neue Fläche: $(x + 3)^2 = x^2 +$ {z{6}} $x +$ {z{9}}
+Neue Fläche: {m{(x + 3)^2 = x^2 + \placeholder{6} x + \placeholder{9}}}
 
-Die Fläche wächst also um {z{6}} $x +$ {z{9}} cm².
+Die Fläche wächst also um {m{\placeholder{6} x + \placeholder{9}}} cm².
 
 Für $x = 10$ cm wächst die Fläche um {z{69}} cm².
 

@@ -120,7 +120,7 @@ Ein Grundstück ist $a$ m breit und $b$ m tief. Es wird im Osten um $2$ m und im
 
 Neue Fläche als Produkt: $(a + 2)(b + 3)$
 
-Neue Fläche als Summe: $ab +$ {z{3}} $a +$ {z{2}} $b +$ {z{6}}
+Neue Fläche als Summe: {m{ab + \placeholder{3} a + \placeholder{2} b + \placeholder{6}}}
 
 Prüfe mit $a = 24$ und $b = 16$: Es muss {z{494}} herauskommen.
 
@@ -150,11 +150,11 @@ Jedes Produkt entspricht einer Teilfläche des Rechtecks.
 
 :::multievent
 
-$(x + 7)(y + 4) = xy +$ {z{4}} $x +$ {z{7}} $y +$ {z{28}}
+{m{(x + 7)(y + 4) = xy + \placeholder{4} x + \placeholder{7} y + \placeholder{28}}}
 
-$(x + 3)(x + 5) = x^2 +$ {z{5}} $x +$ {z{3}} $x +$ {z{15}} $= x^2 +$ {z{8}} $x + 15$
+{m{(x + 3)(x + 5) = x^2 + \placeholder{5} x + \placeholder{3} x + \placeholder{15} = x^2 + \placeholder{8} x + 15}}
 
-$(2a + 1)(a + 4) =$ {z{2}} $a^2 +$ {z{9}} $a +$ {z{4}}
+{m{(2a + 1)(a + 4) = \placeholder{2} a^2 + \placeholder{9} a + \placeholder{4}}}
 
 {b{Bei (x + 3)(x + 5) sind zwei Teilflächen gleichartig: 5x und 3x. Sie werden zu 8x zusammengefasst. Bei (2a + 1)(a + 4): 2a² + 8a + a + 4 = 2a² + 9a + 4.}}
 

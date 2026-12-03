@@ -50,7 +50,7 @@ board.create('text', [8, 1.5, function () { return k() === 1 ? '' : 'Nicht ' + k
 
 :::multievent
 
-$(3a)^2 =$ {z{9}} $a^2$ $\qquad$ $(5a)^2 =$ {z{25}} $a^2$ $\qquad$ $(2a)^2 =$ {z{4}} $a^2$
+{m{(3a)^2 = \placeholder{9} a^2}} $\qquad$ {m{(5a)^2 = \placeholder{25} a^2}} $\qquad$ {m{(2a)^2 = \placeholder{4} a^2}}
 
 :::
 
@@ -153,9 +153,9 @@ Außerdem gilt: Multipliziert man Potenzen mit gleicher Basis, werden die Expone
 
 :::multievent
 
-Oberfläche vorher: $6a^2$. Oberfläche nachher: $6 \cdot (2a)^2 =$ {z{24}} $a^2$. Sie wird {z{4}}-mal so groß.
+Oberfläche vorher: $6a^2$. Oberfläche nachher: {m{6 \cdot (2a)^2 = \placeholder{24} a^2}}. Sie wird {z{4}}-mal so groß.
 
-Volumen vorher: $a^3$. Volumen nachher: $(2a)^3 =$ {z{8}} $a^3$. Es wird {z{8}}-mal so groß.
+Volumen vorher: $a^3$. Volumen nachher: {m{(2a)^3 = \placeholder{8} a^3}}. Es wird {z{8}}-mal so groß.
 
 Wird die Kante verdreifacht, wird das Volumen {z{27}}-mal so groß.
 

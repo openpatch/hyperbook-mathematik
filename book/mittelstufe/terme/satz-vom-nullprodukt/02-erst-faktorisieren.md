@@ -144,9 +144,9 @@ Toms richtige Lösungsmenge: $L = \{$ {z{3}} $\}$
 
 :::multievent
 
-$x^2 - 6x + 9 = 0 \;\Rightarrow\; (x -$ {z{3}} $)^2 = 0 \;\Rightarrow\; L = \{$ {z{3}} $\}$
+{m{x^2 - 6x + 9 = 0 \;\Rightarrow\; (x - \placeholder{3} )^2 = 0 \;\Rightarrow\; L = \{ \placeholder{3} \}}}
 
-$x^2 + 10x + 25 = 0 \;\Rightarrow\; (x +$ {z{5}} $)^2 = 0 \;\Rightarrow\; L = \{$ {z{-5}} $\}$
+{m{x^2 + 10x + 25 = 0 \;\Rightarrow\; (x + \placeholder{5} )^2 = 0 \;\Rightarrow\; L = \{ \placeholder{-5} \}}}
 
 {b{Ein Quadrat (x − 3)² ist das Produkt (x − 3)(x − 3). Beide Faktoren sind gleich, deshalb gibt es nur eine Lösung.}}
 

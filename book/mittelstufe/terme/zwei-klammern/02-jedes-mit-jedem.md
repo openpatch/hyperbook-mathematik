@@ -66,8 +66,8 @@ Zusammen: $x^2 + 9x - 2x - 18 = x^2 + 7x - 18$
 
 | $\cdot$ | $b$ | $-3$ |
 | :---: | :---: | :---: |
-| $a$ | $ab$ | {z{-3}} $a$ |
-| $+9$ | {z{9}} $b$ | {z{-27}} |
+| $a$ | $ab$ | {m{\placeholder{-3} a}} |
+| $+9$ | {m{\placeholder{9} b}} | {m{\placeholder{-27}}} |
 
 Probe mit $a = 1$ und $b = 5$: $(1 + 9)(5 - 3) =$ {z{20}}. Die Summe $ab - 3a + 9b - 27$ ergibt ebenfalls {z{20}}.
 
@@ -83,13 +83,13 @@ Probe mit $a = 1$ und $b = 5$: $(1 + 9)(5 - 3) =$ {z{20}}. Die Summe $ab - 3a + 
 
 :::multievent
 
-$(x - y)(u - v) = xu$ $+$ ( {z{-1}} ) $xv$ $+$ ( {z{-1}} ) $yu$ $+$ {z{1}} $yv$
+{m{(x - y)(u - v) = xu + ( \placeholder{-1} ) xv + ( \placeholder{-1} ) yu + \placeholder{1} yv}}
 
-$(-a - b)(x - y) =$ {z{-1}} $ax +$ {z{1}} $ay$ $+$ ( {z{-1}} ) $bx +$ {z{1}} $by$
+{m{(-a - b)(x - y) = \placeholder{-1} ax + \placeholder{1} ay + ( \placeholder{-1} ) bx + \placeholder{1} by}}
 
-$(x - 4)(x - 5) = x^2$ {z{-9}} $x +$ {z{20}}
+{m{(x - 4)(x - 5) = x^2 \placeholder{-9} x + \placeholder{20}}}
 
-$(2x - 3)(x + 4) =$ {z{2}} $x^2 +$ {z{5}} $x$ {z{-12}}
+{m{(2x - 3)(x + 4) = \placeholder{2} x^2 + \placeholder{5} x \placeholder{-12}}}
 
 {b{Bei (x − y)(u − v) ist (−y) · (−v) = +yv. Bei (2x − 3)(x + 4) = 2x² + 8x − 3x − 12 = 2x² + 5x − 12.}}
 
@@ -109,10 +109,10 @@ Diese Terme sehen ähnlich aus, bedeuten aber etwas ganz anderes. Achte darauf, 
 
 | Term | Rechnung zwischen den Klammern | Ergebnis |
 | --- | --- | --- |
-| $(x - 2)(x + 9)$ | {A{!mal|plus|minus}} | $x^2 +$ {z{7}} $x$ {z{-18}} |
-| $(x - 2) + (x + 9)$ | {A{mal|!plus|minus}} | {z{2}} $x +$ {z{7}} |
-| $(x - 2) - (x + 9)$ | {A{mal|plus|!minus}} | {z{-11}} |
-| $(x + 9) - (x - 2)$ | {A{mal|plus|!minus}} | {z{11}} |
+| $(x - 2)(x + 9)$ | {A{!mal|plus|minus}} | {m{x^2 + \placeholder{7} x \placeholder{-18}}} |
+| $(x - 2) + (x + 9)$ | {A{mal|!plus|minus}} | {m{\placeholder{2} x + \placeholder{7}}} |
+| $(x - 2) - (x + 9)$ | {A{mal|plus|!minus}} | {m{\placeholder{-11}}} |
+| $(x + 9) - (x - 2)$ | {A{mal|plus|!minus}} | {m{\placeholder{11}}} |
 
 {b{Bei plus oder minus zwischen den Klammern wird nichts multipliziert. Man löst die Klammern auf und fasst zusammen: (x − 2) − (x + 9) = x − 2 − x − 9 = −11.}}
 
@@ -144,7 +144,7 @@ Hat eine Klammer drei Glieder, entstehen mehr Produkte. Das Prinzip bleibt gleic
 
 :::multievent
 
-$(z + 3)(7 + z + t) = 7z + z^2 + zt + 21 + 3z + 3t = z^2 + zt +$ {z{10}} $z + 3t +$ {z{21}}
+{m{(z + 3)(7 + z + t) = 7z + z^2 + zt + 21 + 3z + 3t = z^2 + zt + \placeholder{10} z + 3t + \placeholder{21}}}
 
 Bei $(a + b + c)(d + e + f + g)$ entstehen vor dem Zusammenfassen {z{12}} Produkte.
 

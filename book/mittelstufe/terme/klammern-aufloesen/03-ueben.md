@@ -52,7 +52,7 @@ Prüfe jede Rechnung. Ist sie falsch, gib das richtige Ergebnis an.
 | $4(x + 2) = 4x + 2$ | {A{richtig|!falsch}} | $4x +$ {z{8}} |
 | $-(3a + 7) = -3a + 7$ | {A{richtig|!falsch}} | $-3a$ $+$ ( {z{-7}} ) |
 | $x(x - 4) = x^2 - 4x$ | {A{!richtig|falsch}} | – |
-| $10 - 2(x - 3) = 10 - 2x - 6$ | {A{richtig|!falsch}} | $16 -$ {z{2}} $x$ |
+| $10 - 2(x - 3) = 10 - 2x - 6$ | {A{richtig|!falsch}} | {m{16 - \placeholder{2} x}} |
 | $-x(2 - y) = -2x + xy$ | {A{!richtig|falsch}} | – |
 
 {b{Bei 10 − 2(x − 3) wird −2 mit −3 multipliziert: (−2) · (−3) = +6. Also 10 − 2x + 6 = 16 − 2x.}}
@@ -80,7 +80,7 @@ Ein rechteckiges Grundstück ist $20$ m breit und $x$ m lang. Quer hindurch füh
 
 :::multievent
 
-Die Rasenfläche ohne Weg ist $20 \cdot (x - 2)$. Ohne Klammer: {z{20}} $x -$ {z{40}}.
+Die Rasenfläche ohne Weg ist $20 \cdot (x - 2)$. Ohne Klammer: {m{\placeholder{20} x - \placeholder{40}}}.
 
 Für $x = 30$ m sind das {z{560}} m² Rasen.
 
@@ -94,9 +94,9 @@ Für $x = 30$ m sind das {z{560}} m² Rasen.
 
 $-(-x) =$ {A{−x|!x|0}}
 
-$-(-(5a - 3))$: Erst $-(5a - 3) = -5a + 3$, dann $-(-5a + 3) =$ {z{5}} $a$ $+$ ( {z{-3}} ).
+$-(-(5a - 3))$: Erst $-(5a - 3) = -5a + 3$, dann {m{-(-5a + 3) = \placeholder{5} a + ( \placeholder{-3} )}}.
 
-$2 - (3 - (4 - x)) =$ {z{3}} $-$ {z{1}} $x$
+{m{2 - (3 - (4 - x)) = \placeholder{3} - \placeholder{1} x}}
 
 {b{Von innen nach außen: 3 − (4 − x) = 3 − 4 + x = −1 + x. Dann 2 − (−1 + x) = 2 + 1 − x = 3 − x.}}
 

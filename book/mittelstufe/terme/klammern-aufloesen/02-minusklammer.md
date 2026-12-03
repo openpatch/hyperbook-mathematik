@@ -147,9 +147,9 @@ Richtig ist Ergebnis {A{A|!B|C}}. Es stimmt für {A{nur einige x|!jedes x}}.
 
 | | |
 | --- | --- |
-| $-(a + b) =$ {z{-1}} $a$ $+$ ( {z{-1}} ) $b$ | $-(4x + y) =$ {z{-4}} $x$ $+$ ( {z{-1}} ) $y$ |
-| $-(-u - 7v) =$ {z{1}} $u +$ {z{7}} $v$ | $-(-2x + y) =$ {z{2}} $x$ $+$ ( {z{-1}} ) $y$ |
-| $-(3a - 7b) =$ {z{-3}} $a +$ {z{7}} $b$ | $-(4x - 9) =$ {z{-4}} $x +$ {z{9}} |
+| {m{-(a + b) = \placeholder{-1} a + ( \placeholder{-1} ) b}} | {m{-(4x + y) = \placeholder{-4} x + ( \placeholder{-1} ) y}} |
+| {m{-(-u - 7v) = \placeholder{1} u + \placeholder{7} v}} | {m{-(-2x + y) = \placeholder{2} x + ( \placeholder{-1} ) y}} |
+| {m{-(3a - 7b) = \placeholder{-3} a + \placeholder{7} b}} | {m{-(4x - 9) = \placeholder{-4} x + \placeholder{9}}} |
 
 :::
 
@@ -163,9 +163,9 @@ Richtig ist Ergebnis {A{A|!B|C}}. Es stimmt für {A{nur einige x|!jedes x}}.
 
 | | |
 | --- | --- |
-| $5x - (2x - 4) =$ {z{3}} $x +$ {z{4}} | $12a - (3a + 5) =$ {z{9}} $a -$ {z{5}} |
-| $7x - 4(2x - 5y) =$ {z{-1}} $x +$ {z{20}} $y$ | $3a - 5(2b - a) + 3(-5b)$ $=$ {z{8}} $a$ $+$ ( {z{-25}} ) $b$ |
-| $(4x + 3) - (x - 2) =$ {z{3}} $x +$ {z{5}} | $-(-(5a - 3)) =$ {z{5}} $a -$ {z{3}} |
+| {m{5x - (2x - 4) = \placeholder{3} x + \placeholder{4}}} | {m{12a - (3a + 5) = \placeholder{9} a - \placeholder{5}}} |
+| {m{7x - 4(2x - 5y) = \placeholder{-1} x + \placeholder{20} y}} | {m{3a - 5(2b - a) + 3(-5b) = \placeholder{8} a + ( \placeholder{-25} ) b}} |
+| {m{(4x + 3) - (x - 2) = \placeholder{3} x + \placeholder{5}}} | {m{-(-(5a - 3)) = \placeholder{5} a - \placeholder{3}}} |
 
 {b{3a − 5(2b − a) + 3(−5b) = 3a − 10b + 5a − 15b = 8a − 25b. Bei −(−(5a − 3)) wird zweimal die Gegenzahl gebildet. Das ergibt wieder 5a − 3.}}
 
@@ -183,6 +183,6 @@ $-(4x - \square) = -4x + 9 \quad \Rightarrow \quad \square =$ {z{9}}
 
 $5(x + \square) = 5x + 20 \quad \Rightarrow \quad \square =$ {z{4}}
 
-$-2(\square - 3y) = -12x + 6y \quad \Rightarrow \quad \square =$ {z{6}} $x$
+{m{-2(\square - 3y) = -12x + 6y \quad \Rightarrow \quad \square = \placeholder{6} x}}
 
 :::

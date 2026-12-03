@@ -96,9 +96,9 @@ board.create('text', [0, 7.9, function () {
 
 :::multievent
 
-Jede Einstellung liefert eine richtige Umformung. Die „beste“ Höhe ist {z{4}} $x$, denn dann {A{ist das Rechteck am breitesten|!haben die Breiten in der Klammer keinen gemeinsamen Faktor mehr|ist die Höhe eine ganze Zahl}}.
+Jede Einstellung liefert eine richtige Umformung. Die „beste“ Höhe ist {m{\placeholder{4} x}}, denn dann {A{ist das Rechteck am breitesten|!haben die Breiten in der Klammer keinen gemeinsamen Faktor mehr|ist die Höhe eine ganze Zahl}}.
 
-$20x + 12xy =$ {z{4}} $x \cdot ($ {z{5}} $+$ {z{3}} $y)$
+{m{20x + 12xy = \placeholder{4} x \cdot ( \placeholder{5} + \placeholder{3} y)}}
 
 :::
 
@@ -150,10 +150,10 @@ $6ab + 3a = 3a \cdot 2b + 3a \cdot 1 = 3a(2b + 1)$ $\quad$ und nicht $3a(2b)$.
 
 | | |
 | --- | --- |
-| $5a + 5b =$ {z{5}} $(a + b)$ | $13r + 26s =$ {z{13}} $(r +$ {z{2}} $s)$ |
-| $11x - 11y =$ {z{11}} $(x - y)$ | $14x + 7yz = 7($ {z{2}} $x + yz)$ |
-| $9 - 9x = 9($ {z{1}} $- x)$ | $25a - 15b =$ {z{5}} $($ {z{5}} $a - 3b)$ |
-| $12x + 18 =$ {z{6}} $($ {z{2}} $x + 3)$ | $6rs + 2t^2 = 2($ {z{3}} $rs + t^2)$ |
+| {m{5a + 5b = \placeholder{5} (a + b)}} | {m{13r + 26s = \placeholder{13} (r + \placeholder{2} s)}} |
+| {m{11x - 11y = \placeholder{11} (x - y)}} | {m{14x + 7yz = 7( \placeholder{2} x + yz)}} |
+| {m{9 - 9x = 9( \placeholder{1} - x)}} | {m{25a - 15b = \placeholder{5} ( \placeholder{5} a - 3b)}} |
+| {m{12x + 18 = \placeholder{6} ( \placeholder{2} x + 3)}} | {m{6rs + 2t^2 = 2( \placeholder{3} rs + t^2)}} |
 
 {b{Bei 9 − 9x bleibt eine 1 stehen, weil 9 = 9 · 1. Probe: 9(1 − x) = 9 − 9x.}}
 
@@ -191,8 +191,8 @@ $6ab + 3a = 3a \cdot 2b + 3a \cdot 1 = 3a(2b + 1)$ $\quad$ und nicht $3a(2b)$.
 
 | | |
 | --- | --- |
-| $3x + 2xy = x($ {z{3}} $+$ {z{2}} $y)$ | $7ab^2 + 2ac = a($ {z{7}} $b^2 + 2c)$ |
-| $24x + 12y =$ {z{12}} $($ {z{2}} $x + y)$ | $2xy + 6xz =$ {z{2}} $x(y +$ {z{3}} $z)$ |
-| $77ab - 7bc =$ {z{7}} $b($ {z{11}} $a - c)$ | $8ab - 16c^2 =$ {z{8}} $(ab -$ {z{2}} $c^2)$ |
+| {m{3x + 2xy = x( \placeholder{3} + \placeholder{2} y)}} | {m{7ab^2 + 2ac = a( \placeholder{7} b^2 + 2c)}} |
+| {m{24x + 12y = \placeholder{12} ( \placeholder{2} x + y)}} | {m{2xy + 6xz = \placeholder{2} x(y + \placeholder{3} z)}} |
+| {m{77ab - 7bc = \placeholder{7} b( \placeholder{11} a - c)}} | {m{8ab - 16c^2 = \placeholder{8} (ab - \placeholder{2} c^2)}} |
 
 :::

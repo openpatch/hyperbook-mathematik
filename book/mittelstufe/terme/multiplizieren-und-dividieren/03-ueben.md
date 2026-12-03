@@ -68,11 +68,11 @@ Vereinfache so weit wie möglich. Erst alle Produkte, dann zusammenfassen.
 
 :::multievent
 
-$15xy + 8x \cdot 2y - 5x \cdot 3 - 6y \cdot 2x + 3z \cdot 7 =$ {z{19}} $xy$ {z{-15}} $x +$ {z{21}} $z$
+{m{15xy + 8x \cdot 2y - 5x \cdot 3 - 6y \cdot 2x + 3z \cdot 7 = \placeholder{19} xy \placeholder{-15} x + \placeholder{21} z}}
 
-$12abc - 13ab + 14a \cdot b \cdot 2c - 15a \cdot 2b + 16a \cdot 2b \cdot c =$ {z{72}} $abc$ {z{-43}} $ab$
+{m{12abc - 13ab + 14a \cdot b \cdot 2c - 15a \cdot 2b + 16a \cdot 2b \cdot c = \placeholder{72} abc \placeholder{-43} ab}}
 
-$12uv^2 : 3 - 6u^2v : 2 + 14u \cdot 2v^2 - 9u \cdot 6uv : 3 =$ {z{32}} $uv^2$ {z{-21}} $u^2v$
+{m{12uv^2 : 3 - 6u^2v : 2 + 14u \cdot 2v^2 - 9u \cdot 6uv : 3 = \placeholder{32} uv^2 \placeholder{-21} u^2v}}
 
 {b{Erster Term: 15xy + 16xy − 15x − 12xy + 21z = 19xy − 15x + 21z. Zweiter Term: 12abc + 28abc + 32abc = 72abc und −13ab − 30ab = −43ab. Dritter Term: 4uv² − 3u²v + 28uv² − 18u²v = 32uv² − 21u²v.}}
 
@@ -84,9 +84,9 @@ $12uv^2 : 3 - 6u^2v : 2 + 14u \cdot 2v^2 - 9u \cdot 6uv : 3 =$ {z{32}} $uv^2$ {z
 
 Ein Rechteck hat die Seiten $4{,}5a$ und $3$. Sein Flächeninhalt ist {z{13,5}} $a$.
 
-Ein Quader hat die Kanten $2x$, $3y$ und $5z$. Sein Volumen ist {z{30}} $xyz$.
+Ein Quader hat die Kanten $2x$, $3y$ und $5z$. Sein Volumen ist {m{\placeholder{30} xyz}}.
 
-Ein Rechteck hat den Flächeninhalt $24ab$ und eine Seite der Länge $6a$. Die andere Seite ist {z{4}} $b$ lang.
+Ein Rechteck hat den Flächeninhalt $24ab$ und eine Seite der Länge $6a$. Die andere Seite ist {m{\placeholder{4} b}} lang.
 
 {b{Die fehlende Seite erhält man durch Dividieren: 24ab : 6a = 4b. Probe: 6a · 4b = 24ab.}}
 

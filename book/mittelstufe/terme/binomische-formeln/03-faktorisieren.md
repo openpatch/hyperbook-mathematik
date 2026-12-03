@@ -92,9 +92,9 @@ permaid: mittelstufe-terme-binomisch-faktorisieren
 | | |
 | --- | --- |
 | $x^2 + 6x + 9 = (x +$ {z{3}} $)^2$ | $x^2 - 10x + 25 = (x -$ {z{5}} $)^2$ |
-| $x^2 - 64 = (x +$ {z{8}} $)(x -$ {z{8}} $)$ | $x^2 + 2x + 1 = (x +$ {z{1}} $)^2$ |
-| $9x^2 + 6x + 1 = ($ {z{3}} $x + 1)^2$ | $4x^2 - 9 = ($ {z{2}} $x + 3)($ {z{2}} $x - 3)$ |
-| $25a^2 - 20a + 4 = ($ {z{5}} $a -$ {z{2}} $)^2$ | $1 - 100y^2 = (1 +$ {z{10}} $y)(1 -$ {z{10}} $y)$ |
+| {m{x^2 - 64 = (x + \placeholder{8} )(x - \placeholder{8} )}} | $x^2 + 2x + 1 = (x +$ {z{1}} $)^2$ |
+| {m{9x^2 + 6x + 1 = ( \placeholder{3} x + 1)^2}} | {m{4x^2 - 9 = ( \placeholder{2} x + 3)( \placeholder{2} x - 3)}} |
+| {m{25a^2 - 20a + 4 = ( \placeholder{5} a - \placeholder{2} )^2}} | {m{1 - 100y^2 = (1 + \placeholder{10} y)(1 - \placeholder{10} y)}} |
 
 :::
 
@@ -177,9 +177,9 @@ board.create('text', [9.3, 2.6, function () {
 
 | | |
 | --- | --- |
-| $x^2 +$ {z{10}} $x + 25 = (x + 5)^2$ | $x^2 -$ {z{6}} $x + 9 = (x - 3)^2$ |
-| $x^2 + 12x +$ {z{36}} $= (x + 6)^2$ | $x^2 - 4x +$ {z{4}} $= (x - 2)^2$ |
-| $x^2 + 3x +$ {z{2,25}} $= (x + 1{,}5)^2$ | $4x^2 +$ {z{28}} $x + 49 = (2x + 7)^2$ |
+| {m{x^2 + \placeholder{10} x + 25 = (x + 5)^2}} | {m{x^2 - \placeholder{6} x + 9 = (x - 3)^2}} |
+| {m{x^2 + 12x + \placeholder{36} = (x + 6)^2}} | {m{x^2 - 4x + \placeholder{4} = (x - 2)^2}} |
+| $x^2 + 3x +$ {z{2,25}} $= (x + 1{,}5)^2$ | {m{4x^2 + \placeholder{28} x + 49 = (2x + 7)^2}} |
 
 {b{Das letzte Glied ist (p : 2)². Das Mittelglied ist 2 · a · b.}}
 

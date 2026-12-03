@@ -65,9 +65,9 @@ In einer Termmauer ist jeder Stein die **Summe** der beiden Steine darunter.
 
 $A = 3x + 2y$
 
-$B = 2y + 5x - y =$ {z{5}} $x +$ {z{1}} $y$
+{m{B = 2y + 5x - y = \placeholder{5} x + \placeholder{1} y}}
 
-$C = A + B =$ {z{8}} $x +$ {z{3}} $y$
+{m{C = A + B = \placeholder{8} x + \placeholder{3} y}}
 
 Kontrolle mit $x = 1$ und $y = 2$: Unten stehen $3$, $4$ und $3$. Oben ergibt sich {z{14}}.
 
@@ -90,7 +90,7 @@ Kontrolle mit $x = 1$ und $y = 2$: Unten stehen $3$, $4$ und $3$. Oben ergibt si
 
 :::multievent
 
-Der Umfang ist $2a + b + a + a + b =$ {z{4}} $a +$ {z{2}} $b$.
+Der Umfang ist {m{2a + b + a + a + b = \placeholder{4} a + \placeholder{2} b}}.
 
 Für $a = 3{,}5$ cm und $b = 4$ cm beträgt der Umfang {z{22}} cm.
 

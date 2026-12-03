@@ -29,10 +29,10 @@ Prüfe jede Rechnung. Ist sie falsch, gib das richtige Ergebnis an.
 
 | Rechnung | Prüfung | richtig |
 | --- | --- | --- |
-| $(x + 2)(y + 5) = xy + 10$ | {A{richtig|!falsch}} | $xy +$ {z{5}} $x +$ {z{2}} $y + 10$ |
+| $(x + 2)(y + 5) = xy + 10$ | {A{richtig|!falsch}} | {m{xy + \placeholder{5} x + \placeholder{2} y + 10}} |
 | $(a + 3)(a - 3) = a^2 - 9$ | {A{!richtig|falsch}} | – |
 | $(x - 1)(x - 6) = x^2 - 7x - 6$ | {A{richtig|!falsch}} | $x^2 - 7x +$ {z{6}} |
-| $(2x + 1)(3x + 2) = 6x^2 + 3$ | {A{richtig|!falsch}} | $6x^2 +$ {z{7}} $x + 2$ |
+| $(2x + 1)(3x + 2) = 6x^2 + 3$ | {A{richtig|!falsch}} | {m{6x^2 + \placeholder{7} x + 2}} |
 
 {b{Wer nur „vorne mal vorne“ und „hinten mal hinten“ rechnet, vergisst die gemischten Produkte. Beim Rechteck sind das die beiden Streifen.}}
 
@@ -48,7 +48,7 @@ Multipliziere aus und vereinfache. Ein Teil fällt immer weg.
 
 :::multievent
 
-$(x + 5)(x + 2) - x^2 =$ {z{7}} $x +$ {z{10}}
+{m{(x + 5)(x + 2) - x^2 = \placeholder{7} x + \placeholder{10}}}
 
 $(a + 3)(a - 3) - (a^2 - 10) =$ {z{1}}
 
@@ -100,9 +100,9 @@ Ein Bild ist $x$ cm breit und $y$ cm hoch. Es bekommt rundherum einen $3$ cm bre
 
 Mit Rahmen ist das Bild $x +$ {z{6}} breit und $y +$ {z{6}} hoch.
 
-Fläche mit Rahmen: $(x + 6)(y + 6) = xy +$ {z{6}} $x +$ {z{6}} $y +$ {z{36}}
+Fläche mit Rahmen: {m{(x + 6)(y + 6) = xy + \placeholder{6} x + \placeholder{6} y + \placeholder{36}}}
 
-Fläche nur des Rahmens: {z{6}} $x +$ {z{6}} $y +$ {z{36}}
+Fläche nur des Rahmens: {m{\placeholder{6} x + \placeholder{6} y + \placeholder{36}}}
 
 Für ein Bild mit $x = 20$ cm und $y = 30$ cm hat der Rahmen eine Fläche von {z{336}} cm².
 

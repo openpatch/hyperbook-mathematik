@@ -180,9 +180,9 @@ Ein Plus- oder Minuszeichen gehört immer zu dem Glied **dahinter**. Mit seinem 
 
 | | |
 | --- | --- |
-| $5a + 11 + 7a =$ {z{12}} $a +$ {z{11}} | $4x^2 + 13x - 2x^2 =$ {z{2}} $x^2 +$ {z{13}} $x$ |
-| $4xy + xy - 9xy =$ {z{-4}} $xy$ | $z - z - 10z + z^2 = z^2$ {z{-10}} $z$ |
-| $2{,}2a - 3ab + 0{,}2a =$ {z{2,4}} $a$ {z{-3}} $ab$ | $3 + 2x - 5 + x^2 - 4x = x^2$ {z{-2}} $x$ {z{-2}} |
+| {m{5a + 11 + 7a = \placeholder{12} a + \placeholder{11}}} | {m{4x^2 + 13x - 2x^2 = \placeholder{2} x^2 + \placeholder{13} x}} |
+| {m{4xy + xy - 9xy = \placeholder{-4} xy}} | {m{z - z - 10z + z^2 = z^2 \placeholder{-10} z}} |
+| $2{,}2a - 3ab + 0{,}2a =$ {z{2,4}} $a$ {z{-3}} $ab$ | {m{3 + 2x - 5 + x^2 - 4x = x^2 \placeholder{-2} x \placeholder{-2}}} |
 
 {b{Unterstreiche gleichartige Glieder mit derselben Farbe. Achte darauf, das Vorzeichen vor dem Glied mitzunehmen.}}
 

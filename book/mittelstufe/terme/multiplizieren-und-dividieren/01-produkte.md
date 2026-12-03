@@ -60,13 +60,13 @@ board.create('text', [9, 3.1, function () { return m() + ' · ' + n() + ' · xy 
 
 :::multievent
 
-Stelle $3x$ und $5y$ ein. Das Rechteck besteht aus {z{15}} Kacheln. Also ist $3x \cdot 5y =$ {z{15}} $xy$.
+Stelle $3x$ und $5y$ ein. Das Rechteck besteht aus {z{15}} Kacheln. Also ist {m{3x \cdot 5y = \placeholder{15} xy}}.
 
-Ein Rechteck ist $2x$ breit und $4y$ hoch: $2x \cdot 4y =$ {z{8}} $xy$.
+Ein Rechteck ist $2x$ breit und $4y$ hoch: {m{2x \cdot 4y = \placeholder{8} xy}}.
 
-Ein Quadrat hat die Seitenlänge $3a$. Sein Flächeninhalt ist $3a \cdot 3a =$ {z{9}} $a^2$.
+Ein Quadrat hat die Seitenlänge $3a$. Sein Flächeninhalt ist {m{3a \cdot 3a = \placeholder{9} a^2}}.
 
-Ein gleichseitiges Dreieck hat die Seitenlänge $4x$. Sein Umfang ist $3 \cdot 4x =$ {z{12}} $x$.
+Ein gleichseitiges Dreieck hat die Seitenlänge $4x$. Sein Umfang ist {m{3 \cdot 4x = \placeholder{12} x}}.
 
 :::
 
@@ -125,10 +125,10 @@ Dividieren durch eine Zahl ist dasselbe wie Multiplizieren mit ihrem Kehrwert: $
 
 | | |
 | --- | --- |
-| $8 \cdot (3x) =$ {z{24}} $x$ | $(5a) \cdot 7 =$ {z{35}} $a$ |
-| $\frac{1}{3} \cdot (-9u) =$ {z{-3}} $u$ | $(-0{,}2) \cdot (-5y) =$ {z{1}} $y$ |
-| $(-a) \cdot 8 =$ {z{-8}} $a$ | $5 \cdot (-2s) =$ {z{-10}} $s$ |
-| $(-2x) \cdot (-y) =$ {z{2}} $xy$ | $(4a) \cdot \left(-\frac{1}{2}\right) =$ {z{-2}} $a$ |
+| {m{8 \cdot (3x) = \placeholder{24} x}} | {m{(5a) \cdot 7 = \placeholder{35} a}} |
+| {m{\frac{1}{3} \cdot (-9u) = \placeholder{-3} u}} | {m{(-0{,}2) \cdot (-5y) = \placeholder{1} y}} |
+| {m{(-a) \cdot 8 = \placeholder{-8} a}} | {m{5 \cdot (-2s) = \placeholder{-10} s}} |
+| {m{(-2x) \cdot (-y) = \placeholder{2} xy}} | {m{(4a) \cdot \left(-\frac{1}{2}\right) = \placeholder{-2} a}} |
 
 :::
 
@@ -140,9 +140,9 @@ Dividieren durch eine Zahl ist dasselbe wie Multiplizieren mit ihrem Kehrwert: $
 
 | | |
 | --- | --- |
-| $8x : 2 =$ {z{4}} $x$ | $(-64r) : (-16) =$ {z{4}} $r$ |
-| $3x : 0{,}2 =$ {z{15}} $x$ | $8a : \frac{1}{5} =$ {z{40}} $a$ |
-| $(-18ab) : 6 =$ {z{-3}} $ab$ | $\frac{3}{4}x : 3 =$ {z{0,25}} $x$ |
+| {m{8x : 2 = \placeholder{4} x}} | {m{(-64r) : (-16) = \placeholder{4} r}} |
+| {m{3x : 0{,}2 = \placeholder{15} x}} | {m{8a : \frac{1}{5} = \placeholder{40} a}} |
+| {m{(-18ab) : 6 = \placeholder{-3} ab}} | $\frac{3}{4}x : 3 =$ {z{0,25}} $x$ |
 
 {b{Durch 0,2 dividieren heißt mit 5 multiplizieren, denn 0,2 = 1/5. Ebenso: durch 1/5 dividieren heißt mit 5 multiplizieren.}}
 
@@ -156,9 +156,9 @@ Dividieren durch eine Zahl ist dasselbe wie Multiplizieren mit ihrem Kehrwert: $
 
 | | |
 | --- | --- |
-| $2a \cdot 3b \cdot 4c =$ {z{24}} $abc$ | $(6a \cdot 2b \cdot 4c) : 8 =$ {z{6}} $abc$ |
-| $4x \cdot 7y =$ {z{28}} $xy$ | $9a^2 \cdot b : 3 =$ {z{3}} $a^2b$ |
-| $x \cdot x^3 = x^{\,\text{?}}$ mit $\text{?} =$ {z{4}} | $2x \cdot 3x =$ {z{6}} $x^2$ |
+| {m{2a \cdot 3b \cdot 4c = \placeholder{24} abc}} | {m{(6a \cdot 2b \cdot 4c) : 8 = \placeholder{6} abc}} |
+| {m{4x \cdot 7y = \placeholder{28} xy}} | {m{9a^2 \cdot b : 3 = \placeholder{3} a^2b}} |
+| $x \cdot x^3 = x^{\,\text{?}}$ mit $\text{?} =$ {z{4}} | {m{2x \cdot 3x = \placeholder{6} x^2}} |
 
 {b{x · x³ = x · x · x · x = x⁴. Bei 2x · 3x: 2 · 3 = 6 und x · x = x².}}
 
@@ -187,8 +187,8 @@ $$
 
 | | |
 | --- | --- |
-| $6 \cdot 2a + a \cdot 2 + 3 \cdot 5a =$ {z{29}} $a$ | $(-2) \cdot 7u + 3u - 11 \cdot (-u) =$ {z{0}} |
-| $3 \cdot (2x) + 3 \cdot (5y) + 7 \cdot (3x) =$ {z{27}} $x +$ {z{15}} $y$ | $4 \cdot 7x - 2x \cdot 3x + 3 \cdot (-5x) + x \cdot 2x =$ {z{-4}} $x^2 +$ {z{13}} $x$ |
+| {m{6 \cdot 2a + a \cdot 2 + 3 \cdot 5a = \placeholder{29} a}} | $(-2) \cdot 7u + 3u - 11 \cdot (-u) =$ {z{0}} |
+| {m{3 \cdot (2x) + 3 \cdot (5y) + 7 \cdot (3x) = \placeholder{27} x + \placeholder{15} y}} | {m{4 \cdot 7x - 2x \cdot 3x + 3 \cdot (-5x) + x \cdot 2x = \placeholder{-4} x^2 + \placeholder{13} x}} |
 
 {b{Beim letzten Term: 28x − 6x² − 15x + 2x² = −4x² + 13x.}}
 

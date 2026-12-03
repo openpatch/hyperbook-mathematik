@@ -161,11 +161,11 @@ $$-5xy^2 + 3xy^2 = (-5 + 3) \cdot xy^2 = -2xy^2$$
 
 | Term | zusammenfassen? | Ergebnis |
 | --- | --- | --- |
-| $12d - d$ | {A{!ja|nein}} | {z{11}} $d$ |
+| $12d - d$ | {A{!ja|nein}} | {m{\placeholder{11} d}} |
 | $2xy + 2x$ | {A{ja|!nein}} | – |
-| $2xy - 2yx$ | {A{!ja|nein}} | {z{0}} |
+| $2xy - 2yx$ | {A{!ja|nein}} | {m{\placeholder{0}}} |
 | $z^2 + 9z$ | {A{ja|!nein}} | – |
-| $4ab^2 + 3ab^2$ | {A{!ja|nein}} | {z{7}} $ab^2$ |
+| $4ab^2 + 3ab^2$ | {A{!ja|nein}} | {m{\placeholder{7} ab^2}} |
 | $4ab^2 + 3a^2b$ | {A{ja|!nein}} | – |
 
 {b{xy und yx sind gleichartig, denn beim Multiplizieren darf man die Faktoren vertauschen. ab² und a²b sind nicht gleichartig, weil die Exponenten an anderen Variablen stehen.}}
@@ -188,10 +188,10 @@ $$-5xy^2 + 3xy^2 = (-5 + 3) \cdot xy^2 = -2xy^2$$
 
 | | |
 | --- | --- |
-| $4x + 2x =$ {z{6}} $x$ | $9m - 5m =$ {z{4}} $m$ |
-| $7y + y =$ {z{8}} $y$ | $14y - 14y =$ {z{0}} |
-| $5x + 3x + 4x =$ {z{12}} $x$ | $12r - 3r - 8r =$ {z{1}} $r$ |
-| $-x + 3x - x =$ {z{1}} $x$ | $17s + 5s - 29s =$ {z{-7}} $s$ |
+| {m{4x + 2x = \placeholder{6} x}} | {m{9m - 5m = \placeholder{4} m}} |
+| {m{7y + y = \placeholder{8} y}} | $14y - 14y =$ {z{0}} |
+| {m{5x + 3x + 4x = \placeholder{12} x}} | {m{12r - 3r - 8r = \placeholder{1} r}} |
+| {m{-x + 3x - x = \placeholder{1} x}} | {m{17s + 5s - 29s = \placeholder{-7} s}} |
 
 :::
 

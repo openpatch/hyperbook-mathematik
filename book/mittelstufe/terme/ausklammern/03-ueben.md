@@ -27,13 +27,13 @@ Setze für $\square$ etwas ein, sodass man ausklammern kann.
 
 :::multievent
 
-$3x + \square\, y$: Mit $\square = 6$ wird daraus {z{3}} $(x + 2y)$.
+$3x + \square\, y$: Mit $\square = 6$ wird daraus {m{\placeholder{3} (x + 2y)}}.
 
-$3x + \square\, y$: Mit $\square = x$ wird daraus $x($ {z{3}} $+ y)$.
+$3x + \square\, y$: Mit $\square = x$ wird daraus {m{x( \placeholder{3} + y)}}.
 
-$7ab - 8\,\square$: Mit $\square = a$ wird daraus $a($ {z{7}} $b - 8)$.
+$7ab - 8\,\square$: Mit $\square = a$ wird daraus {m{a( \placeholder{7} b - 8)}}.
 
-$7ab - 8\,\square$: Mit $\square = ab$ wird daraus $ab(7 - 8) =$ {z{-1}} $ab$.
+$7ab - 8\,\square$: Mit $\square = ab$ wird daraus {m{ab(7 - 8) = \placeholder{-1} ab}}.
 
 :::
 
@@ -58,11 +58,11 @@ Ein Rechteck hat die Fläche $18x^2 + 12x$.
 
 :::multievent
 
-Ist eine Seite $6x$ lang, so ist die andere {z{3}} $x +$ {z{2}} lang.
+Ist eine Seite $6x$ lang, so ist die andere {m{\placeholder{3} x + \placeholder{2}}} lang.
 
-Ist eine Seite $2x$ lang, so ist die andere {z{9}} $x +$ {z{6}} lang.
+Ist eine Seite $2x$ lang, so ist die andere {m{\placeholder{9} x + \placeholder{6}}} lang.
 
-Die längste mögliche gemeinsame Seite ist {z{6}} $x$. Daran erkennst du: $18x^2 + 12x = 6x(3x + 2)$ ist vollständig ausgeklammert.
+Die längste mögliche gemeinsame Seite ist {m{\placeholder{6} x}}. Daran erkennst du: $18x^2 + 12x = 6x(3x + 2)$ ist vollständig ausgeklammert.
 
 :::
 

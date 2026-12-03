@@ -80,7 +80,7 @@ $$-30cd - 24ce = -6c \cdot 5d + (-6c) \cdot 4e = -6c(5d + 4e)$$
 | | |
 | --- | --- |
 | $-9x - 9y = -9(x$ {A{!+|−}} $y)$ | $-4ab^2 - 24ac^2 = -4a(b^2$ {A{!+|−}} $6c^2)$ |
-| $-9xy + 9xz = -9x(y$ {A{+|!−}} $z)$ | $-8uv^2 - u^2x = -u($ {z{8}} $v^2 + ux)$ |
+| $-9xy + 9xz = -9x(y$ {A{+|!−}} $z)$ | {m{-8uv^2 - u^2x = -u( \placeholder{8} v^2 + ux)}} |
 
 :::
 
@@ -116,9 +116,9 @@ $$-30cd - 24ce = -6c \cdot 5d + (-6c) \cdot 4e = -6c(5d + 4e)$$
 
 :::multievent
 
-$24x^2z + 18xz^2 =$ {z{6}} $xz \cdot ($ {z{4}} $x +$ {z{3}} $z)$
+{m{24x^2z + 18xz^2 = \placeholder{6} xz \cdot ( \placeholder{4} x + \placeholder{3} z)}}
 
-$20a^2b - 30ab^2 + 10ab = 10ab \cdot ($ {z{2}} $a -$ {z{3}} $b +$ {z{1}} $)$
+{m{20a^2b - 30ab^2 + 10ab = 10ab \cdot ( \placeholder{2} a - \placeholder{3} b + \placeholder{1} )}}
 
 $\square\, x^2y - 21xy^2 = 7xy(5x - 3y) \quad \Rightarrow \quad \square =$ {z{35}}
 
@@ -165,9 +165,9 @@ Im ersten Schritt klammert er aus den ersten beiden Gliedern $2$ und aus den let
 
 $ax + ay + bx + by = a(x + y) + b(x + y) = ($ {A{!a + b|a · b|x + y}} $)(x + y)$
 
-$xy + 5x + 2y + 10 = x(y + 5) +$ {z{2}} $(y + 5) = (x +$ {z{2}} $)(y + 5)$
+{m{xy + 5x + 2y + 10 = x(y + 5) + \placeholder{2} (y + 5) = (x + \placeholder{2} )(y + 5)}}
 
-$3u + 3v + uw + vw = ($ {z{3}} $+ w)(u + v)$
+{m{3u + 3v + uw + vw = ( \placeholder{3} + w)(u + v)}}
 
 {b{3u + 3v + uw + vw = 3(u + v) + w(u + v) = (3 + w)(u + v). Probe: Jedes Glied der ersten Klammer mit jedem Glied der zweiten multiplizieren.}}
 

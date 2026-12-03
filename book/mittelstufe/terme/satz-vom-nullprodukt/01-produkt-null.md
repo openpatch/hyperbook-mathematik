@@ -173,9 +173,9 @@ Probe mit der positiven Lösung: $(5 - 5) \cdot (5 + 3) = 0 \cdot 8 =$ {z{0}}
 
 :::multievent
 
-$L = \{2;\, 5\}$: $\quad (x -$ {z{2}} $)(x -$ {z{5}} $) = 0$
+$L = \{2;\, 5\}$: {m{\quad (x - \placeholder{2} )(x - \placeholder{5} ) = 0}}
 
-$L = \{-1;\, 4\}$: $\quad (x +$ {z{1}} $)(x -$ {z{4}} $) = 0$
+$L = \{-1;\, 4\}$: {m{\quad (x + \placeholder{1} )(x - \placeholder{4} ) = 0}}
 
 $L = \{0;\, 7\}$: $\quad x \cdot (x -$ {z{7}} $) = 0$
 

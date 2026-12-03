@@ -130,7 +130,7 @@ board.create('text', [9.3, 1.6, 'Beide Wege liefern dieselbe Fläche.'], { fontS
 
 Ein Rechteck ist $3$ hoch und $x + 2$ breit.
 
-Fläche im Ganzen: $3 \cdot (x + 2)$. Fläche in Teilen: {z{3}} $x +$ {z{6}}.
+Fläche im Ganzen: $3 \cdot (x + 2)$. Fläche in Teilen: {m{\placeholder{3} x + \placeholder{6}}}.
 
 :::
 
@@ -171,9 +171,9 @@ Ist der Faktor negativ, gelten zusätzlich die Vorzeichenregeln.
 
 | | |
 | --- | --- |
-| $5(x + y) =$ {z{5}} $x +$ {z{5}} $y$ | $9(x - y) =$ {z{9}} $x -$ {z{9}} $y$ |
-| $4(r - 2) =$ {z{4}} $r -$ {z{8}} | $0{,}7(3 + x) =$ {z{2,1}} $+$ {z{0,7}} $x$ |
-| $a(3 + b) =$ {z{3}} $a + ab$ | $(x + y) \cdot z = xz + yz$: {A{!richtig|falsch}} |
+| {m{5(x + y) = \placeholder{5} x + \placeholder{5} y}} | {m{9(x - y) = \placeholder{9} x - \placeholder{9} y}} |
+| {m{4(r - 2) = \placeholder{4} r - \placeholder{8}}} | $0{,}7(3 + x) =$ {z{2,1}} $+$ {z{0,7}} $x$ |
+| {m{a(3 + b) = \placeholder{3} a + ab}} | $(x + y) \cdot z = xz + yz$: {A{!richtig|falsch}} |
 
 :::
 
@@ -185,8 +185,8 @@ Ist der Faktor negativ, gelten zusätzlich die Vorzeichenregeln.
 
 | | |
 | --- | --- |
-| $-8(y + 7) =$ {z{-8}} $y$ $+$ ( {z{-56}} ) | $-3(x - 1) =$ {z{-3}} $x +$ {z{3}} |
-| $-2(3x - 5y) =$ {z{-6}} $x +$ {z{10}} $y$ | $-5s(3t + 20u) =$ {z{-15}} $st$ $+$ ( {z{-100}} ) $su$ |
+| {m{-8(y + 7) = \placeholder{-8} y + ( \placeholder{-56} )}} | {m{-3(x - 1) = \placeholder{-3} x + \placeholder{3}}} |
+| {m{-2(3x - 5y) = \placeholder{-6} x + \placeholder{10} y}} | {m{-5s(3t + 20u) = \placeholder{-15} st + ( \placeholder{-100} ) su}} |
 
 {b{Bei −2(3x − 5y) wird jedes Glied mit −2 multipliziert: (−2) · 3x = −6x und (−2) · (−5y) = +10y.}}
 
@@ -200,8 +200,8 @@ Ist der Faktor negativ, gelten zusätzlich die Vorzeichenregeln.
 
 | | |
 | --- | --- |
-| $5a(7b + c) =$ {z{35}} $ab +$ {z{5}} $ac$ | $4z(6x - 7y) =$ {z{24}} $xz -$ {z{28}} $yz$ |
-| $3a(4a + 7b) =$ {z{12}} $a^2 +$ {z{21}} $ab$ | $-3a(4a + b) =$ {z{-12}} $a^2$ $+$ ( {z{-3}} ) $ab$ |
+| {m{5a(7b + c) = \placeholder{35} ab + \placeholder{5} ac}} | {m{4z(6x - 7y) = \placeholder{24} xz - \placeholder{28} yz}} |
+| {m{3a(4a + 7b) = \placeholder{12} a^2 + \placeholder{21} ab}} | {m{-3a(4a + b) = \placeholder{-12} a^2 + ( \placeholder{-3} ) ab}} |
 
 :::
 
@@ -226,7 +226,7 @@ Canans Fehler: {A{Sie hat die Vorzeichen vertauscht.|!Sie hat den Faktor 3a in 3
 
 Probe mit $a = 1$ und $b = 1$: $3a(4a + 7b) =$ {z{33}}, Canans Ergebnis ergibt {z{44}}.
 
-Richtig ist: $3a(4a + 7b) =$ {z{12}} $a^2 +$ {z{21}} $ab$
+Richtig ist: {m{3a(4a + 7b) = \placeholder{12} a^2 + \placeholder{21} ab}}
 
 {b{Der Faktor vor der Klammer ist das ganze Produkt 3a. Kreise ihn ein und verbinde ihn mit jedem Glied: 3a · 4a = 12a² und 3a · 7b = 21ab.}}
 
@@ -242,8 +242,8 @@ $$(6a + 9b) : 3 = \tfrac{1}{3} \cdot (6a + 9b) = 2a + 3b$$
 
 :::multievent
 
-$(8x - 12y) : (-2) =$ {z{-4}} $x +$ {z{6}} $y$
+{m{(8x - 12y) : (-2) = \placeholder{-4} x + \placeholder{6} y}}
 
-$(15p + 10q) : 5 =$ {z{3}} $p +$ {z{2}} $q$
+{m{(15p + 10q) : 5 = \placeholder{3} p + \placeholder{2} q}}
 
 :::

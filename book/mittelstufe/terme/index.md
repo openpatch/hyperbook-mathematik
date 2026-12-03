@@ -17,3 +17,4 @@ In diesem Kapitel lernst du, wie man Terme mit Variablen aufstellt, geschickt um
 7. [Binomische Formeln](/mittelstufe/terme/binomische-formeln) – Klammern quadrieren, rückwärts faktorisieren und schneller im Kopf rechnen
 8. [Satz vom Nullprodukt](/mittelstufe/terme/satz-vom-nullprodukt) – Gleichungen durch Faktorisieren lösen
 9. [Verhältnisgleichungen](/mittelstufe/terme/verhaeltnisgleichungen) – Seitenverhältnisse und Gleichungen mit Brüchen
+10. [Bruchgleichungen](/mittelstufe/terme/bruchgleichungen) – Gleichungen mit der Variablen im Nenner, Musterlösungen und Fehler finden
