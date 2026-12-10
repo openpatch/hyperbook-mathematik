@@ -18,3 +18,4 @@ In diesem Kapitel lernst du, wie man Terme mit Variablen aufstellt, geschickt um
 8. [Satz vom Nullprodukt](/mittelstufe/terme/satz-vom-nullprodukt) – Gleichungen durch Faktorisieren lösen
 9. [Verhältnisgleichungen](/mittelstufe/terme/verhaeltnisgleichungen) – Seitenverhältnisse und Gleichungen mit Brüchen
 10. [Bruchgleichungen](/mittelstufe/terme/bruchgleichungen) – Gleichungen mit der Variablen im Nenner, Musterlösungen und Fehler finden
+11. [Ungleichungen](/mittelstufe/terme/ungleichungen) – Zeichen umdrehen oder nicht, Lösungsmengen an der Zahlengeraden, Fehler finden

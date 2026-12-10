@@ -1,0 +1,1001 @@
+{
+  "version": 1,
+  "meta": {
+    "id": "ungleichungen-training",
+    "title": "Training: Ungleichungen",
+    "locale": "de",
+    "askConfidence": false,
+    "askReasoning": false,
+    "navigation": "back",
+    "allowSkip": false,
+    "pools": [],
+    "sections": []
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "type": "start-simple",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "title": "Training: Ungleichungen",
+        "markdown": "Zehn Aufgaben zu Ungleichungen. Rechne im Heft mit. Bei einem Fehler bekommst du einen Hinweis und einen zweiten Versuch.",
+        "showOutline": false
+      }
+    },
+    {
+      "id": "t1",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Löse: $4x \\lt 28$",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$x \\lt 7$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$x \\gt 7$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Du teilst durch 4, also durch eine positive Zahl. Das Zeichen bleibt.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$x \\lt 24$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Hier wird nicht subtrahiert, sondern durch 4 geteilt.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$x \\lt 112$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Teile durch 4, statt mit 4 zu multiplizieren.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 140
+      }
+    },
+    {
+      "id": "hilfe-t1",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 140
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Teile beide Seiten durch $4$: $x \\lt 7$. Das Zeichen bleibt, denn $4$ ist positiv."
+      }
+    },
+    {
+      "id": "t2",
+      "type": "task-yes-no",
+      "data": {
+        "question": "Bei $x - 6 \\gt -9$ rechnest du $+ 6$. Musst du dabei das Zeichen umdrehen?",
+        "correctAnswer": false,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 280
+      }
+    },
+    {
+      "id": "hilfe-t2",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 280
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Beim Addieren und Subtrahieren bleibt das Zeichen immer. Es gilt $x \\gt -3$."
+      }
+    },
+    {
+      "id": "t3",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Löse: $-6x \\gt 18$",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$x \\lt -3$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$x \\gt -3$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Du teilst durch −6, also durch eine negative Zahl. Dreh das Zeichen um!",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$x \\gt 3$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "18 : (−6) = −3.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$x \\lt 3$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "18 : (−6) = −3.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 420
+      }
+    },
+    {
+      "id": "hilfe-t3",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 420
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Teile durch $-6$ und dreh das Zeichen um: $x \\lt -3$."
+      }
+    },
+    {
+      "id": "t4",
+      "type": "task-yes-no",
+      "data": {
+        "question": "Gehört $5$ zur Lösungsmenge von $2x + 1 \\lt 11$?",
+        "correctAnswer": false,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 560
+      }
+    },
+    {
+      "id": "hilfe-t4",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 560
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Setz ein: $2 \\cdot 5 + 1 = 11$. Aber $11 \\lt 11$ ist falsch. Die Grenze gehört nicht dazu."
+      }
+    },
+    {
+      "id": "t5",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Löse: $10 - 3x \\lt 4$",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$x \\gt 2$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$x \\lt 2$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Nach − 10 steht da −3x < −6. Beim Teilen durch −3 musst du das Zeichen umdrehen.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$x \\gt -2$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "−6 : (−3) = 2.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$x \\lt \\frac{14}{3}$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Subtrahiere 10 auf beiden Seiten, nicht addieren.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 700
+      }
+    },
+    {
+      "id": "hilfe-t5",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 700
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$-3x \\lt -6 \\; \\vert : (-3)$, Zeichen umdrehen: $x \\gt 2$."
+      }
+    },
+    {
+      "id": "t6",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Löse $3x - 5 \\gt x + 7$. Es ergibt sich $x \\gt \\square$. Welche Zahl gehört ins Kästchen?",
+        "expected": "6",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "1",
+            "feedback": {
+              "message": "Bring x auf eine Seite: 3x − x = 2x. Dann 2x > 12.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "3",
+            "feedback": {
+              "message": "Rechne auch + 5 auf beiden Seiten: 2x > 12.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 840
+      }
+    },
+    {
+      "id": "hilfe-t6",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 840
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$\\vert - x$: $2x - 5 \\gt 7$. $\\vert + 5$: $2x \\gt 12$. $\\vert : 2$: $x \\gt 6$."
+      }
+    },
+    {
+      "id": "t7",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Löse: $2(x + 4) \\lt 5x - 1$",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$x \\gt 3$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$x \\lt 3$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Nach dem Auflösen gilt 9 < 3x. Lies genau: x steht rechts, also x > 3.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$x \\gt \\frac{5}{3}$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Multipliziere die Klammer ganz aus: 2 · 4 = 8.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$x \\lt -3$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Prüfe mit x = 4: 12 < 19 ist wahr.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 980
+      }
+    },
+    {
+      "id": "hilfe-t7",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 980
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$2x + 8 \\lt 5x - 1$. $\\vert - 2x \\; \\vert + 1$: $9 \\lt 3x$, also $3 \\lt x$, d. h. $x \\gt 3$."
+      }
+    },
+    {
+      "id": "t8",
+      "type": "task-yes-no",
+      "data": {
+        "question": "Ist $-1$ eine Lösung von $-2x + 3 \\gt 4$?",
+        "correctAnswer": true,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1120
+      }
+    },
+    {
+      "id": "hilfe-t8",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1120
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Setz ein: $-2 \\cdot (-1) + 3 = 5$ und $5 \\gt 4$ ist wahr. Gelöst: $x \\lt -0{,}5$."
+      }
+    },
+    {
+      "id": "t9",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Welche ist die **größte ganze Zahl**, die $7 - 2x \\gt 0$ erfüllt?",
+        "expected": "3",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "4",
+            "feedback": {
+              "message": "Prüfe: 7 − 8 = −1, und −1 > 0 ist falsch.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "-4",
+            "feedback": {
+              "message": "Beim Teilen durch −2 drehst du das Zeichen um: x < 3,5.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "3,5",
+            "feedback": {
+              "message": "3,5 gehört nicht dazu und ist keine ganze Zahl.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1260
+      }
+    },
+    {
+      "id": "hilfe-t9",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1260
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$-2x \\gt -7 \\; \\vert : (-2)$, umdrehen: $x \\lt 3{,}5$. Die größte ganze Zahl darunter ist $3$."
+      }
+    },
+    {
+      "id": "t10",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Ein Handytarif kostet $5$ € Grundgebühr und $0{,}10$ € pro Minute. Die Rechnung soll unter $20$ € bleiben. $x$ ist die Anzahl der Minuten. Welche Ungleichung passt?",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$5 + 0{,}1x \\lt 20$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$5x + 0{,}1 \\lt 20$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Die 0,10 € fallen pro Minute an, also 0,1 · x.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$5 + 0{,}1x \\gt 20$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "„Unter 20 €“ heißt kleiner als 20.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$5 + 0{,}1 \\lt 20x$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Die Kosten stehen links, die 20 € rechts.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1400
+      }
+    },
+    {
+      "id": "hilfe-t10",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1400
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Kosten: $5 + 0{,}1x$. „Unter 20 €“: $5 + 0{,}1x \\lt 20$. Gelöst: $x \\lt 150$ Minuten."
+      }
+    },
+    {
+      "id": "ende",
+      "type": "end-tries",
+      "position": {
+        "x": 0,
+        "y": 1540
+      },
+      "data": {
+        "title": "Geschafft",
+        "markdown": "Schau in der Übersicht nach, was schon gut klappt.",
+        "showBreakdown": true,
+        "showScore": true,
+        "allowReview": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-start-t1",
+      "source": "start",
+      "target": "t1"
+    },
+    {
+      "id": "e-t1-a-falsch",
+      "source": "t1",
+      "target": "hilfe-t1",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t1",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t1-a-zurueck",
+      "source": "hilfe-t1",
+      "target": "t1",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t1"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t1-z-t2",
+      "source": "hilfe-t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t1-z-t2",
+      "source": "t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t2-a-falsch",
+      "source": "t2",
+      "target": "hilfe-t2",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t2",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t2-a-zurueck",
+      "source": "hilfe-t2",
+      "target": "t2",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t2"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t2-z-t3",
+      "source": "hilfe-t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t2-z-t3",
+      "source": "t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t3-a-falsch",
+      "source": "t3",
+      "target": "hilfe-t3",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t3",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t3-a-zurueck",
+      "source": "hilfe-t3",
+      "target": "t3",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t3"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t3-z-t4",
+      "source": "hilfe-t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t3-z-t4",
+      "source": "t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t4-a-falsch",
+      "source": "t4",
+      "target": "hilfe-t4",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t4",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t4-a-zurueck",
+      "source": "hilfe-t4",
+      "target": "t4",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t4"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t4-z-t5",
+      "source": "hilfe-t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t4-z-t5",
+      "source": "t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t5-a-falsch",
+      "source": "t5",
+      "target": "hilfe-t5",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t5",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t5-a-zurueck",
+      "source": "hilfe-t5",
+      "target": "t5",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t5"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t5-z-t6",
+      "source": "hilfe-t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t5-z-t6",
+      "source": "t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t6-a-falsch",
+      "source": "t6",
+      "target": "hilfe-t6",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t6",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t6-a-zurueck",
+      "source": "hilfe-t6",
+      "target": "t6",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t6"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t6-z-t7",
+      "source": "hilfe-t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t6-z-t7",
+      "source": "t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t7-a-falsch",
+      "source": "t7",
+      "target": "hilfe-t7",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t7",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t7-a-zurueck",
+      "source": "hilfe-t7",
+      "target": "t7",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t7"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t7-z-t8",
+      "source": "hilfe-t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t7-z-t8",
+      "source": "t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t8-a-falsch",
+      "source": "t8",
+      "target": "hilfe-t8",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t8",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t8-a-zurueck",
+      "source": "hilfe-t8",
+      "target": "t8",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t8"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t8-z-t9",
+      "source": "hilfe-t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t8-z-t9",
+      "source": "t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t9-a-falsch",
+      "source": "t9",
+      "target": "hilfe-t9",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t9",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t9-a-zurueck",
+      "source": "hilfe-t9",
+      "target": "t9",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t9"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t9-z-t10",
+      "source": "hilfe-t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t9-z-t10",
+      "source": "t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t10-a-falsch",
+      "source": "t10",
+      "target": "hilfe-t10",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t10",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t10-a-zurueck",
+      "source": "hilfe-t10",
+      "target": "t10",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t10"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t10-z-ende",
+      "source": "hilfe-t10",
+      "target": "ende"
+    },
+    {
+      "id": "e-t10-z-ende",
+      "source": "t10",
+      "target": "ende"
+    }
+  ]
+}
