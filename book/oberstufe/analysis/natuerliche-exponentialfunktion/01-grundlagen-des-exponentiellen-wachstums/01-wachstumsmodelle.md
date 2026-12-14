@@ -48,7 +48,7 @@ SetLabelMode(P_2, 1)
 
 Ein Auto fährt mit einer konstanten Geschwindigkeit von 60 km/h. Zu Beginn der Messung befindet sich das Auto 10 km vom Startpunkt entfernt. Stelle die Parameter $m$ und $n$ so ein, dass der Graph zur folgenden Situation passt: Nach einer Stunde hat das Auto 70 km zurückgelegt.
 
-:::collapsible{title="Lösung" id="392591"}
+:::protect{password="ana-10-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Graph der linearen Funktion sollte durch die Punkte $P_0 = (0, 10)$ und $P_1 = (1, 70)$ verlaufen. Das bedeutet, dass $m = 60$ und $n = 10$ sein müssen.
 
@@ -95,7 +95,7 @@ SetLabelMode(P_2, 1)
 
 Eine Population von Kaninchen vermehrt sich in einem geschützten Gebiet. Zu Beginn gibt es 10 Kaninchen. Die Anzahl der Kaninchen nimmt in jedem Monat quadratisch zu, da jedes Kaninchenpaar im Durchschnitt zwei neue Kaninchen zur Welt bringt, die wiederum nach einem Monat geschlechtsreif sind und sich ebenfalls vermehren. Stelle die Parameter $a$, $b$ und $c$ so ein, dass der Graph zur folgenden Situation passt: Zu Beginn gibt es 10 Kaninchen, nach einem Monat 40 Kaninchen und nach zwei Monaten 90 Kaninchen.
 
-:::collapsible{title="Lösung" id="392591q"}
+:::protect{password="ana-10-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Graph der quadratischen Funktion sollte durch die Punkte $P_0 = (0, 10)$, $P_1 = (1, 30)$ und $P_2 = (2, 90)$ verlaufen. Das bedeutet, dass $a = 20$, $b = 0$ und $c = 10$ sein müssen.
 
@@ -139,7 +139,7 @@ SetLabelMode(P_2, 1)
 
 Stelle die Parameter $a$ und $q$ so ein, dass der Graph zur folgenden Situation passt: Eine Population von Bakterien vermehrt sich jede Stunde um das Doppelte. Der Anfangswert beträgt 100 Bakterien.
 
-:::collapsible{title="Lösung" id="392591"}
+:::protect{password="ana-10-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Graph der Exponentialfunktion sollte durch die Punkte $P_0 = (0, 100)$, $P_1 = (1, 200)$ und $P_2 = (2, 400)$ verlaufen. Das bedeutet, dass $a = 100$ und $q = 2$ sein müssen.
 

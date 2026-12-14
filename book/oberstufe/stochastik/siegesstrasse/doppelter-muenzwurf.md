@@ -25,7 +25,7 @@ Gib die folgenden Ereignisse in Mengenschreibweise an.
 (6) $ A \setminus B $
 :::
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-04-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 (1) $ A \cup B = \{ WZ, ZW, ZZ \} $ \\
 
 (2) $ A \cap B = \{ WZ \} $ \\
@@ -69,7 +69,7 @@ Drücke die folgenden Ereignisse durch die Ereignisse $A$ und $B$ aus.
 (2) Mindestens eine Münze zeigt Zahl.
 :::
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-04-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 (1) $ \overline{A} \cap \overline{B} $ \\
 
 (2) $ A \cup B $ \\

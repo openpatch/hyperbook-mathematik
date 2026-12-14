@@ -15,7 +15,7 @@ B) Die Menge (Masse) an radioaktivem Material beim radioaktiven Zerfall.
 C) Die Kosten für die Stromnutzung bei einer jährlichen Grundgebühr und einem
 Preis für jede verbrauchte Kilowattstunde.
 
-:::collapsible{title="Lösung" id="204758"}
+:::protect{password="ana-13-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 A) Exponentielle Zunahme
 

@@ -23,7 +23,7 @@ Wobei $a$ das Anfangskapital, $q$ der Wachstumsfaktor und $t$ die Zeit in Jahren
 a) Berechne das Kapital nach neun Jahren, wenn 2000 € angelegt und die Zinsen
 angesammelt werden.
 
-:::collapsible{title="Lösung" id="630388"}
+:::protect{password="ana-14-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir kennen die Wachstumsrate $p = 5,2 \% = 0,052$ und das Anfangskapital $f(0) = 2000$. Aus der Wachstumsrate können wir den Wachstumsfaktor $q = 1 + p = 1,052$ berechnen. Die Funktion $f(t) = 2000 \cdot 1,052^t$ beschreibt das Kapital nach $t$ Jahren.
 
@@ -36,7 +36,7 @@ $$f(9) = 2000 \cdot 1,052^9 \approx 3156,25$$
 b) Ermittle, nach wie vielen Jahren man Euro-Millionär wäre, wenn man
 10.000 € anlegen und die Zinsen ansammeln würde.
 
-:::collapsible{title="Lösung" id="6303881"}
+:::protect{password="ana-14-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir nutzen die Funktion $f(t) = 10000 \cdot 1,052^t$ und setzen $f(t) = 1000000$:
 
@@ -61,7 +61,7 @@ Nach ungefähr 91 Jahren wären wir Euro-Millionär.
 c) Alina schlägt vor, doppelt so viel Geld anzulegen, also 20.000 €, damit es nur halb
 so lange dauert, bis man Euro-Millionär ist. Beurteile diesen Vorschlag.
 
-:::collapsible{title="Lösung" id="854768"}
+:::protect{password="ana-14-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir setzen $f(t) = 20000 \cdot 1,052^t = 1000000$:
 
@@ -99,7 +99,7 @@ Wobei $a$ das Anfangskapital, $q$ der Wachstumsfaktor und $t$ die Zeit in Jahren
 a) Berechnen Sie, wie viel mg des radioaktiven Stoffes nach drei Jahren vorhanden
 sind.
 
-:::collapsible{title="Lösung" id="414544"}
+:::protect{password="ana-14-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir kennen die Halbwertszeit $30$ Jahre und die Anfangsmenge von $ 250 mg $. Das heißt nach $30$ Jahren ist nur noch die Hälfte der Menge vorhanden, also $125 mg$. Damit kann man den Wachstumsfaktor $q$ berechnen:
 
@@ -123,7 +123,7 @@ Das bedeutet, dass nach drei Jahren noch etwa 233,26 mg des radioaktiven Stoffes
 
 b) Ermitteln Sie, nach wie vielen Jahren nur noch 50 mg vorhanden sind.
 
-:::collapsible{title="Lösung" id="4145441"}
+:::protect{password="ana-14-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir setzen $f(t) = 250 \cdot \left(\sqrt[30]{\frac{1}{2}}\right)^t = 50$:
 

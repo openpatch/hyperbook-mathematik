@@ -20,7 +20,7 @@ Den Flächeninhalt eines Parallelogramms können wir berechnen, indem wir die :t
 
 1. Gib an, welche geometrische Form entstanden ist.
 
-:::collapsible{title="Lösung" id="904197"}
+:::protect{password="geo-01-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Rechteck
 
@@ -28,7 +28,7 @@ Rechteck
 
 2. Gib an, wie der Flächeninhalt dieser geometrischen Form berechnet werden kann.
 
-:::collapsible{title="Lösung" id="784905"}
+:::protect{password="geo-01-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ A = h_a * a $$
 
@@ -40,7 +40,7 @@ Die :t[Höhe]{#höhe} in einen Parallelogramm muss nicht immer inhalb des Parall
 
 1. Beschreibe wie sich der Flächeninhalt verändert, wenn die Höhe verschoben wird.
 
-:::collapsible{title="Lösung" id="287416"}
+:::protect{password="geo-01-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Flächeninhalt ändert sich nicht, da die Höhe $$ h_a $$ und die Seite $$ a $$ immer gleich lang bleiben.
 

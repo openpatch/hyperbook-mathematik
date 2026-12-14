@@ -187,7 +187,7 @@ a) $36$ $\quad$ b) $-36$ $\quad$ c) $-2$ $\quad$ d) $-\frac{1}{8}$
 
 :::
 
-::::collapsible{title="Lösungsbeispiele" id="rz-mul-loes-4"}
+::::protect{password="ratz-05-1" description="Lösungsbeispiele. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 a) $4 \cdot 9$, $(-4) \cdot (-9)$, $(-6) \cdot (-6)$, $0{,}5 \cdot 72$
 b) $4 \cdot (-9)$, $(-4) \cdot 9$, $(-6) \cdot 6$, $(-0{,}5) \cdot 72$

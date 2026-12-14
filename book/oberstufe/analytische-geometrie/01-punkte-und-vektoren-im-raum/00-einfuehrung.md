@@ -49,7 +49,7 @@ Betrachte die folgenden Punkte im dreidimensionalen Raum:
 
 1. Wie viele Koordinaten benötigt man zur Beschreibung eines Punktes im Raum?
 
-:::collapsible{title="Lösung" id="a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-01-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Im dreidimensionalen Raum benötigt man drei Koordinaten: x-, y- und z-Koordinate.
 
@@ -57,7 +57,7 @@ Im dreidimensionalen Raum benötigt man drei Koordinaten: x-, y- und z-Koordinat
 
 2. Welche Achsen gibt es in einem dreidimensionalen Koordinatensystem?
 
-:::collapsible{title="Lösung" id="b0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-01-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Es gibt drei Achsen:
 - x-Achse (horizontale Achse)
@@ -68,7 +68,7 @@ Es gibt drei Achsen:
 
 3. Bestimme den Vektor $$ \vec{AB} $$ von A nach B.
 
-:::collapsible{title="Lösung" id="c0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-01-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \vec{AB} = B - A = \begin{pmatrix}5\\1\\4\end{pmatrix} - \begin{pmatrix}2\\3\\1\end{pmatrix} = \begin{pmatrix}3\\-2\\3\end{pmatrix} $$
 

@@ -12,25 +12,25 @@ lang: de
 
 ## Neue Wege S. 126 Nr. 3
 
-:::collapsible{id="134920412" title="Lösungen zu a"}
+:::protect{password="ratz-01-1" description="Lösungen zu a. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 6, 12, 20, -80, -120, -60
 
 :::
 
-:::collapsible{id="13492112" title="Lösungen zu b"}
+:::protect{password="ratz-01-2" description="Lösungen zu b. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 -11,-11,-36,-36,-25,-25
 
 :::
 
-:::collapsible{id="13492112900" title="Lösungen zu c"}
+:::protect{password="ratz-01-3" description="Lösungen zu c. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 184, -1076, -189, -510, 410, -4050
 
 :::
 
-:::collapsible{id="1349211290asd0" title="Lösungen zu d"}
+:::protect{password="ratz-01-4" description="Lösungen zu d. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 0, 22, 0, 0, -22, -22
 
@@ -38,7 +38,7 @@ lang: de
 
 ## Neue Wege S. 126 Nr. 5
 
-:::collapsible{id="13492041asd2" title="Lösungen zu a"}
+:::protect{password="ratz-01-5" description="Lösungen zu a. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ -7,8 - (-4) = -3,8 $$
 
@@ -50,7 +50,7 @@ $$ -12,5 -(-3,5) = -9 $$
 
 :::
 
-:::collapsible{id="13492adas112" title="Lösungen zu b"}
+:::protect{password="ratz-01-6" description="Lösungen zu b. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ +15 - (-7) = 22 $$
 
@@ -62,7 +62,7 @@ $$ 43 + (-4,5) = +38,5 $$
 
 :::
 
-:::collapsible{id="13492112asda900" title="Lösungen zu c"}
+:::protect{password="ratz-01-7" description="Lösungen zu c. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ +\frac{7}{15} - (+ \frac{2}{3}) = - \frac{1}{5} $$
 
@@ -76,7 +76,7 @@ $$ +3,25 - (-1,75) = 5 $$
 
 ## Neue Wege S. 126 Nr. 7
 
-:::collapsible{id="13492112asdaqejk900" title="Lösungen"}
+:::protect{password="ratz-01-8" description="Lösungen. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Bei einigen Aufgaben gibt es mehrere Möglichkeiten
 

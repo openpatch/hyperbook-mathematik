@@ -15,7 +15,7 @@ Berechne den Schnittwinkel der gegebenen Geraden. Gehe davon aus, dass die Gerad
 1. $$ g_1: \vec{x} = \begin{pmatrix}0\\2\\3\end{pmatrix} + t \cdot \begin{pmatrix}1\\1\\0\end{pmatrix} $$
    $$ g_2: \vec{x} = \begin{pmatrix}0\\1\\2\end{pmatrix} + s \cdot \begin{pmatrix}0\\1\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="14eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren: $$ \vec{v_1} = \begin{pmatrix}1\\1\\0\end{pmatrix} $$, $$ \vec{v_2} = \begin{pmatrix}0\\1\\1\end{pmatrix} $$
 
@@ -32,7 +32,7 @@ Schnittwinkel: $$ \alpha = \arccos\left(\frac{1}{2}\right) = 60° $$
 2. $$ h_1: \vec{x} = \begin{pmatrix}2\\1\\3\end{pmatrix} + t \cdot \begin{pmatrix}1\\-1\\2\end{pmatrix} $$
    $$ h_2: \vec{x} = \begin{pmatrix}1\\3\\1\end{pmatrix} + s \cdot \begin{pmatrix}2\\2\\-1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="24eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren: $$ \vec{v_1} = \begin{pmatrix}1\\-1\\2\end{pmatrix} $$, $$ \vec{v_2} = \begin{pmatrix}2\\2\\-1\end{pmatrix} $$
 
@@ -55,7 +55,7 @@ Bestimme die Lagebeziehung der Geraden und berechne ggf. den Schnittwinkel.
 1. $$ g_1: \vec{x} = \begin{pmatrix}1\\2\\0\end{pmatrix} + t \cdot \begin{pmatrix}2\\-1\\3\end{pmatrix} $$
    $$ g_2: \vec{x} = \begin{pmatrix}3\\0\\6\end{pmatrix} + s \cdot \begin{pmatrix}4\\-2\\6\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="34eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren vergleichen:
 $$ \vec{v_2} = \begin{pmatrix}4\\-2\\6\end{pmatrix} = 2 \cdot \begin{pmatrix}2\\-1\\3\end{pmatrix} = 2 \cdot \vec{v_1} $$
@@ -67,7 +67,7 @@ Die Richtungsvektoren sind linear abhängig → **Geraden sind parallel**. Sie s
 2. $$ g_3: \vec{x} = \begin{pmatrix}0\\0\\2\end{pmatrix} + t \cdot \begin{pmatrix}1\\0\\1\end{pmatrix} $$
    $$ g_4: \vec{x} = \begin{pmatrix}1\\0\\0\end{pmatrix} + s \cdot \begin{pmatrix}1\\2\\-1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="44eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Die Geraden schneiden sich, wenn es $t$ und $s$ gibt, so dass:
 
@@ -123,7 +123,7 @@ Gegeben: $$ g: \vec{x} = \begin{pmatrix}1\\2\\3\end{pmatrix} + t \cdot \begin{pm
 
 Finde eine Gerade $h$, die orthogonal zu $g$ ist und durch den Punkt $P(0|0|0)$ verläuft.
 
-:::collapsible{title="Lösung" id="54eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Für Orthogonalität muss der Richtungsvektor $\vec{w}$ von $h$ senkrecht zu $\vec{v} = \begin{pmatrix}2\\1\\1\end{pmatrix}$ stehen.
 
@@ -154,7 +154,7 @@ Zwei Straßen verlaufen entlang der Geraden:
 
 Unter welchem Winkel kreuzen sich die Straßen?
 
-:::collapsible{title="Lösung" id="64eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren: $$ \vec{v_A} = \begin{pmatrix}3\\1\\0\end{pmatrix} $$, $$ \vec{v_B} = \begin{pmatrix}1\\4\\0\end{pmatrix} $$
 
@@ -176,7 +176,7 @@ Die Sparren eines Daches verlaufen entlang der Richtungen:
 
 Unter welchem Winkel treffen sich die Sparren am First?
 
-:::collapsible{title="Lösung" id="74eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Skalarprodukt: $$ \vec{r_1} \cdot \vec{r_2} = 4 \cdot 0 + 0 \cdot 4 + (-1) \cdot (-1) = 1 $$
 
@@ -200,7 +200,7 @@ Bestimme $k$ so, dass die Geraden orthogonal sind:
 $$ g_1: \vec{x} = \begin{pmatrix}1\\2\\0\end{pmatrix} + t \cdot \begin{pmatrix}1\\k\\2\end{pmatrix} $$
 $$ g_2: \vec{x} = \begin{pmatrix}0\\1\\1\end{pmatrix} + s \cdot \begin{pmatrix}2\\1\\-1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="84eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Für Orthogonalität: $$ \vec{v_1} \cdot \vec{v_2} = 0 $$
 
@@ -216,7 +216,7 @@ Bestimme $a$ so, dass der Schnittwinkel 60° beträgt:
 $$ h_1: \vec{x} = \vec{p} + t \cdot \begin{pmatrix}1\\0\\0\end{pmatrix} $$
 $$ h_2: \vec{x} = \vec{q} + s \cdot \begin{pmatrix}1\\a\\0\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="94eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-10-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren: $$ \vec{v_1} = \begin{pmatrix}1\\0\\0\end{pmatrix} $$, $$ \vec{v_2} = \begin{pmatrix}1\\a\\0\end{pmatrix} $$
 

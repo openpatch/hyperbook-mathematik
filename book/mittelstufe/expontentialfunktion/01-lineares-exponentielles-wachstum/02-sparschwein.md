@@ -52,7 +52,7 @@ Beispielrechnung mit $p\% = 2\% = 0,02$
 1. Übertrage die beiden Möglichkeiten in dein Heft und fülle die Tabelle aus.
 2. Versuche eine Formel zu finden, die das Guthaben nach $n$ Jahren berechnet.
 
-:::collapsible{title="Lösung: Formel für die 1. Möglichkeit" id="124321521523"}
+:::protect{password="expo-01-1" description="Lösung: Formel für die 1. Möglichkeit. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Das Startkapital beträgt $K_{0} = 1000 €$, der Betrag nimmt jedes Jahr um den festen Wert d = 50€ zu. Diese Zunahme erfolgt über n = 18 Jahre.
 
@@ -69,7 +69,7 @@ Bei diesem Kapitalwachstum handelt es sich um ein lineares Wachstum.
 
 :::
 
-:::collapsible{title="Lösung: Formel für die 2. Möglichkeit" id="124321521522343"}
+:::protect{password="expo-01-2" description="Lösung: Formel für die 2. Möglichkeit. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Das Startkapital beträgt $K_{0} = 1000 €$, der Betrag nimmt jedes Jahr um den gleichen Faktor $q=100\%+5\% = 105\% = 1,05$ zu. Diese Zunahme erfolgt über n = 18 Jahre.
 $$$

@@ -14,7 +14,7 @@ Stelle die Parameterform der Ebene auf, die durch die gegebenen drei Punkte verl
 
 1. $$ A(1|0|3) $$, $$ B(0|2|1) $$ und $$ C(2|2|4) $$
 
-:::collapsible{title="Lösung" id="15eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \vec{OA} = \begin{pmatrix}1\\0\\3\end{pmatrix} $$
 
@@ -28,7 +28,7 @@ Stelle die Parameterform der Ebene auf, die durch die gegebenen drei Punkte verl
 
 2. $$ A(0|1|2) $$, $$ B(3|3|3) $$ und $$ C(-1|1|4) $$
 
-:::collapsible{title="Lösung" id="25eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \begin{pmatrix}0\\1\\2\end{pmatrix} $$
 
@@ -42,7 +42,7 @@ Stelle die Parameterform der Ebene auf, die durch die gegebenen drei Punkte verl
 
 3. $$ P(2|-1|0) $$, $$ Q(1|1|2) $$ und $$ R(0|0|1) $$
 
-:::collapsible{title="Lösung" id="35eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \begin{pmatrix}2\\-1\\0\end{pmatrix} $$
 
@@ -64,7 +64,7 @@ Ebene: $$ E: \vec{x} = \begin{pmatrix}1\\2\\0\end{pmatrix} + r \cdot \begin{pmat
 
 1. $$ P(2|2|1) $$
 
-:::collapsible{title="Lösung" id="45eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Ansatz: $$ \begin{pmatrix}2\\2\\1\end{pmatrix} = \begin{pmatrix}1\\2\\0\end{pmatrix} + r \cdot \begin{pmatrix}1\\0\\1\end{pmatrix} + s \cdot \begin{pmatrix}0\\1\\2\end{pmatrix} $$
 
@@ -86,7 +86,7 @@ $$
 
 2. $$ Q(1|4|4) $$
 
-:::collapsible{title="Lösung" id="55eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Ansatz: $$ \begin{pmatrix}1\\4\\4\end{pmatrix} = \begin{pmatrix}1\\2\\0\end{pmatrix} + r \cdot \begin{pmatrix}1\\0\\1\end{pmatrix} + s \cdot \begin{pmatrix}0\\1\\2\end{pmatrix} $$
 
@@ -113,7 +113,7 @@ Stelle die Parameterform der Ebene auf, die durch die Gerade und den gegebenen P
 1. Gerade: $$ g: \vec{x} = \begin{pmatrix}2\\1\\-3\end{pmatrix} + r \cdot \begin{pmatrix}-1\\3\\1\end{pmatrix} $$
    Punkt: $$ A(0|0|1) $$
 
-:::collapsible{title="Lösung" id="65eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \begin{pmatrix}0\\0\\1\end{pmatrix} $$ (der gegebene Punkt)
 
@@ -129,7 +129,7 @@ Stelle die Parameterform der Ebene auf, die durch die Gerade und den gegebenen P
 2. Gerade: $$ h: \vec{x} = \begin{pmatrix}1\\0\\2\end{pmatrix} + t \cdot \begin{pmatrix}1\\1\\0\end{pmatrix} $$
    Punkt: $$ B(0|2|0) $$
 
-:::collapsible{title="Lösung" id="75eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \begin{pmatrix}0\\2\\0\end{pmatrix} $$
 
@@ -149,7 +149,7 @@ Prüfe, ob die Spannvektoren linear unabhängig sind und eine Ebene aufspannen.
 
 1. $$ \vec{u} = \begin{pmatrix}2\\1\\3\end{pmatrix} $$ und $$ \vec{v} = \begin{pmatrix}4\\2\\6\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="85eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Prüfung: $$ \vec{v} = k \cdot \vec{u} $$?
 
@@ -165,7 +165,7 @@ Sie spannen **keine Ebene** auf, sondern nur eine Gerade.
 
 2. $$ \vec{u} = \begin{pmatrix}1\\0\\1\end{pmatrix} $$ und $$ \vec{v} = \begin{pmatrix}0\\1\\-1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="95eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Prüfung: Ist $$ \vec{v} = k \cdot \vec{u} $$ für ein $k$?
 
@@ -193,7 +193,7 @@ Ein Dach wird durch drei Punkte definiert:
 
 Stelle die Parameterform der Dachfläche auf.
 
-:::collapsible{title="Lösung" id="a5eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-10" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Stützvektor**: $$ \vec{a} = \begin{pmatrix}5\\10\\8\end{pmatrix} $$
 
@@ -213,7 +213,7 @@ $$ A(0|0|1) $$, $$ B(2|0|1) $$, $$ C(1|1{,}5|1) $$
 1. Stelle die Parameterform der Tischplatte auf.
 2. Liegt der Punkt $$ P(1|0{,}5|1) $$ auf der Tischplatte?
 
-:::collapsible{title="Lösung" id="b5eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-12-11" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 1. **Parameterform**:
    
@@ -258,7 +258,7 @@ Wähle den Vektor zwischen dem Punkt P und dem Aufpunkt der Geraden als zweiten 
 :::
 
 
-:::collapsible{title="Lösung" id="185668"}
+:::protect{password="ageo-12-12" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$
 
@@ -290,7 +290,7 @@ Nimm die Richtungsvektoren der Geraden als Spannvektoren der Ebene.
 
 :::
 
-:::collapsible{title="Lösung" id="424749"}
+:::protect{password="ageo-12-13" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$
 
@@ -328,7 +328,7 @@ Wähle die Aufpunkte der Geraden und einen weiteren zum Beispiel für $s = 1$.
 
 :::
 
-:::collapsible{title="Lösung" id="861434"}
+:::protect{password="ageo-12-14" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$
 

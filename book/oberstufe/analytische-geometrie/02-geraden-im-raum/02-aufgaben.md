@@ -14,7 +14,7 @@ Stelle die Parameterform der Geraden auf, die durch die gegebenen Punkte verläu
 
 1. $$ A(1|2|3) $$ und $$ B(4|1|7) $$
 
-:::collapsible{title="Lösung" id="12eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektor: $$ \vec{AB} = \begin{pmatrix}4-1\\1-2\\7-3\end{pmatrix} = \begin{pmatrix}3\\-1\\4\end{pmatrix} $$
 
@@ -24,7 +24,7 @@ Geradengleichung: $$ g: \vec{x} = \begin{pmatrix}1\\2\\3\end{pmatrix} + t \cdot 
 
 2. $$ P(0|1|-2) $$ und $$ Q(3|4|1) $$
 
-:::collapsible{title="Lösung" id="22eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektor: $$ \vec{PQ} = \begin{pmatrix}3-0\\4-1\\1-(-2)\end{pmatrix} = \begin{pmatrix}3\\3\\3\end{pmatrix} $$
 
@@ -36,7 +36,7 @@ Geradengleichung: $$ g: \vec{x} = \begin{pmatrix}0\\1\\-2\end{pmatrix} + t \cdot
 
 3. $$ M(-2|0|5) $$ und $$ N(1|3|-1) $$
 
-:::collapsible{title="Lösung" id="32eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektor: $$ \vec{MN} = \begin{pmatrix}1-(-2)\\3-0\\-1-5\end{pmatrix} = \begin{pmatrix}3\\3\\-6\end{pmatrix} $$
 
@@ -58,7 +58,7 @@ Gerade: $$ g: \vec{x} = \begin{pmatrix}2\\1\\3\end{pmatrix} + t \cdot \begin{pma
 
 Punkte: a) $$ P(3|3|2) $$, b) $$ Q(4|5|1) $$, c) $$ R(1|-1|4) $$
 
-:::collapsible{title="Lösung" id="42eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 a) Für $$ P(3|3|2) $$:
    $$ \begin{pmatrix}3\\3\\2\end{pmatrix} = \begin{pmatrix}2\\1\\3\end{pmatrix} + t \cdot \begin{pmatrix}1\\2\\-1\end{pmatrix} $$
@@ -94,7 +94,7 @@ Untersuche die Lagebeziehung der Geradenpaare.
 1. $$ g_1: \vec{x} = \begin{pmatrix}1\\2\\0\end{pmatrix} + t \cdot \begin{pmatrix}2\\1\\3\end{pmatrix} $$
    $$ g_2: \vec{x} = \begin{pmatrix}3\\0\\1\end{pmatrix} + s \cdot \begin{pmatrix}4\\2\\6\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="52eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren prüfen:
 $$ \vec{v_2} = \begin{pmatrix}4\\2\\6\end{pmatrix} = 2 \cdot \begin{pmatrix}2\\1\\3\end{pmatrix} = 2 \cdot \vec{v_1} $$
@@ -116,7 +116,7 @@ Widerspruch → **Geraden sind echt parallel**.
 2. $$ g_3: \vec{x} = \begin{pmatrix}1\\0\\2\end{pmatrix} + t \cdot \begin{pmatrix}1\\1\\1\end{pmatrix} $$
    $$ g_4: \vec{x} = \begin{pmatrix}0\\1\\1\end{pmatrix} + s \cdot \begin{pmatrix}2\\0\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="62eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Richtungsvektoren sind nicht linear abhängig → Geraden sind nicht parallel.
 
@@ -147,7 +147,7 @@ Berechne die Schnittpunkte der Geraden, falls sie existieren.
 $$ h_1: \vec{x} = \begin{pmatrix}2\\1\\4\end{pmatrix} + r \cdot \begin{pmatrix}1\\2\\-1\end{pmatrix} $$
 $$ h_2: \vec{x} = \begin{pmatrix}1\\3\\2\end{pmatrix} + u \cdot \begin{pmatrix}2\\-1\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="72eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Gleichsetzen:
 $$ \begin{pmatrix}2+r\\1+2r\\4-r\end{pmatrix} = \begin{pmatrix}1+2u\\3-u\\2+u\end{pmatrix} $$
@@ -180,7 +180,7 @@ Ein Flugzeug startet am Punkt $$ A(100|200|5) $$ (Koordinaten in km) und fliegt 
 1. Stelle die Flugbahn als Gerade dar.
 2. Wo befindet sich das Flugzeug nach 2 Stunden bei einer Geschwindigkeit von 500 km/h?
 
-:::collapsible{title="Lösung" id="82eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-04-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 1. Flugbahn: $$ g: \vec{x} = \begin{pmatrix}100\\200\\5\end{pmatrix} + t \cdot \begin{pmatrix}3\\1\\0{,}2\end{pmatrix} $$
 

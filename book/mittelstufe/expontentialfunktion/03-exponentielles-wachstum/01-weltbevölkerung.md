@@ -14,13 +14,13 @@ Wie viele Menschen leben im Jahr 2030 auf der Erde?
 
 Stelle diese Situation auf verschiedene Arten dar: Wertetabelle, Funktionsgleichung, Graph.
 
-:::collapsible{title="Lösung zur Wertetabelle" id="831425"}
+:::protect{password="expo-02-1" description="Lösung zur Wertetabelle. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 ![](https://projekte.zum.de/images/thumb/6/64/Weltbev%C3%B6lkerung_Wertetabelle_neu.png/600px-Weltbev%C3%B6lkerung_Wertetabelle_neu.png)
 
 :::
 
-:::collapsible{title="Lösung zur Funktionsgleichung" id="634138"}
+:::protect{password="expo-02-2" description="Lösung zur Funktionsgleichung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Prognose für das Jahr 2030: $n = 2030 - 2019 = 11$ Jahre.
 
@@ -32,7 +32,7 @@ $W_{11} \approx 8,83$ Milliarden Menschen
 
 :::
 
-:::collapsible{title="Lösung zum Graph" id="475857"}
+:::protect{password="expo-02-3" description="Lösung zum Graph. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 ![](https://projekte.zum.de/images/thumb/c/ca/Weltbev%C3%B6lkerung_Entwicklung_Graph.png/500px-Weltbev%C3%B6lkerung_Entwicklung_Graph.png)
 

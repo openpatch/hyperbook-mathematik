@@ -28,7 +28,7 @@ Für das Spiel Pinball 3D soll die Tischebene modelliert werden. Der Tisch hat d
 ::::
 
 
-:::collapsible{title="Lösung: Parameterform" id="410366"}
+:::protect{password="ageo-13-1" description="Lösung: Parameterform. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Je nachdem welche Punkte du zum Aufstellen der Ebene benutzt hast, sind verschiedene Parameterformen richtig. Hier sind ein paar Lösungen aufgelistet:
 
@@ -59,7 +59,7 @@ $$
 
 :::
 
-:::collapsible{title="Lösung: Punkt in der Ebene" id="846727"}
+:::protect{password="ageo-13-2" description="Lösung: Punkt in der Ebene. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wir überprüfen, ob $D(80|0|10)$ in der Ebene $E_{Tisch}$ liegt.
 

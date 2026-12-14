@@ -54,7 +54,7 @@ Stelle dir vor, du willst den Flugweg eines Flugzeugs beschreiben, das vom Flugh
 
 1. Welche Informationen benötigst du, um eine Gerade im Raum eindeutig zu beschreiben?
 
-:::collapsible{title="Lösung" id="a2eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-03-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Du benötigst:
 - Einen Punkt auf der Geraden (z.B. Startpunkt)
@@ -64,7 +64,7 @@ Du benötigst:
 
 2. Wie unterscheidet sich eine Gerade im Raum von einer Geraden in der Ebene?
 
-:::collapsible{title="Lösung" id="b2eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-03-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 - In der Ebene: Gerade wird durch Gleichung $y = mx + b$ oder $ax + by = c$ beschrieben
 - Im Raum: Gerade wird durch Parameterform mit Ortsvektor und Richtungsvektor beschrieben
@@ -73,7 +73,7 @@ Du benötigst:
 
 3. Können sich zwei Geraden im Raum schneiden, ohne sich zu kreuzen?
 
-:::collapsible{title="Lösung" id="c2eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-03-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Ja! Im Raum gibt es verschiedene Möglichkeiten:
 - Geraden können sich schneiden (haben einen gemeinsamen Punkt)

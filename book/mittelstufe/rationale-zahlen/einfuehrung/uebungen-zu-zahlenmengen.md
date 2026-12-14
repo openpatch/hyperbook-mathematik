@@ -8,7 +8,7 @@ lang: de
 
 ## Neue Wege 7 S. 122 Nr. 6
 
-:::collapsible{id="123" title="Lösungen"}
+:::protect{password="ratz-02-1" description="Lösungen. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 a) $\mathbb{Q}$
 

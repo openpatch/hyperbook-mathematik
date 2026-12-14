@@ -21,7 +21,7 @@ $$
 \end{array}
 $$
 
-:::collapsible{title="Lösung" id="947512"}
+:::protect{password="ana-12-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Quadratisches Wachstum, da
 
@@ -55,7 +55,7 @@ $$
 \end{array}
 $$
 
-:::collapsible{title="Lösung" id="9475sada12"}
+:::protect{password="ana-12-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 lineares Wachstum, da
 
@@ -92,7 +92,7 @@ $$
 \end{array}
 $$
 
-:::collapsible{title="Lösung" id="9475sadsa12"}
+:::protect{password="ana-12-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 exponentielle Zunahme, da
 
@@ -129,7 +129,7 @@ $$
 \end{array}
 $$
 
-:::collapsible{title="Lösung" id="9475sadsa12a"}
+:::protect{password="ana-12-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 exponentielle Abnahme, da
 

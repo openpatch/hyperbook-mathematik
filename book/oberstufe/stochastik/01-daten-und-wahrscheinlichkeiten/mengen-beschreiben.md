@@ -43,7 +43,7 @@ Gib das Ereignis in Mengenschreibweise an und beschreibe die Menge in Worten.
 (6) $ E \setminus F $
 :::
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-02-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 (1) $ E \cup F = \{ 1, 2, 4, 6, 8 \} $ \\
 Die Menge aller Kugeln, die in E oder in F sind.
@@ -81,7 +81,7 @@ Bestimme die Wahrscheinlichkeiten der Ereignisse.
 (6) $ P(E \setminus F) $
 :::
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-02-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 (1) $ P(E) = \frac{3}{8} $
 

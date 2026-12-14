@@ -18,7 +18,7 @@ Schreibe die folgenden Exponentialfunktionen in die Form $f(x) = a \cdot e^{b \c
 
 a) $f(x) = 3^{x}$
 
-:::collapsible{title="Lösung" id="934499"}
+:::protect{password="ana-15-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 3^{x} = e^{\ln(3) \cdot x}$
 
@@ -26,7 +26,7 @@ $ f(x) = 3^{x} = e^{\ln(3) \cdot x}$
 
 b) $f(x) = 5 \cdot 2^{x}$
 
-:::collapsible{title="Lösung" id="934500"}
+:::protect{password="ana-15-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 5 \cdot 2^{x} = 5 \cdot e^{\ln(2) \cdot x}$
 
@@ -34,7 +34,7 @@ $ f(x) = 5 \cdot 2^{x} = 5 \cdot e^{\ln(2) \cdot x}$
 
 c) $f(x) = 2 \cdot 1,5^{x} + 1$
 
-:::collapsible{title="Lösung" id="934501"}
+:::protect{password="ana-15-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 2 \cdot 1,5^{x} + 1 = 2 \cdot e^{\ln(1,5) \cdot x} + 1$
 
@@ -58,7 +58,7 @@ Gegeben sind verschiedene Sachsituationen, die mit Exponentialfunktionen beschri
 
 a) Ein Bakterium verdoppelt sich jede Stunde. Zu Beginn sind 8 Bakterien vorhanden.
 
-:::collapsible{title="Lösung: Exponentialfunktion" id="460053"}
+:::protect{password="ana-15-4" description="Lösung: Exponentialfunktion. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Anfangswert: $a = 8$
 
@@ -68,7 +68,7 @@ Exponentialfunktion: $f(x) = 8 \cdot 2^{x}$
 
 :::
 
-:::collapsible{title="Lösung: Exponentialfunktion umschreiben" id="460054"}
+:::protect{password="ana-15-5" description="Lösung: Exponentialfunktion umschreiben. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 8 \cdot 2^{x} = 8 \cdot e^{\ln(2) \cdot x}$
 
@@ -76,7 +76,7 @@ $ f(x) = 8 \cdot 2^{x} = 8 \cdot e^{\ln(2) \cdot x}$
 
 b) 1000 Euro werden jedes Jahr um 5% verzinst.
 
-:::collapsible{title="Lösung: Exponentialfunktion" id="460055"}
+:::protect{password="ana-15-6" description="Lösung: Exponentialfunktion. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Anfangswert: $a = 1000$
 
@@ -86,7 +86,7 @@ Exponentialfunktion: $f(x) = 1000 \cdot 1,05^{x}$
 
 :::
 
-:::collapsible{title="Lösung: Exponentialfunktion umschreiben" id="460056"}
+:::protect{password="ana-15-7" description="Lösung: Exponentialfunktion umschreiben. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 1000 \cdot 1,05^{x} = 1000 \cdot e^{\ln(1,05) \cdot x}$
 
@@ -94,7 +94,7 @@ $ f(x) = 1000 \cdot 1,05^{x} = 1000 \cdot e^{\ln(1,05) \cdot x}$
 
 c) Ein Medikament wird jede Stunde um 10% abgebaut. Zu Beginn sind 1000 mg des Medikaments im Körper.
 
-:::collapsible{title="Lösung: Exponentialfunktion" id="460057"}
+:::protect{password="ana-15-8" description="Lösung: Exponentialfunktion. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Anfangswert: $a = 1000$
 
@@ -104,7 +104,7 @@ Exponentialfunktion: $f(x) = 1000 \cdot 0,9^{x}$
 
 :::
 
-:::collapsible{title="Lösung: Exponentialfunktion umschreiben" id="460058"}
+:::protect{password="ana-15-9" description="Lösung: Exponentialfunktion umschreiben. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $ f(x) = 1000 \cdot 0,9^{x} = 1000 \cdot e^{\ln(0,9) \cdot x}$
 

@@ -14,7 +14,7 @@ Die Bevölkerung in Indien beträgt zur Zeit 1,38 Milliarden Menschen (2020). Di
 
 Berechne, wie viele Einwohner in Indien im Jahr 2025 leben werden.
 
-:::collapsible{title="Lösung" id="328093"}
+:::protect{password="expo-03-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Gegeben: $W_{2020} = 1,38 \ Mrd$, $p\% = 0,8\% = 0,008$, also ist $q = 1 + 0,008= 1,008$; $n = 5$.
 
@@ -51,7 +51,7 @@ Im Jahr 2021 ist die Fläche der Arktis mit 4,7 Mio km² deutlich kleiner als no
 
 Berechne wie groß die Fläche vor 30 Jahren war.
 
-:::collapsible{title="Lösung" id="328091"}
+:::protect{password="expo-03-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Gegeben: $W_{30} = 4,7 \ Mio \ km^2$, $p\% = -1,7\% = -0,017$, also ist $q = 1 - 0,017= 0,983$; $n = 30$.
 
@@ -86,7 +86,7 @@ Die Miete für eine Wohnung stieg innerhalb von 5 Jahren von 600€ auf 730€.
 
 Berechne, um wie viel Prozent die Miete jährlich gestiegen ist.
 
-:::collapsible{title="Lösung" id="328094"}
+:::protect{password="expo-03-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Gegeben: $W_0 = 600€$, $W_5 = 730€$; $n = 5$.
 

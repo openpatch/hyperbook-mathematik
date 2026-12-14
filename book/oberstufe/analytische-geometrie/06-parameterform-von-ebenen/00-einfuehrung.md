@@ -74,7 +74,7 @@ Die dargestellte Ebene kann durch drei Punkte A, B und C definiert werden.
 
 2. Verändere die Parameter r und s. Beschreibe was passiert. Lasse dir auch die Spur anzeigen.
 
-:::collapsible{title="Lösung" id="a5eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-11-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 **Bestandteile der Visualisierung**:
 - Punkt A (Stützpunkt)
@@ -91,7 +91,7 @@ Die dargestellte Ebene kann durch drei Punkte A, B und C definiert werden.
 
 3. Was passiert, wenn beide Parameter gleichzeitig verändert werden?
 
-:::collapsible{title="Lösung" id="b5eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-11-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Punkt P kann jeden beliebigen Punkt der Ebene erreichen. Die Kombination beider Parameter ermöglicht es, alle Punkte der Ebene zu beschreiben.
 
@@ -165,7 +165,7 @@ Falls ja → Die "Ebene" ist nur eine Gerade!
 
 3. Gib drei weitere Punkte an, die auf der Ebene liegen.
 
-:::collapsible{title="Lösung" id="217347"}
+:::protect{password="ageo-11-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zum Beispiel: $P_1(14|16|16)$, $P_2(3,5|5,5|11)$ und $P_3(7|9|16,5)$
 
@@ -173,7 +173,7 @@ Zum Beispiel: $P_1(14|16|16)$, $P_2(3,5|5,5|11)$ und $P_3(7|9|16,5)$
 
 4. Gib ein passendes r und s an, sodass der Punkt $S(3|5|20)$ erreicht wird.
 
-:::collapsible{title="Lösung" id="035775"}
+:::protect{password="ageo-11-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $r=-1$ und $s=2$
 
@@ -197,7 +197,7 @@ Denke an die Bestandteile der Parameterform einer Geraden. Kannst du bei der Ebe
 
 :::
 
-:::collapsible{title="Lösung" id="075723"}
+:::protect{password="ageo-11-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Es gibt einen Stützvektor $\vec{a}$ und zwei Vektoren $\vec{u}$ und $\vec{v}$, die mit Parametern verlängert werden können. Ähnlich zu dem Richtungsvektor bei der Parameterform einer Geraden. Der Vektor $\vec{x}$ steht stellvertretend für alle Ortvektoren zu Punkten, die in der Ebene liegen.
 

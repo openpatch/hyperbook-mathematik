@@ -12,7 +12,7 @@ Bestimme die Ableitung der Funktionen:
 
 a) $ f(x) = 3x \cdot e^{2x} $
 
-:::collapsible{title="Lösung"}
+:::protect{password="ana-16-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zuerst identifizieren wir die beiden Funktionen, die wir ableiten müssen:
 
@@ -46,7 +46,7 @@ $$
 
 b) $ f(x) = 5x^2 \cdot e^{3x} $
 
-:::collapsible{title="Lösung"}
+:::protect{password="ana-16-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zuerst identifizieren wir die beiden Funktionen, die wir ableiten müssen:
 
@@ -79,7 +79,7 @@ $$
 
 c) $ f(x) = x^3 \cdot \sin(x) $
 
-:::collapsible{title="Lösung"}
+:::protect{password="ana-16-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zuerst identifizieren wir die beiden Funktionen, die wir ableiten müssen:
 
@@ -118,7 +118,7 @@ Analysiere die Funktion $f(x) = 4x \cdot e^{-0.5x}$.
 
 a) Bestimme die Nullstellen der Funktion.
 
-:::collapsible{title="Lösung"}
+:::protect{password="ana-16-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zuerst setzen wir die Funktion gleich Null:
 
@@ -142,7 +142,7 @@ Somit hat die Funktion eine Nullstelle bei $x = 0$.
 
 b) Bestimme die Extrempunkte der Funktion.
 
-::::collapsible{title="Lösung"}
+::::protect{password="ana-16-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Zuerst berechnen wir die Ableitung der Funktion:
 
@@ -201,7 +201,7 @@ Wir hätten auch die zweite Ableitung $f''(x)$ bilden können, um zu überprüfe
 
 c) Untersuche die Funktion auf Wendestellen.
 
-:::collapsible{title="Lösung"}
+:::protect{password="ana-16-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Um die Wendestellen zu finden, müssen wir die zweite Ableitung der Funktion bestimmen:
 

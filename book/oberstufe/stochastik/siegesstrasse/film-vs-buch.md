@@ -30,7 +30,7 @@ Vervollständige die Vierfeldertafel.
 Überprüfe die beiden Ereignisse A und B auf stochastische Unabhängigkeit und interpretiere das Ergebnis.
 :::
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-05-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 Die Ereignisse A und B sind stochastisch unabhängig, wenn gilt:
 
 $ P(A \cap B) = P(A) \cdot P(B) $

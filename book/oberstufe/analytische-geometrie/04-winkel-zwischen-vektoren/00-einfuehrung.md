@@ -52,7 +52,7 @@ Betrachte die beiden Vektoren $$ \vec{a} = \begin{pmatrix}3\\0\\0\end{pmatrix} $
 
 1. Zeichne die Vektoren in ein Koordinatensystem. Welchen Winkel schließen sie ein?
 
-:::collapsible{title="Lösung" id="a3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Die Vektoren stehen senkrecht aufeinander. Der eingeschlossene Winkel beträgt 90°.
 
@@ -60,7 +60,7 @@ Die Vektoren stehen senkrecht aufeinander. Der eingeschlossene Winkel beträgt 9
 
 2. Berechne das Skalarprodukt $$ \vec{a} \cdot \vec{b} $$.
 
-:::collapsible{title="Lösung" id="b3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \vec{a} \cdot \vec{b} = 3 \cdot 0 + 0 \cdot 4 + 0 \cdot 0 = 0 $$
 
@@ -68,7 +68,7 @@ $$ \vec{a} \cdot \vec{b} = 3 \cdot 0 + 0 \cdot 4 + 0 \cdot 0 = 0 $$
 
 3. Was fällt dir bei orthogonalen (senkrechten) Vektoren und ihrem Skalarprodukt auf?
 
-:::collapsible{title="Lösung" id="c3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Wenn zwei Vektoren orthogonal sind, ist ihr Skalarprodukt null.
 
@@ -136,7 +136,7 @@ Bestimme den Winkel zwischen $$ \vec{u} = \begin{pmatrix}1\\1\\0\end{pmatrix} $$
 
 1. Wenn $\vec{a} \cdot \vec{b} = |\vec{a}| \cdot |\vec{b}|$, dann ist $\alpha = 0°$.
 
-:::collapsible{title="Lösung" id="d3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \cos(\alpha) = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \frac{|\vec{a}| \cdot |\vec{b}|}{|\vec{a}| \cdot |\vec{b}|} = 1 $$
 
@@ -148,7 +148,7 @@ Die Aussage ist richtig.
 
 2. Wenn $\vec{a} \cdot \vec{b} = 0$, dann ist $\alpha = 90°$.
 
-:::collapsible{title="Lösung" id="e3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \cos(\alpha) = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \frac{0}{|\vec{a}| \cdot |\vec{b}|} = 0 $$
 
@@ -160,7 +160,7 @@ Die Aussage ist richtig.
 
 3. Wenn $\vec{a} \cdot \vec{b} = -|\vec{a}| \cdot |\vec{b}|$, dann ist $\alpha = 180°$.
 
-:::collapsible{title="Lösung" id="f3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-07-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \cos(\alpha) = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \frac{-|\vec{a}| \cdot |\vec{b}|}{|\vec{a}| \cdot |\vec{b}|} = -1 $$
 

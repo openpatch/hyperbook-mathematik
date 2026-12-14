@@ -45,7 +45,7 @@ Wie haben wir überprüft, ob ein Punkt auf einer Geraden liegt? Kannst du das V
 
 :::
 
-:::collapsible{title="Lösung" id="146267"}
+:::protect{password="ageo-14-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Die Kugel berührt die rechte Soundebene für $r=0,2$ und $s=0,2$.
 

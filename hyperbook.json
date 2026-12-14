@@ -16,7 +16,9 @@
     "brandDark": "#9fe1f8",
     "brandText": "#9fe1f8"
   },
-  "styles": ["/styles.css"],
+  "styles": [
+    "/styles.css"
+  ],
   "logo": "/logo.png",
   "elements": {
     "bookmarks": false
@@ -24,7 +26,13 @@
   "links": [
     {
       "href": "/glossary",
+      "icon": "📚",
       "label": "Glossar"
+    },
+    {
+      "href": "/loesungen",
+      "icon": "🔑",
+      "label": "Lösungen"
     },
     {
       "label": "Über",

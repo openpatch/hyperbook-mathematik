@@ -14,7 +14,7 @@ Berechne den Winkel zwischen den gegebenen Vektoren.
 
 1. $$ \vec{a} = \begin{pmatrix}1\\0\\0\end{pmatrix} $$ und $$ \vec{b} = \begin{pmatrix}0\\1\\0\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="13eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Skalarprodukt: $$ \vec{a} \cdot \vec{b} = 1 \cdot 0 + 0 \cdot 1 + 0 \cdot 0 = 0 $$
 
@@ -28,7 +28,7 @@ Winkel: $$ \alpha = \arccos(0) = 90° $$
 
 2. $$ \vec{u} = \begin{pmatrix}3\\4\\0\end{pmatrix} $$ und $$ \vec{v} = \begin{pmatrix}1\\1\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="23eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Skalarprodukt: $$ \vec{u} \cdot \vec{v} = 3 \cdot 1 + 4 \cdot 1 + 0 \cdot 1 = 7 $$
 
@@ -44,7 +44,7 @@ Winkel: $$ \alpha = \arccos\left(\frac{7}{5\sqrt{3}}\right) \approx 36{,}2° $$
 
 3. $$ \vec{p} = \begin{pmatrix}2\\-1\\2\end{pmatrix} $$ und $$ \vec{q} = \begin{pmatrix}1\\4\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="33eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Skalarprodukt: $$ \vec{p} \cdot \vec{q} = 2 \cdot 1 + (-1) \cdot 4 + 2 \cdot 1 = 2 - 4 + 2 = 0 $$
 
@@ -62,7 +62,7 @@ Prüfe, ob die gegebenen Vektoren orthogonal sind.
 
 1. $$ \vec{r} = \begin{pmatrix}1\\2\\-1\end{pmatrix} $$ und $$ \vec{s} = \begin{pmatrix}2\\0\\2\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="43eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \vec{r} \cdot \vec{s} = 1 \cdot 2 + 2 \cdot 0 + (-1) \cdot 2 = 2 + 0 - 2 = 0 $$
 
@@ -72,7 +72,7 @@ $$ \vec{r} \cdot \vec{s} = 1 \cdot 2 + 2 \cdot 0 + (-1) \cdot 2 = 2 + 0 - 2 = 0 
 
 2. $$ \vec{m} = \begin{pmatrix}3\\1\\-2\end{pmatrix} $$ und $$ \vec{n} = \begin{pmatrix}1\\-1\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="53eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \vec{m} \cdot \vec{n} = 3 \cdot 1 + 1 \cdot (-1) + (-2) \cdot 1 = 3 - 1 - 2 = 0 $$
 
@@ -82,7 +82,7 @@ $$ \vec{m} \cdot \vec{n} = 3 \cdot 1 + 1 \cdot (-1) + (-2) \cdot 1 = 3 - 1 - 2 =
 
 3. $$ \vec{x} = \begin{pmatrix}2\\3\\1\end{pmatrix} $$ und $$ \vec{y} = \begin{pmatrix}1\\0\\1\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="63eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$ \vec{x} \cdot \vec{y} = 2 \cdot 1 + 3 \cdot 0 + 1 \cdot 1 = 2 + 0 + 1 = 3 \neq 0 $$
 
@@ -98,7 +98,7 @@ Prüfe, ob die gegebenen Vektoren parallel sind und bestimme ggf. den Proportion
 
 1. $$ \vec{a} = \begin{pmatrix}4\\-2\\6\end{pmatrix} $$ und $$ \vec{b} = \begin{pmatrix}2\\-1\\3\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="73eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Prüfung: $$ \vec{a} = k \cdot \vec{b} $$?
 
@@ -114,7 +114,7 @@ Winkel: $\alpha = 0°$ (gleiche Richtung)
 
 2. $$ \vec{u} = \begin{pmatrix}3\\6\\-9\end{pmatrix} $$ und $$ \vec{v} = \begin{pmatrix}-1\\-2\\3\end{pmatrix} $$
 
-:::collapsible{title="Lösung" id="83eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Prüfung: $$ \vec{u} = k \cdot \vec{v} $$?
 
@@ -142,7 +142,7 @@ Gegeben ist das Dreieck mit den Eckpunkten $$ A(1|2|3) $$, $$ B(4|1|2) $$ und $$
 
 Berechne den Winkel bei Punkt A.
 
-:::collapsible{title="Lösung" id="93eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Für den Winkel bei A benötigen wir die Vektoren von A zu den anderen Eckpunkten:
 
@@ -175,7 +175,7 @@ Zwei Kräfte $$ \vec{F_1} = \begin{pmatrix}30\\40\\0\end{pmatrix} $$ N und $$ \v
 1. Unter welchem Winkel stehen die Kräfte zueinander?
 2. Wie groß ist die resultierende Kraft $$ \vec{F_R} = \vec{F_1} + \vec{F_2} $$?
 
-:::collapsible{title="Lösung" id="a3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-10" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 1. **Winkelberechnung**:
    
@@ -203,7 +203,7 @@ Ein Schiff fährt mit Geschwindigkeitsvektor $$ \vec{v_S} = \begin{pmatrix}15\\2
 
 Unter welchem Winkel weicht das Schiff von seinem ursprünglichen Kurs ab?
 
-:::collapsible{title="Lösung" id="b3eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-08-11" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Die tatsächliche Geschwindigkeit ist:
 $$ \vec{v_{ges}} = \vec{v_S} + \vec{v_{St}} = \begin{pmatrix}20\\17\\0\end{pmatrix} $$

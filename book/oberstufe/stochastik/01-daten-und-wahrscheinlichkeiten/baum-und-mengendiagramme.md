@@ -20,7 +20,7 @@ Zeichne ein passendes Mengendiagramm zum Baumdiagramm.
 
 ::excalidraw{aspectRatio="16/9" autoZoom=true edit=true id="b81c355ac5fb1c24837288e828edcd72f83ef8c9ccd8116bea7a81beecf4e84d"}
 
-:::collapsible{title="Lösung"}
+:::protect{password="stoch-01-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 Es gibt mehrere Möglichkeiten, die Mengen A und B zu definieren. Eine mögliche Lösung ist:
 
 <mengen-visualisierung

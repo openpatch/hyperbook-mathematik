@@ -68,12 +68,12 @@ $$ g_1: \vec{x} = \begin{pmatrix}0\\2\\1\end{pmatrix} + t \cdot \begin{pmatrix}1
 $$ g_2: \vec{x} = \begin{pmatrix}0\\1\\1\end{pmatrix} + s \cdot \begin{pmatrix}1\\1\\-1\end{pmatrix} $$
 
 1. Welche Richtungsvektoren haben die Geraden?
-:::collapsible{title="Lösung" id="a4eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-09-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 $$ \vec{v_1} = \begin{pmatrix}1\\0\\-1\end{pmatrix} $$ und $$ \vec{v_2} = \begin{pmatrix}1\\1\\-1\end{pmatrix} $$
 :::
 
 2. Berechne den Winkel zwischen den Richtungsvektoren.
-:::collapsible{title="Lösung" id="b4eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-09-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Skalarprodukt: $$ \vec{v_1} \cdot \vec{v_2} = 1 \cdot 1 + 0 \cdot 1 + (-1) \cdot (-1) = 1 + 0 + 1 = 2 $$
 
@@ -85,7 +85,7 @@ Winkel: $$ \alpha = \arccos\left(\frac{\sqrt{6}}{3}\right) \approx 35,26° $$
 :::
 
 3. Ist dieser Winkel bereits der Schnittwinkel?
-:::collapsible{title="Lösung" id="c4eebc99-9c0b-4ef8-bb6d-6bb9bd380a11"}
+:::protect{password="ageo-09-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 Ja, da 35,26° < 90° ist, ist dies bereits der Schnittwinkel. Wäre der berechnete Winkel größer als 90°, müsste man 180° - α rechnen.
 :::
 

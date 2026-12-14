@@ -38,7 +38,7 @@ Hier nimmt der Wert pro Zeiteinheit um 1 zu.
 
 Gib die Funktionsgleichung passend zur Wertetabelle an.
 
-:::collapsible{title="Lösung" id="684844"}
+:::protect{password="ana-11-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Anfangswert $f(0)$ ist $0$ und die Wachstumsrate beträgt $2$, daher lautet die Funktionsgleichung:
 
@@ -86,7 +86,7 @@ Gib die Funktionsgleichung passend zur Wertetabelle an.
 
 Gib die Funktionsgleichung passend zur Wertetabelle an.
 
-:::collapsible{title="Lösung" id="684844"}
+:::protect{password="ana-11-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 $$
 
@@ -149,7 +149,7 @@ Wenn du dir noch nicht sicher bist, ob du alles verstanden hast, kannst du diese
 
 Gib zu beiden Wertetabellen eine Funktionsgleichung an.
 
-:::collapsible{title="Lösung" id="684844"}
+:::protect{password="ana-11-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
 Der Anfangswert ist $f(0)=2$ und der Wachstumsfaktor ist $q=2$. Daher lautet die Funktionsgleichung im ersten Fall:
 
