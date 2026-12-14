@@ -9,9 +9,13 @@ permaid: integral-flaeche-x-achse-uebungen
 
 ## Graphen skizzieren und Flächeninhalt berechnen
 
-Skizziere den Graphen der Funktion $f(x)$ und berechne den Flächeninhalt zwischen dem Graphen und der $x$-Achse im Intervall $[a,b]$.
+:::snippet{#aufgabe}
 
-1. $f(x) = x^2 - 4x + 3$ im Intervall $[0,3]$
+Skizziere den Graphen der Funktion $f$ und berechne den Flächeninhalt zwischen dem Graphen und der x-Achse über dem angegebenen Intervall.
+
+:::
+
+a) $f(x) = x^2 - 4x + 3$ im Intervall $[0; 3]$
 
 :::protect{password="int-5-2-1" description="Lösung: Nullstellen. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -44,14 +48,15 @@ $A_2 = \left( \frac{27}{3} - 18 + 9 \right) - \left( \frac{1}{3} - 2 + 3 \right)
 :::
 
 :::protect{password="int-5-2-3" description="Lösung: Flächeninhalte addieren. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
 3. Flächeninhalte addieren:
 
-$A = A_1 + A_2 = \frac{4}{3} + \frac{4}{3} = \frac{8}{3}$
+$A = |A_1| + |A_2| = \frac{4}{3} + \frac{4}{3} = \frac{8}{3}$
 
 Der Flächeninhalt beträgt $\frac{8}{3}$.
 :::
 
-2. $f(x) = -x^2 + 4x - 3$ im Intervall $[0,3]$
+b) $f(x) = -x^2 + 4x - 3$ im Intervall $[0; 3]$
 
 :::protect{password="int-5-2-4" description="Lösung: Nullstellen. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -87,13 +92,13 @@ $A_2 = \left( -\frac{27}{3} + 18 - 9 \right) - \left( -\frac{1}{3} + 2 - 3 \righ
 
 3. Flächeninhalte addieren:
 
-$A = A_1 + A_2 = \frac{4}{3} + \frac{4}{3} = -\frac{8}{3}$
+$A = |A_1| + |A_2| = \frac{4}{3} + \frac{4}{3} = \frac{8}{3}$
 
 Der Flächeninhalt beträgt $\frac{8}{3}$.
 
 :::
 
-3. $f(x) = x^2 - 4x + 3$ im Intervall $[0,2]$
+c) $f(x) = x^2 - 4x + 3$ im Intervall $[0; 2]$
 
 :::protect{password="int-5-2-7" description="Lösung: Nullstellen. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -129,7 +134,7 @@ $A_2 = \left( \frac{8}{3} - 8 + 6 \right) - \left( \frac{1}{3} - 2 + 3 \right) =
 
 3. Flächeninhalte addieren:
 
-$A = A_1 + A_2 = \frac{4}{3} + \frac{2}{3} = \frac{6}{3}$
+$A = |A_1| + |A_2| = \frac{4}{3} + \frac{2}{3} = 2$
 
 Der Flächeninhalt beträgt $2$.
 

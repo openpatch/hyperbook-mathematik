@@ -9,8 +9,6 @@ permaid: integral-flaeche-zwei-graphen-uebungen
 
 ## Musterbeispiel
 
-Berechne die Fläche zwischen den Graphen der Funktionen $f(x) = x^2 -8x +14$ und $g(x) = -x^2 +6x -6$.
-
 :::geogebra{perspective="G" coordsystem="-2,8,-3,4" enableRightClick=false}
 
 f(x)=x^2-8x+14
@@ -20,9 +18,13 @@ ShowLabel(A, false)
 
 :::
 
-### Schritt 1: Schnittpunkte berechnen
+:::snippet{#beispiel}
 
-Zuerst berechnen wir die Schnittpunkte der beiden Funktionen. Dazu setzen wir $f(x) = g(x)$:
+Gesucht ist der Flächeninhalt zwischen den Graphen von $f(x) = x^2 -8x +14$ und $g(x) = -x^2 +6x -6$.
+
+**Schritt 1: Schnittstellen berechnen**
+
+Zuerst berechnen wir die Schnittstellen der beiden Funktionen. Dazu setzen wir $f(x) = g(x)$:
 
 $$
 
@@ -42,9 +44,9 @@ x_1 &= 5, x_2 = 2
 
 $$
 
-### Schritt 2: Fläche berechnen
+**Schritt 2: Fläche berechnen**
 
-Die Fläche zwischen den beiden Graphen berechnen wir, indem wir die Differenz der beiden Flächen berechnen:
+Wir integrieren die Differenz $f(x) - g(x)$ zwischen den Schnittstellen:
 
 $$
 
@@ -66,9 +68,17 @@ A &= \int_{2}^{5} f(x) - g(x) \, dx \\
 
 $$
 
+Das Integral ist negativ, weil der Graph von $f$ zwischen den Schnittstellen **unter** dem Graphen von $g$ liegt. Der Flächeninhalt ist der Betrag: $A = |-9| = 9$.
+
+:::
+
 ## Aufgaben
 
-Skizziere die beiden Funktionen und berechne die Fläche zwischen den Graphen.
+:::snippet{#aufgabe}
+
+Skizziere die Graphen der beiden Funktionen und berechne den Flächeninhalt zwischen den Graphen.
+
+:::
 
 a) $f(x)=x^3-x^2-4x+4$ und $g(x)=-x^2+4$
 
@@ -150,7 +160,7 @@ ShowLabel(A, false)
 
 Schnittpunkte: $S_1(0|0); S_2(1|0); S_3(3|6)$
 
-Fläche: $A = 2,25$
+Fläche: $A = \frac{5}{12} + \frac{8}{3} = \frac{37}{12} \approx 3{,}08$
 
 :::
 

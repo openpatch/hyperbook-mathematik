@@ -7,42 +7,54 @@ permaid: integral-bestandsfunktion-definition
 
 # Bestandsfunktion
 
-Eine Bestandsfunktion $F(t)$ gibt den Bestand einer Größe zu einem Zeitpunkt $t$ an. Die Ableitung der Bestandsfunktion ist die Zuwachsfunktion.
+:::snippet{#definition}
 
-Die Bestandsfunktion einer Funktion $f(t)$ kann in zwei Schritten berechnet werden:
+Eine **Bestandsfunktion** $F$ gibt den Bestand einer Größe zu jedem Zeitpunkt $t$ an. Ihre Ableitung $F' = f$ ist die **Änderungsrate** des Bestands.
 
-1. Stammfunktionen bestimmen
-2. Konstante c bestimmen
+:::
 
-## Beispiel
+Eine Bestandsfunktion ist also eine Stammfunktion der Änderungsrate. Von allen Stammfunktionen $F(t) + c$ passt aber nur eine: die, die zu einem bekannten Bestand passt.
 
-Gegeben sei die Funktion $f(t) = 4t^3 - t$ und $F(2) = 10$.
+:::snippet{#satz}
 
-1. Stammfunktionen bestimmen
+Die Bestandsfunktion zu einer Änderungsrate $f$ bestimmt man in zwei Schritten:
+
+1. Alle Stammfunktionen $F(t) + c$ von $f$ bestimmen.
+2. Die Konstante $c$ mit einem bekannten Bestand, zum Beispiel dem Anfangsbestand, bestimmen.
+
+:::
+
+:::snippet{#beispiel}
+
+Gegeben sind die Änderungsrate $f(t) = 4t^3 - t$ und der Bestand $F(2) = 10$.
+
+**1. Stammfunktionen bestimmen**
 
 $$
+F(t) = t^4 - \frac{1}{2}t^2 + c
+$$
 
+**2. Konstante bestimmen**
+
+$$
 \begin{align*}
-F(t) &= \int f(t) \, dt  \\
-     &= \int (4t^3 - t) \, dt  \\
-     &= \frac{4}{4}t^4 - \frac{1}{2}t^2 + c \\
-     &= t^4 - \frac{1}{2}t^2 + c
+F(2) = 2^4 - \frac{1}{2} \cdot 2^2 + c &= 10 \\
+16 - 2 + c &= 10 \\
+c &= -4
 \end{align*}
-
 $$
 
-2. Konstante c bestimmen
+Die Bestandsfunktion ist $F(t) = t^4 - \frac{1}{2}t^2 - 4$. So gibt zum Beispiel $F(10)$ den Bestand zum Zeitpunkt $t = 10$ an.
 
-$$
+:::
 
-\begin{align*}
-F(2) = 2^4 - \frac{1}{2}2^2 + c &= 10 \\
-     16 - 2 + c &= 10 \\
-     c &= -4 \\
-\end{align*}
+## Weg, Geschwindigkeit, Beschleunigung
 
-$$
+Besonders häufig kommen Bestandsfunktionen bei Bewegungen vor:
 
-Somit ist die Bestandsfunktion $F(t) = t^4 - \frac{1}{2}t^2 - 4$.
+| Änderungsrate | Bestand |
+| --- | --- |
+| Beschleunigung $a(t)$ in $\frac{\text{m}}{\text{s}^2}$ | Geschwindigkeit $v(t)$ in $\frac{\text{m}}{\text{s}}$ |
+| Geschwindigkeit $v(t)$ in $\frac{\text{m}}{\text{s}}$ | Weg $s(t)$ in m |
 
-F(10) gibt den Bestand der Größe zum Zeitpunkt 10 an.
+Vom Bestand zur Änderungsrate kommst du durch **Ableiten**, von der Änderungsrate zum Bestand durch **Integrieren**.

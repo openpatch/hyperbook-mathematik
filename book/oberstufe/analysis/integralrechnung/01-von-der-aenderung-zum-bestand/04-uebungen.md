@@ -9,13 +9,17 @@ permaid: integral-bestand-uebungen
 
 ## Übung 1: Autofahrt
 
+:::snippet{#aufgabe}
+
 Ein Auto fährt mit einer konstanten Geschwindigkeit von $v(t)=100 \, \frac{km}{h}$ auf einer geraden Straße. 
 
-1. Skizziere den Graphen der Geschwindigkeit in Abhängigkeit von der Zeit in einem Koordinatensystem.
+:::
+
+a) Skizziere den Graphen der Geschwindigkeit in Abhängigkeit von der Zeit in einem Koordinatensystem.
 
 :::collapsible{title="Hilfe" id="6650963412"}
 
-Zeichne ein Koorinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und auf der y-Achse die Geschwindigkeit in $\frac{km}{h}$ dar.
+Zeichne ein Koordinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und auf der y-Achse die Geschwindigkeit in $\frac{\text{km}}{\text{h}}$ ein.
 
 :::
 
@@ -25,7 +29,7 @@ Zeichne ein Koorinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und
 
 :::
 
-2. Berechne die Strecke, die das Auto in den ersten 2 Stunden zurücklegt.
+b) Berechne die Strecke, die das Auto in den ersten 2 Stunden zurücklegt.
 
 :::protect{password="int-1-4-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -35,7 +39,7 @@ Antwort: Das Auto legt in den ersten 2 Stunden 200 km zurück.
 
 :::
 
-3. Stelle die zurückgelegte Strecke im Koordinatensystem dar.
+c) Stelle die zurückgelegte Strecke im Koordinatensystem dar.
 
 :::protect{password="int-1-4-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -45,13 +49,17 @@ Antwort: Das Auto legt in den ersten 2 Stunden 200 km zurück.
 
 ## Übung 2: Schwimmbad
 
+:::snippet{#aufgabe}
+
 Ein Schwimmbad füllt sich in den ersten 30 Minuten mit 20 Besuchern pro Stunde. Danach steigt der Zufluss an Besuchern in den nächsten 30 Minuten linear auf 40 Besucher pro Stunde an.
 
-1. Skizziere den Graphen der Anzahl der Besucher in Abhängigkeit von der Zeit in einem Koordinatensystem.
+:::
+
+a) Skizziere den Graphen des Besucherzuflusses in Abhängigkeit von der Zeit in einem Koordinatensystem.
 
 :::collapsible{title="Hilfe" id="665096"}
 
-Zeichne ein Koorinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und auf der y-Achse den Zufluss an Besuchern in $\frac{Besucher}{Minuten}$ dar.
+Zeichne ein Koordinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und auf der y-Achse den Zufluss in Besuchern pro Stunde ein.
 
 ![](/assets/oberstufe/analysis/integralrechnung/besucher-im-schwimmbad-koordinatensystem.png)
 
@@ -63,7 +71,7 @@ Zeichne ein Koorinatensystem. Auf der x-Achse trägst du die Zeit in Stunden und
 
 :::
 
-2. Berechne die Anzahl der Besucher nach 1 Stunde.
+b) Berechne die Anzahl der Besucher nach 1 Stunde.
 
 :::collapsible{title="Hilfe" id="709339"}
 
@@ -90,18 +98,19 @@ $$$
 
 ## Übung 3: Fritzchens Bergwanderung
 
-Fritzchen macht an einem sonnigen Ferientag eine Bergwanderung. Von einem Freund hat er eine Tour
-empfohlen und zur mentalen Vorbereitung ein Diagramm erstellt bekommen. Darin hat der Freund (geringfügig vereinfacht) die Zuordnung 
-Zeit (in h) → Steiggeschwindigkeit (in m/h)
-für diese Wanderung dargestellt.
+:::snippet{#aufgabe}
+
+Fritzchen macht an einem sonnigen Ferientag eine Bergwanderung. Ein Freund hat ihm die Tour empfohlen und zur Vorbereitung ein Diagramm gezeichnet. Darin hat der Freund (leicht vereinfacht) die Zuordnung *Zeit (in h) → Steiggeschwindigkeit (in m/h)* für diese Wanderung dargestellt.
 
 Fritzchen beginnt seine Wanderung um **10 Uhr** vormittags.
 
-Variieren Sie in dem Applet den Wert für k und betrachten Sie, wie sich Punkt P verändert. Beachten Sie auch die Beschriftung der Achsen!
+Verändere im Applet den Wert für k und beobachte, wie sich der Punkt P verändert. Beachte auch die Beschriftung der Achsen.
+
+:::
 
 ::geogebra{src="https://www.geogebra.org/classic/byqvghgv" width=600 height=400}
 
-1. Begründe, dass der abgebildete Graph nicht das Höhenprofil der Wanderung darstellt.
+a) Begründe, dass der abgebildete Graph nicht das Höhenprofil der Wanderung darstellt.
 
 :::collapsible{title="Hilfe: Höhenprofil" id="756096"}
 
@@ -115,7 +124,7 @@ Die Werte auf der y-Achse beschreiben nicht die bei der Wanderung erreichte Höh
 
 :::
 
-2. Interpretiere im Sachkontext, dass der Graph für $1<x<3$ konstant verläuft. Gib auch den Höhenunterschied an, den Fritzchen in dieser Zeit zurücklegt.
+b) Interpretiere im Sachkontext, dass der Graph für $1<x<3$ konstant verläuft. Gib auch den Höhenunterschied an, den Fritzchen in dieser Zeit zurücklegt.
 
 :::protect{password="int-1-4-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -123,7 +132,7 @@ Im Intervall $1<x<3$, also in einem Zeitraum von zwei Stunden, beträgt die Anst
 
 :::
 
-3. Fritzchen plant, eine Pause einzulegen, wenn er den höchsten Punkt der Wanderung erreicht hat. Bestimme die Uhrzeit, an der Fritzchen diese voraussichtlich einlegen wird. Begründe deine Antwort.
+c) Fritzchen plant, eine Pause einzulegen, wenn er den höchsten Punkt der Wanderung erreicht hat. Bestimme die Uhrzeit, an der Fritzchen diese voraussichtlich einlegen wird. Begründe deine Antwort.
 
 :::protect{password="int-1-4-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -132,23 +141,23 @@ In der folgenden Stunde wird Fritzchen weiterhin keinen Anstieg haben, es könnt
 
 :::
 
-4. Betrachte den Graphen und prüfe die folgenden Aussagen:
+d) Betrachte den Graphen und prüfe die folgenden Aussagen:
 
-    1. Fritzchen beginnt seine Wanderung bei 0 Metern über dem Meeresspiegel.
-    2. Fritzchen steigt in der ersten Stunde seiner Wanderung relativ steil an, kann sich dann aber in den folgenden zwei Stunden entspannen, weil der Weg dann nur waagerecht verläuft.
-    3. In den ersten vier Stunden seiner Wanderung steigt Fritzchen (ggf. unterschiedlich steil) den Berg hoch.
-    4. Nach fünf Stunden steigt Fritzchen in ein Tal ab und klettert in der letzten Stunde seiner Wanderung (also im Interall $7<x<8$) auf der anderen Seite des Tals den Hang wieder hinauf.
-    5. Fritzchen steigt in der ersten Stunde 300 m hoch.
-    6. Fritzchen steigt in der ersten Stunde 600 m hoch.
-    7. Fritzchen steigt in der ersten Stunde 150 m hoch.
+1. Fritzchen beginnt seine Wanderung bei 0 Metern über dem Meeresspiegel.
+2. Fritzchen steigt in der ersten Stunde seiner Wanderung relativ steil an, kann sich dann aber in den folgenden zwei Stunden entspannen, weil der Weg dann nur waagerecht verläuft.
+3. In den ersten vier Stunden seiner Wanderung steigt Fritzchen (ggf. unterschiedlich steil) den Berg hoch.
+4. Nach fünf Stunden steigt Fritzchen in ein Tal ab und klettert in der letzten Stunde seiner Wanderung (also im Intervall $7<x<8$) auf der anderen Seite des Tals den Hang wieder hinauf.
+5. Fritzchen steigt in der ersten Stunde 300 m hoch.
+6. Fritzchen steigt in der ersten Stunde 600 m hoch.
+7. Fritzchen steigt in der ersten Stunde 150 m hoch.
 
 :::protect{password="int-1-4-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-iii und vii sind korrekt.
+Die Aussagen 3 und 7 sind korrekt.
 
 :::
 
-5. Berechne, wie viel Höhenmeter Fritzchen in den ersten 4 Stunden seiner Wanderung zurücklegt.
+e) Berechne, wie viel Höhenmeter Fritzchen in den ersten 4 Stunden seiner Wanderung zurücklegt.
 
 :::protect{password="int-1-4-10" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -158,19 +167,19 @@ Er ist in den ersten 4 Stunden 900 m hoch gestiegen.
 
 ## Übung 4: Hubschrauber
 
-Ein Hubschrauber startet zur Zeit $t = 0 s$ vom Boden.
-Die Geschwindigkeit des Hubschraubers in vertikaler
-Richtung wird durch das folgende Diagramm beschrieben.
-Dabei wird die Zeit t in Sekunden (s) und die Geschwindig-
-keit v in Meter pro Sekunde (m/s) angegeben.
+:::snippet{#aufgabe}
+
+Ein Hubschrauber startet zur Zeit $t = 0$ s vom Boden. Das Diagramm beschreibt die Geschwindigkeit des Hubschraubers in senkrechter Richtung. Dabei wird die Zeit $t$ in Sekunden und die Geschwindigkeit $v$ in Meter pro Sekunde angegeben.
 
 ![](/assets/oberstufe/analysis/integralrechnung/hubschrauber.png)
 
-1. Beschreibe den Bewegungsablauf ohne Rechnung.
-    1. In welchen Zeitabschnitten bewegt sich der Hubschrauber aufwärts bzw. abwärts?
-    2. Zu welchen Zeitpunkten ändert der Hubschrauber die Bewegungsrichtung?
-    3. Wann war die Steiggeschwindigkeit am größten?
-    4. Wann war die Sinkgeschwindigkeit am größten?
+:::
+
+a) Beschreibe den Bewegungsablauf ohne Rechnung.
+1. In welchen Zeitabschnitten bewegt sich der Hubschrauber aufwärts bzw. abwärts?
+2. Zu welchen Zeitpunkten ändert der Hubschrauber die Bewegungsrichtung?
+3. Wann war die Steiggeschwindigkeit am größten?
+4. Wann war die Sinkgeschwindigkeit am größten?
 
 :::protect{password="int-1-4-11" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -182,7 +191,7 @@ keit v in Meter pro Sekunde (m/s) angegeben.
 
 :::
 
-2. In welchen Zeitabschnitten des Steigflugs findet eine positive bzw. negative Beschleunigung statt?
+b) In welchen Zeitabschnitten des Steigflugs findet eine positive bzw. negative Beschleunigung statt?
 
 :::protect{password="int-1-4-12" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -191,7 +200,7 @@ keit v in Meter pro Sekunde (m/s) angegeben.
 
 :::
 
-3. Bestimme eine sinnvolle Schätzung für die nach 10 Sekunden erreichte Höhe.
+c) Bestimme eine sinnvolle Schätzung für die nach 10 Sekunden erreichte Höhe.
 
 :::protect{password="int-1-4-13" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -200,7 +209,7 @@ Die näherungsweise Berechnung, z. B. über Rechteck- oder Trapezsummen, ergibt 
 
 :::
 
-4. Nach 22 Sekunden Flugzeit landet der Hubschrauber. Begründe, dass der Landeplatz auf einem Hügel liegt.
+d) Nach 22 Sekunden Flugzeit landet der Hubschrauber. Begründe, dass der Landeplatz auf einem Hügel liegt.
 
 :::protect{password="int-1-4-14" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 

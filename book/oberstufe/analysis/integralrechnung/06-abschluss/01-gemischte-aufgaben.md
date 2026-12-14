@@ -9,7 +9,11 @@ permaid: integral-gemischte-aufgaben
 
 ## Bestimmung des Flächeninhalts
 
+:::snippet{#aufgabe}
+
 Bestimme jeweils den Flächeninhalt der gefärbten Flächen.
+
+:::
 
 ### Fläche 1
 
@@ -67,17 +71,31 @@ $ A = 16 $
 
 ## Ober- und Untersumme
 
-::h5p{src="/assets/oberstufe/analysis/integralrechnung/ober-und-untersumme.h5p"}
+:::snippet{#aufgabe}
 
+Bearbeite die interaktive Übung zu Ober- und Untersumme.
+
+:::
+
+::h5p{src="/assets/oberstufe/analysis/integralrechnung/ober-und-untersumme.h5p"}
 
 ## Stammfunktionen zuordnen
 
-::embed{src="https://learningapps.org/watch?app=2975793"}
+:::snippet{#aufgabe}
 
+Ordne jeder Funktion eine passende Stammfunktion zu.
+
+:::
+
+::embed{src="https://learningapps.org/watch?app=2975793"}
 
 ## Integrale berechnen
 
+:::snippet{#aufgabe}
+
 Berechne jeweils das Integral.
+
+:::
 
 a) $\int_{-1}^{1} 2x^2 \, dx$
 
@@ -105,7 +123,11 @@ $ A = 22,67 $
 
 ## Temperatur im Gewächshaus
 
+:::snippet{#aufgabe}
+
 Um die Temperatur in einem Gewächshaus zu regulieren, wurde ein Heizsystem installiert. Bei kaltem Wetter wird die Wärme von der Heizung in den Raum geleitet. In das Heizsystem wurde ein Thermometer eingebaut, das kontinuierlich die Temperaturentwicklung registriert und als Graph aufzeichnet. Ein solcher Graph ist in der nachfolgenden Abbildung vereinfacht dargestellt. Die Zeit wird in Stunden und die Temperaturerhöhung in der Einheit °C pro Stunde gemessen.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-10,40,-20,40"}
 c = Slider[0.001, 0.1, 0.001, 0.01]
@@ -153,7 +175,6 @@ c &= \frac{0,1}{1000} = 0,0001
 \end{align*}
 
 $$
-
 
 :::
 
@@ -213,7 +234,6 @@ $$
 
 G(40) &= 0,0001 \cdot \left( \frac{1}{4} \cdot 40^4 - \frac{40}{3} \cdot 40^3 + 200 \cdot 40^2 \right) + 10 \\
 &= 20,67
-
 
 \end{align*}
 
@@ -290,11 +310,15 @@ Das globale Maximum wird also nach 40 Stunden mit $20,67 °C$ erreicht.
 
 ## Logo eines Optikers
 
+:::snippet{#aufgabe}
+
 Das Logo eines Optikers wurde mithilfe von zwei Funktionen neu gestaltet.
 
 Die Funktionen $f(x)$ und $g(x)=-f(x)$ schließen Flächen ein, die an zwei Brillengläser erinnern.
 
 Die Funktion $f(x)$ ist eine Funktion dritten Grades, sie ist punktsymmetrisch zum Ursprung und hat einen Tiefpunkt $T(1|-1)$.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-3,3,-1.5,1.5"}
 
@@ -365,7 +389,7 @@ b) Berechne den Flächeninhalt der Fläche, die von den beiden Graphen eingeschl
 
 :::protect{password="int-6-1-13" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-1. Scnittstellen berechnen:
+1. Schnittstellen berechnen:
 
 $$
 
@@ -381,7 +405,6 @@ x(x^2 - 3) &= 0 \\
 x_1 &= 0 \\
 x_2 &= \sqrt{3} \\
 x_3 &= -\sqrt{3} \\
-
 
 \end{align*}
 
@@ -407,9 +430,6 @@ $$
 
 :::
 
-
-
-
 Ein alternativer Vorschlag sieht ein asymmetrisches Logo vor. Dies soll besser ins moderne Design des Optikers passen.
 
 Der Graph f bleibt unberührt. Der Graph von g wird mit dem Faktor von $0,5$ in Richtung der y-Achse gestaucht.
@@ -420,7 +440,6 @@ f(x) = 0.5x^3 - 1.5 x
 g(x) = -0.5*f(x)
 
 :::
-
 
 c) Bestimme den Flächenunterschied der beiden Vorschläge in Prozent.
 

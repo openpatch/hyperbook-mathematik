@@ -30,3 +30,13 @@ O = Obersumme(f, a, b, n)
 4. Du kannst die Intervallgrenzen, sowie die Anzahl der Rechtecke mithilfe der Schieberegler verändern.
 
 5. Um eine neue Funktion zu untersuchen, veränderst du einfach die momentane Funktion. Zum Beispiel in $f(x)=sin(x)$.
+
+:::snippet{#aufgabe}
+
+Untersuche mit GeoGebra die Funktion $f(x) = x^2$ auf dem Intervall $[-1; 3]$.
+
+:::
+
+a) Berechne Unter- und Obersumme für $n = 5$, $n = 10$ und $n = 100$ und notiere die Werte in einer Tabelle.
+
+b) Der Flächeninhalt unter dem Graphen beträgt genau $\frac{28}{3} \approx 9{,}33$. Beschreibe, wie sich Unter- und Obersumme diesem Wert nähern.

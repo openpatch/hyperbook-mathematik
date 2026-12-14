@@ -15,10 +15,15 @@ Schau dir das folgende Video von Minute 0 bis Minute 6 an, um zu lernen, wie du 
 
 ::youtube[Flächeninhalt mit geometrischen Formen bestimmen]{#rA4SEQNwNqc}
 
-
 :::
 
 ## Aufgabe 1
+
+:::snippet{#aufgabe}
+
+Bestimme den Flächeninhalt der gefärbten Fläche mithilfe geometrischer Formen wie Rechtecken, Dreiecken und Trapezen.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-5,5,-8,2" enableRightClick=false}
 
@@ -46,6 +51,12 @@ A = 0.25 + 12.25 + 14 + 2 = 28.5
 :::
 
 ## Aufgabe 2
+
+:::snippet{#aufgabe}
+
+Bestimme den Flächeninhalt der gefärbten Fläche mithilfe geometrischer Formen wie Rechtecken, Dreiecken und Trapezen.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-5,5,-8,2" enableRightClick=false}
 
@@ -80,7 +91,11 @@ Ein unbestimmtes Integral heißt so, da keine Integrationsgrenzen angegeben sind
 
 :::
 
-Bestimme das unbestimme Integral (die Menge aller Stammfunktionen) der folgenden Funktionen und gib zwei konrete Stammfunktionen an.
+:::snippet{#aufgabe}
+
+Bestimme das unbestimmte Integral (die Menge aller Stammfunktionen) der folgenden Funktionen und gib zwei konkrete Stammfunktionen an.
+
+:::
 
 ## Aufgabe 1
 
@@ -320,7 +335,11 @@ In diesem Video wird erklärt, wie du das bestimmte Integral einer Funktion bere
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 Berechne das bestimmte Integral der Funktion $f(x) = 3x^2 - 2x + 1$ im Intervall $[-1, 2]$.
+
+:::
 
 :::protect{password="int-6-2-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -342,7 +361,11 @@ $$
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Berechne das bestimmte Integral der Funktion $f(x) = \frac{1}{2}(x^2 - 3x + 4) \cdot x$ im Intervall $[0, 3]$.
+
+:::
 
 :::protect{password="int-6-2-10" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -366,7 +389,6 @@ $$
 
 :::::::::
 
-
 :::::::::collapsible{title="Bestandsfunktionen aufstellen" id="54876sa6asd"}
 
 :::collapsible{title="Erklärung" id="495992"}
@@ -381,12 +403,16 @@ Eine schriftliche Erklärung findest du [hier](/oberstufe/analysis/integralrechn
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 In einem Gastank befinden sich zu Beginn des Tages 1000 Liter Wasserstoff. Durch eine Leitung wird Gas entnommen und hinzugefügt. Die Verbrauchsgeschwindigkeit in Liter pro Stunde lässt sich im Laufe des Tages mit der Funktion 
 
 $$
 f(t) = 0,02(t^2 - t + 12) \cdot t^2
 $$ 
 modellieren. Dabei ist $t$ die Zeit in Stunden.
+
+:::
 
 a) Bestimme die Bestandsfunktion $B(t)$, die den Bestand an Wasserstoff im Tank zu einem beliebigen Zeitpunkt $t$ in Litern angibt.
 
@@ -529,6 +555,8 @@ Der Tank enthält also am meisten Wasserstoff nach 24 Stunden.
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Der Wasserstand eines Stausees verändert sich im Laufe eines Tages. Die Veränderung des Wasserstands in Metern pro Stunde lässt sich mit der Funktion
 
 $$
@@ -538,6 +566,8 @@ f(t) = \frac{1}{10000}(5t^2 - 120t + 480) \cdot t
 $$
 
 modellieren. Dabei ist $t \in [0;24]$ die Zeit in Stunden. Zu Beginn des Tages betrug der Wasserstand im Stausee 10 Meter.
+
+:::
 
 a) Bestimme die Bestandsfunktion $B(t)$, die den Wasserstand im Stausee zu einem beliebigen Zeitpunkt $t$ in Metern angibt.
 
@@ -584,7 +614,6 @@ B(t) = \frac{1}{10000} (\frac{5}{4}t^4 - 120 \cdot \frac{1}{3}t^3 + 480 \cdot \f
 $$
 
 :::
-
 
 b) Bestimme wie hoch der Wasserstand nach 10 Stunden ist.
 
@@ -638,8 +667,6 @@ Der Wasserstand zu Beginn des Tages und am Ende des Tages ist also gleich.
 
 :::
 
-
-
 :::::::::
 
 :::::::::collapsible{title="Flächeninhalt zwischen dem Graphen einer Funktion und der x-Achse bestimmen" id="54876sa7"}
@@ -656,7 +683,11 @@ Eine schriftliche Erklärung findest du [hier](/oberstufe/analysis/integralrechn
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 Berechne den Flächeninhalt der Fläche, die von der Funktion $f(x) = 2x^2 - 4x + 3$ und der x-Achse im Intervall $[-1; 4]$ eingeschlossen wird.
+
+:::
 
 :::protect{password="int-6-2-18" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -674,8 +705,6 @@ x^2 - 2x + \frac{3}{2} &= 0 \\
 
 x_{1,2} &= 1 \pm \sqrt{1 - \frac{3}{2}} \\
 x_{1,2} &= 1 \pm \sqrt{-\frac{1}{2}} \\
-
-
 
 \end{align*}
 
@@ -703,7 +732,11 @@ $$
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Berechne den Flächeninhalt der Fläche, die von der Funktion $f(x) = (x + 2)^2 - 20$ und der x-Achse im Intervall $[0; 3]$ eingeschlossen wird.
+
+:::
 
 :::protect{password="int-6-2-19" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -759,6 +792,8 @@ Eine schriftliche Erklärung findest du [hier](/oberstufe/analysis/integralrechn
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 Bestimme die Fläche, die von der Funktion $f$ und der Funktion $g$ eingeschlossen wird.
 
 $$
@@ -769,6 +804,8 @@ g(x) &= x-2
 \end{align*}
 
 $$
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-3,1,-5,-1" enableRightClick=false}
 f(x)=(x+1)^3-3
@@ -841,6 +878,8 @@ $ A = 0,5 $
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Bestimme die Fläche, die von der Funktion $f$ und der Funktion $g$ eingeschlossen wird. Dabei ist bekannt, dass die Schnittstellen der Funktionen bei $x_1=-1$ und $x_2=1$ liegen.
 
 $$
@@ -851,6 +890,8 @@ g(x) &= x^2-1
 \end{align*}
 
 $$
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-1.5,1.5,-2,1" enableRightClick=false}
 f(x)=(x+1)(x-1) * x
@@ -906,6 +947,8 @@ In diesem Video wird erklärt, wie du eine Grenze des Integrals bestimmen kannst
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 Bestimme die obere Grenze des Integrals, wenn der Integralwert gegeben ist.
 
 $$
@@ -913,6 +956,8 @@ $$
 \int_{0}^{x} (2t^2 - 4t - 3) \, dt = 0
 
 $$
+
+:::
 
 :::protect{password="int-6-2-22" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -950,6 +995,8 @@ Die obere Grenze des Integrals ist also $x_3 \approx 4,1$, da $x_2$ und $x_1$ ni
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Bestimme die untere Grenze des Integrals, wenn der Integralwert gegeben ist.
 
 $$
@@ -957,6 +1004,8 @@ $$
 \int_{x}^{4} (2t - 4) \, dt = 4
 
 $$
+
+:::
 
 :::protect{password="int-6-2-23" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
@@ -1006,8 +1055,12 @@ Die untere Grenze des Integrals ist also $x = 2$.
 
 ## Aufgabe 1
 
+:::snippet{#aufgabe}
+
 Das Logo für ein Reiseunternehmen wurde mithilfe von zwei Funktionen modelliert. Die nachfolgende Abbildung zeigt dieses
 Logo, das von dem Graphen einer ganzrationalen Funktion $f$ vierten Grades und dessen Spiegelung, der Funktion $g$, begrenzt wird.
+
+:::
 
 :::geogebra{perspective="G" height=400 coordsystem="-2.5,2.5,-1.5,1.5" axissteps="0.1,0.1" enableRightClick=false}
 f(x)=-0.25x^4+0.5x^2-0.25
@@ -1063,7 +1116,6 @@ f'(1) &= 4a + 2c = 0
 $$
 
 Daraus folgt:
-
 
 $$
 
@@ -1216,7 +1268,11 @@ Die goldene Fläche beträgt also 0.3 FE und die schwarze Fläche 0.0314 FE.
 
 ## Aufgabe 2
 
+:::snippet{#aufgabe}
+
 Der Boden eines halben Kilometer langen Kanals hat die Form einer Parabel. Der Kanal ist 2 m tief. In der nachfolgenden Abbildung ist die Situation abgebildet. Hier entspricht eine Einheit der Länge 1 m.
+
+:::
 
 :::geogebra{perspective="G" height=400 coordsystem="-6,6,-1,4" enableRightClick=false}
 f(x)=1/9x^2
@@ -1371,6 +1427,5 @@ $$
 Der Kanal ist also zu $4/11 \approx 36,36 \%$ gefüllt.
 
 :::
-
 
 :::::::::

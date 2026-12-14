@@ -9,11 +9,15 @@ permaid: integral-flaeche-zwei-graphen-sachkontext
 
 ## Logo eines Fischerladens
 
-Das Logo eines Fischerlades wurde mithilfe von zwei Funktionen gestaltet.
+:::snippet{#aufgabe}
+
+Das Logo eines Fischerladens wurde mithilfe von zwei Funktionen gestaltet.
 
 Die Funktion $f(x)$ und $g(x)=-f(x)$ schließen Flächen ein, die an einen Fisch erinnern, wenn $x \in [-1; 0,5]$.
 
 Die Funktion $f(x)$ ist eine Funktion dritten Grades, sie hat einen Hochpunkt bei $x=-\frac{2}{3}$, einen Tiefpunkt im Ursprung und einen Punkt $P(-0,5|0,125)$.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-1.2,0.6,-0.5,0.5" enableRightClick=false}
 f(x)=x^(3)+x^(2)
@@ -114,14 +118,13 @@ g(x) = -x^3 - x^2
 
 $$
 
-
 :::
 
 b) Berechne den Flächeninhalt der Fläche, die von den beiden Graphen eingeschlossen wird.
 
 :::protect{password="int-5-6-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-1. Scnittstellen berechnen:
+1. Schnittstellen berechnen:
 
 $$
 
@@ -173,7 +176,7 @@ c) Berechne den Flächenunterschied zwischen dem ursprünglichen und dem alterna
 
 :::protect{password="int-5-6-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-1. Scnittstellen berechnen:
+1. Schnittstellen berechnen:
 
 Es ergeben sich die gleichen Schnittpunkte wie im ursprünglichen Logo.
 
@@ -198,6 +201,8 @@ Prozentualer Flächenunterschied: $\frac{0,3774 - 0,281}{0,281} \approx 34,4\%$
 
 ## Kussmund
 
+:::snippet{#aufgabe}
+
 Für eine Datingseite soll ein Logo entworfen werden, das an einen Kussmund erinnert.
 
 Das Logo besteht aus drei Funktionen $f(x)$, $g(x)$ und $h(x)$.
@@ -211,6 +216,8 @@ h(x) &= \frac{1}{4} (x-3)(x+3) \\
 \end{align*}
 
 $$
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-4,4,-3,3" enableRightClick=false}
 f(x) = 0.25 * (1-x) * (x+3)
@@ -242,6 +249,8 @@ $$
 
 ## Rennstrecke
 
+:::snippet{#aufgabe}
+
 Der östliche Abschnitt einer Motorsportstrecke lässt sich durch eine ganzrationale Funktion beschreiben mit:
 
 $$
@@ -265,6 +274,8 @@ g(x) &= -\frac{1}{10} x^2 +  0.5x + 14
 $$
 
 Eine Einheit im Kooridnatensystem entspricht 10 Metern.
+
+:::
 
 :::geogebra{perspective="G" coordsystem="-2,16,-2,16" enableRightClick=false}
 f(x) = -1/50x^4 + 0.5x^3 - 4x^2 + 10x + 4

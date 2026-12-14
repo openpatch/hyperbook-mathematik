@@ -7,12 +7,18 @@ permaid: integral-unter-obersumme
 
 # Unter- und Obersumme
 
-Du siehst hier den Graphen einer Funktion sowie die Rechtecke ihrer Untersumme (Rot) und Obersumme (Blau) in einem Intervall [a, b].
+Im Applet siehst du den Graphen einer Funktion und die Rechtecke ihrer **Untersumme** (rot) und **Obersumme** (blau) über einem Intervall $[a; b]$.
 
 ::geogebra{src="https://www.geogebra.org/calculator/hkw4pb6e"}
 
-1. Verschiebe die Intervallgrenzen A und B. Beschreibe die Eigenschaften der Rechtecke in eigenen Worten in deinem Heft.
-    1. der Untersumme
-    2. der Obersumme
-2. Verändere nun die Anzahl der Rechtecke, indem du den Schieberegler verstellst. Beschreibe wie dies die Differenz (Unterschied) zwischen der Obersumme und der Untersumme beeinflusst.
-3. Gilt deine Vermutung von 2 auch für andere Intervalle von $[a,b]$? Überprüfe deine Vermutung, indem du die Intervallgrenzen und die Anzahl der Rechtecke verstellst.
+:::snippet{#aufgabe}
+
+Untersuche Unter- und Obersumme mit dem Applet. Notiere deine Beobachtungen im Heft.
+
+:::
+
+a) Verschiebe die Intervallgrenzen A und B. Beschreibe in eigenen Worten, wie die Rechtecke der Untersumme und wie die Rechtecke der Obersumme gebildet werden.
+
+b) Verändere mit dem Schieberegler die Anzahl der Rechtecke. Beschreibe, wie sich dadurch der Unterschied zwischen Obersumme und Untersumme verändert.
+
+c) Gilt deine Vermutung aus b) auch für andere Intervalle? Überprüfe sie, indem du die Intervallgrenzen und die Anzahl der Rechtecke verstellst.

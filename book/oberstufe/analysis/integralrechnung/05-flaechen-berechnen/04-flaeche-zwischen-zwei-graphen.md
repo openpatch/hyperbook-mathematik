@@ -7,15 +7,17 @@ permaid: integral-flaeche-zwei-graphen
 
 # Fläche zwischen zwei Graphen
 
-Der Flächeninhalt zwischen zwei Graphen $f(x)$ und $g(x)$ im Intervall $[a,b]$ kann durch das Integral der Differenz der beiden Funktionen berechnet werden:
+:::snippet{#satz}
 
-1. Schnittstellen der beiden Funktionen im Intervall $[a,b]$ bestimmen: $f(x) = g(x)$
-2. Flächeninhalt der Teilflächen zwischen den Schnittstellen berechnen. Bei negativen Werten wird der Betrag genommen.
-3. Die Flächeninhalte der Teilflächen addieren.
+Den Flächeninhalt zwischen den Graphen von $f$ und $g$ über dem Intervall $[a; b]$ berechnet man über die Differenzfunktion $d(x) = f(x) - g(x)$:
 
-Verschiebe die Punkte $P_1$ und $P_2$ um die Funktion $g(x)$ zu verschieben. Die Fläche zwischen den beiden Funktionen ist markiert.
+1. Schnittstellen im Intervall bestimmen: $f(x) = g(x)$.
+2. Die Integrale von $f(x) - g(x)$ zwischen $a$, den Schnittstellen und $b$ berechnen.
+3. Die **Beträge** dieser Integrale addieren.
 
-Untersuche, wie sich die Fläche verändert, wenn sich die Funktion $g(x)$ ändert.
+:::
+
+Im Applet ist die Fläche zwischen dem Graphen von $f$ und der Geraden $g$ markiert.
 
 :::geogebra{perspective="G" coordsystem="-5,5,-5,5" enableRightClick=false}
 
@@ -35,3 +37,13 @@ A_1 = IntegralBetween(g, f, a, b)
 A_2 = IntegralBetween(g, f, b, c)
 
 :::
+
+:::snippet{#aufgabe}
+
+Verschiebe die Punkte $P_1$ und $P_2$. Dadurch verändert sich die Gerade $g$.
+
+:::
+
+a) Beschreibe, wie sich die markierte Fläche verändert.
+
+b) Finde eine Lage der Geraden, bei der die beiden Teilflächen gleich groß sind.

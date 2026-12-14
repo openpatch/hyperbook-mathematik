@@ -17,7 +17,7 @@ In GeoGebra müssen wir zunächst die Funktion eingeben. Danach können wir mit 
 Integral[f]
 ```
 
-Beispiel:
+So sieht das für $f(x) = x^2$ aus:
 
 ```
 f(x) = x^2
@@ -32,8 +32,17 @@ Integral[f]
 
 :::
 
-- Berechne die Stammfunktionen für folgende Funktionen mit GeoGebra und schreibe sie übersichtlich als Tabelle in dein Heft.
-- Mache jeweils durch händisches Differenzieren die Probe, ob $F'(x) = f(x)$ gilt.
+## Übung
+
+:::snippet{#aufgabe}
+
+Bestimme die Stammfunktionen der Funktionen in der Tabelle mit GeoGebra. Übertrage die Tabelle in dein Heft und fülle sie aus.
+
+:::
+
+a) Bestimme jeweils eine Stammfunktion mit GeoGebra.
+
+b) Mache jeweils durch Ableiten per Hand die Probe, ob $F'(x) = f(x)$ gilt.
 
 |     Funktion f(x)      |           Stammfunktion F(x)            |    Probe    |
 | :--------------------: | :-------------------------------------: | :---------: |
@@ -45,3 +54,20 @@ Integral[f]
 |   $f(x) =  \sqrt{x}$   |                                         |             |
 | $f(x) = \frac{1}{x^2}$ |                                         |             |
 |   $f(x) = \sin{(x)}$   |                                         |             |
+
+:::protect{password="int-3-6-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+| Funktion $f(x)$ | Stammfunktion $F(x)$ |
+| :---: | :---: |
+| $x$ | $\frac{1}{2}x^2 + c$ |
+| $1$ | $x + c$ |
+| $3$ | $3x + c$ |
+| $3x$ | $\frac{3}{2}x^2 + c$ |
+| $x + 2$ | $\frac{1}{2}x^2 + 2x + c$ |
+| $\sqrt{x}$ | $\frac{2}{3}x^{\frac{3}{2}} + c = \frac{2}{3}x\sqrt{x} + c$ |
+| $\frac{1}{x^2}$ | $-\frac{1}{x} + c$ |
+| $\sin(x)$ | $-\cos(x) + c$ |
+
+GeoGebra gibt die Stammfunktion ohne $+\,c$ aus.
+
+:::
