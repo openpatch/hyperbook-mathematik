@@ -25,14 +25,16 @@ beschrieben werden. Dabei wird $ t $ in Sekunden und $ v(t) $ in Meter pro Sekun
 
 a) Bestimme die Funktion $ h(t) $, die die Höhe des Springers nach $ t $ Sekunden angibt.
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-3-tipp-1"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-3-tipp-1"}
 
 - Funktion analysieren: Die gegebene Funktion $ v(t) = -9,81t $ beschreibt die Geschwindigkeit des Springers in Abhängigkeit von der Zeit.
 - Bedeutung der Variablen: Hierbei ist $ t $ die Zeit in Sekunden und $ v(t) $ die Geschwindigkeit in Meter pro Sekunde. Die Höhe $ h(t) $ kann durch die Integration der Geschwindigkeit bestimmt werden.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Geschwindigkeit" id="int-4-3-tipp-2"}
+:::protect{password="int-4-3-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Geschwindigkeit**
 
 - Bestandsfunktion finden: Um die Höhe $ h(t) $ zu bestimmen, muss die Funktion $ v(t) $ integriert werden. Also die Stammfunktion gefunden werden.
 
@@ -58,9 +60,7 @@ $$
 
 Wobei $ c $ die Integrationskonstante ist, die die Anfangshöhe beschreibt.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-3-tipp-3"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $ c $ kann bestimmt werden, indem die Anfangshöhe des Springers (10 Meter) eingesetzt wird. Zu Beginn des Sprungs (bei $ t = 0 $) gilt $ h(0) = 10 $.
 
@@ -72,9 +72,7 @@ c &= 10
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Höhe-Funktion aufstellen" id="int-4-3-tipp-4"}
+**Höhe-Funktion aufstellen**
 
 - Höhe-Funktion aufstellen: Die Integrationskonstante $ c $ ist 10. Die Höhe des Springers nach $ t $ Sekunden lautet also:
 
@@ -87,7 +85,9 @@ $$
 
 b) Wie lange dauert es, bis der Springer die Wasseroberfläche erreicht? Mit welcher Geschwindigkeit taucht er ein?
 
-:::collapsible{title="5. Tipp: Bestimmung der Zeit bis zum Eintauchen" id="int-4-3-tipp-5"}
+:::protect{password="int-4-3-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Bestimmung der Zeit bis zum Eintauchen**
 
 - Eintauchen in die Wasseroberfläche: Der Springer erreicht die Wasseroberfläche, wenn $ h(t) = 0 $. Setze die Höhe-Funktion gleich null und löse nach $ t $ auf:
 
@@ -99,18 +99,16 @@ $$
 - Umstellen der Gleichung:
 
 $$
-
+\begin{align*}
 4,905t^2 = 10 \\
 t^2 = \frac{10}{4,905} \\
 t = \sqrt{\frac{10}{4,905}} \\
 t \approx 1,43 \, \text{s}
+\end{align*}
 $$
 
-- Berechne den Wert von $ t $.
 
-:::
-
-:::collapsible{title="6. Tipp: Bestimmung der Eintauchgeschwindigkeit" id="int-4-3-tipp-6"}
+**Bestimmung der Eintauchgeschwindigkeit**
 
 - Eintauchgeschwindigkeit bestimmen: Setze den Wert von $ t $ in die Geschwindigkeitsfunktion $ v(t) $ ein, um die Geschwindigkeit beim Eintauchen zu berechnen:
 
@@ -130,7 +128,9 @@ Die negative Geschwindigkeit zeigt an, dass der Springer nach unten fällt.
 
 c) Berechne $ \int_0^1 v(t) \, dt $ und interpretiere den Wert im Sachzusammenhang.
 
-:::collapsible{title="7. Tipp: Berechnung des Integrals" id="int-4-3-tipp-7"}
+:::protect{password="int-4-3-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Berechnung des Integrals**
 
 - Das Integral gibt die **Änderung der Höhe** in der ersten Sekunde an:
 
@@ -158,14 +158,16 @@ beschreibt die Beschleunigung des Fahrrads in Metern pro Sekunde zum Quadrat in 
 
 a) Bestimme die Funktion $ v(t) $, die die Geschwindigkeit des Fahrrads nach $ t $ Sekunden angibt.
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-3-tipp-8"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-3-tipp-8"}
 
 - Funktion analysieren: Die gegebene Funktion $ a(t) = 2t $ beschreibt die Beschleunigung des Fahrrads in Abhängigkeit von der Zeit.
 - Bedeutung der Variablen: Hierbei ist $ t $ die Zeit in Sekunden und $ a(t) $ die Beschleunigung in Metern pro Sekunde zum Quadrat. Die Geschwindigkeit $ v(t) $ kann durch die Integration der Beschleunigung bestimmt werden.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Beschleunigung" id="int-4-3-tipp-9"}
+:::protect{password="int-4-3-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Beschleunigung**
 
 - Bestandsfunktion finden: Um die Geschwindigkeit $ v(t) $ zu bestimmen, muss die Funktion $ a(t) $ integriert werden. Also die Stammfunktion gefunden werden.
 
@@ -187,9 +189,7 @@ $$
 
 Wobei $ c $ die Integrationskonstante ist, die die Anfangsgeschwindigkeit beschreibt.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-3-tipp-10"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $ c $ kann bestimmt werden, indem die Anfangsgeschwindigkeit des Fahrrads (0 m/s, beim Start) eingesetzt wird. Zu Beginn der Fahrt (bei $ t = 0 $) gilt $ v(0) = 0 $.
 
@@ -200,9 +200,7 @@ c &= 0
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Geschwindigkeitsfunktion aufstellen" id="int-4-3-tipp-11"}
+**Geschwindigkeitsfunktion aufstellen**
 
 - Geschwindigkeitsfunktion aufstellen: Die Integrationskonstante $ c $ ist 0. Die Geschwindigkeit des Fahrrads nach $ t $ Sekunden lautet also:
 
@@ -214,7 +212,9 @@ $$
 
 b) Wie lange dauert es, bis das Fahrrad eine Geschwindigkeit von 10 m/s erreicht? 
 
-:::collapsible{title="5. Tipp: Bestimmung der Zeit bis zur gewünschten Geschwindigkeit" id="int-4-3-tipp-12"}
+:::protect{password="int-4-3-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Bestimmung der Zeit bis zur gewünschten Geschwindigkeit**
 
 - Geschwindigkeit bestimmen: Setze die Geschwindigkeit gleich 10 m/s und löse nach $ t $ auf:
 
@@ -228,13 +228,14 @@ $$
 t = \sqrt{10} \approx 3,16 \, \text{s}
 $$
 
-- Berechne den Wert von $ t $.
 
 :::
 
 c) Berechne $ \int_0^3 v(t) \, dt $ und interpretiere den Wert im Sachzusammenhang.
 
-:::collapsible{title="6. Tipp: Berechnung des Integrals" id="int-4-3-tipp-13"}
+:::protect{password="int-4-3-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Berechnung des Integrals**
 
 - Integral berechnen: Das Integral $ \int_0^3 v(t) \, dt $ gibt die zurückgelegte Strecke des Fahrrads in den ersten 3 Sekunden an. 
 
@@ -267,14 +268,16 @@ gegeben. Dabei ist $ t $ die Zeit in Sekunden und $ a(t) $ die Beschleunigung in
 
 a) Bestimme die Funktion $ v(t) $, die die Geschwindigkeit des Balls nach $ t $ Sekunden angibt.
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-3-tipp-14"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-3-tipp-14"}
 
 - Funktion analysieren: Die gegebene Funktion $ a(t) = 3t $ beschreibt die Beschleunigung des Balls in Abhängigkeit von der Zeit.
 - Bedeutung der Variablen: Hierbei ist $ t $ die Zeit in Sekunden und $ a(t) $ die Beschleunigung in Metern pro Sekunde zum Quadrat. Die Geschwindigkeit $ v(t) $ kann durch die Integration der Beschleunigung bestimmt werden.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Beschleunigung" id="int-4-3-tipp-15"}
+:::protect{password="int-4-3-7" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Beschleunigung**
 
 - Bestandsfunktion finden: Um die Geschwindigkeit $ v(t) $ zu bestimmen, muss die Funktion $ a(t) $ integriert werden.
 
@@ -296,9 +299,7 @@ $$
 
 Wobei $ c $ die Integrationskonstante ist, die die Anfangsgeschwindigkeit beschreibt.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-3-tipp-16"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $ c $ kann bestimmt werden, indem die Anfangsgeschwindigkeit des Balls (0 m/s, beim Start) eingesetzt wird. Zu Beginn der Bewegung (bei $ t = 0 $) gilt $ v(0) = 0 $.
 
@@ -309,9 +310,7 @@ c &= 0
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Geschwindigkeitsfunktion aufstellen" id="int-4-3-tipp-17"}
+**Geschwindigkeitsfunktion aufstellen**
 
 - Geschwindigkeitsfunktion aufstellen: Die Integrationskonstante $ c $ ist 0. Die Geschwindigkeit des Balls nach $ t $ Sekunden lautet also:
 
@@ -323,7 +322,9 @@ $$
 
 b) Wie lange dauert es, bis der Ball eine Geschwindigkeit von 12 m/s erreicht?
 
-:::collapsible{title="5. Tipp: Bestimmung der Zeit bis zur gewünschten Geschwindigkeit" id="int-4-3-tipp-18"}
+:::protect{password="int-4-3-8" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Bestimmung der Zeit bis zur gewünschten Geschwindigkeit**
 
 - Geschwindigkeit bestimmen: Setze die Geschwindigkeit gleich 12 m/s und löse nach $ t $ auf:
 
@@ -345,7 +346,9 @@ $$
 
 c) Berechne $ \int_0^3 v(t) \, dt $ und interpretiere den Wert im Sachzusammenhang.
 
-:::collapsible{title="6. Tipp: Berechnung des Integrals" id="int-4-3-tipp-19"}
+:::protect{password="int-4-3-9" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Berechnung des Integrals**
 
 - Integral berechnen: Das Integral $ \int_0^3 v(t) \, dt $ gibt die zurückgelegte Strecke des Balls in den ersten 3 Sekunden an. 
 
@@ -380,14 +383,16 @@ gegeben. Dabei ist $ t $ die Zeit in Sekunden und $ a(t) $ die Beschleunigung in
 
 a) Bestimme die Funktion $ v(t) $, die die Geschwindigkeit der Rakete nach $ t $ Sekunden angibt.
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-3-tipp-20"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-3-tipp-20"}
 
 - Funktion analysieren: Die gegebene Funktion $ a(t) = 4t $ beschreibt die Beschleunigung der Rakete in Abhängigkeit von der Zeit.
 - Bedeutung der Variablen: Hierbei ist $ t $ die Zeit in Sekunden und $ a(t) $ die Beschleunigung in Metern pro Sekunde zum Quadrat. Die Geschwindigkeit $ v(t) $ kann durch die Integration der Beschleunigung bestimmt werden.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Beschleunigung" id="int-4-3-tipp-21"}
+:::protect{password="int-4-3-10" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Beschleunigung**
 
 - Bestandsfunktion finden: Um die Geschwindigkeit $ v(t) $ zu bestimmen, muss die Funktion $ a(t) $ integriert werden.
 
@@ -409,9 +414,7 @@ $$
 
 Wobei $ c $ die Integrationskonstante ist, die die Anfangsgeschwindigkeit beschreibt.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-3-tipp-22"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $ c $ kann bestimmt werden, indem die Anfangsgeschwindigkeit der Rakete (0 m/s, beim Start) eingesetzt wird. Zu Beginn der Bewegung (bei $ t = 0 $) gilt $ v(0) = 0 $.
 
@@ -422,9 +425,7 @@ c &= 0
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Geschwindigkeitsfunktion aufstellen" id="int-4-3-tipp-23"}
+**Geschwindigkeitsfunktion aufstellen**
 
 - Geschwindigkeitsfunktion aufstellen: Die Integrationskonstante $ c $ ist 0. Die Geschwindigkeit der Rakete nach $ t $ Sekunden lautet also:
 
@@ -436,7 +437,9 @@ $$
 
 b) Wie lange dauert es, bis die Rakete eine Geschwindigkeit von 16 m/s erreicht?
 
-:::collapsible{title="5. Tipp: Bestimmung der Zeit bis zur gewünschten Geschwindigkeit" id="int-4-3-tipp-24"}
+:::protect{password="int-4-3-11" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Bestimmung der Zeit bis zur gewünschten Geschwindigkeit**
 
 - Geschwindigkeit bestimmen: Setze die Geschwindigkeit gleich 16 m/s und löse nach $ t $ auf:
 
@@ -458,7 +461,9 @@ $$
 
 c) Berechne $ \int_0^3 v(t) \, dt $ und interpretiere den Wert im Sachzusammenhang.
 
-:::collapsible{title="6. Tipp: Berechnung des Integrals" id="int-4-3-tipp-25"}
+:::protect{password="int-4-3-12" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Berechnung des Integrals**
 
 - Integral berechnen: Das Integral $ \int_0^3 v(t) \, dt $ gibt die zurückgelegte Strecke der Rakete in den ersten 3 Sekunden an. 
 
@@ -493,14 +498,16 @@ wobei $ x $ die Position entlang des Trägers in Metern angibt und $ y''(x) $ di
 
 a) Bestimme die Funktion $ y(x) $, die die Durchbiegung des Trägers beschreibt.
 
-:::collapsible{title="1. Tipp: Verständnis der Funktion" id="int-4-3-tipp-26"}
+:::collapsible{title="Tipp: Verständnis der Funktion" id="int-4-3-tipp-26"}
 
 - Die Funktion $ y''(x) = -4x $ beschreibt die Krümmung des Trägers.  
 - Um die Durchbiegung $ y(x) $ zu erhalten, müssen wir zweimal integrieren.  
 
 :::
 
-:::collapsible{title="2. Tipp: Erste Integration" id="int-4-3-tipp-27"}
+:::protect{password="int-4-3-13" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Erste Integration**
 
 - Die erste Integration liefert die Steigung $ y'(x) $:  
 
@@ -512,9 +519,7 @@ y'(x) &= \int y''(x) \, dx \\
 \end{align*}
 $$  
 
-:::
-
-:::collapsible{title="3. Tipp: Zweite Integration" id="int-4-3-tipp-28"}
+**Zweite Integration**
 
 - Die zweite Integration liefert die Durchbiegung $ y(x) $:  
 
@@ -530,7 +535,9 @@ $$
 
 b) Bestimme die Konstanten $ C_1 $ und $ C_2 $, wenn die Brücke an beiden Enden fest eingespannt ist ($ y(0) = 0 $ und $ y(6) = 0 $).  
 
-:::collapsible{title="4. Tipp: Randbedingungen nutzen" id="int-4-3-tipp-29"}
+:::protect{password="int-4-3-14" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Randbedingungen nutzen**
 
 - Die Randbedingungen bedeuten, dass die Durchbiegung an den Enden $ x = 0 $ und $ x = 6 $ gleich null sein muss:  
 
@@ -542,9 +549,7 @@ $$
 y(6) = -\frac{2}{3} \cdot 6^3 + C_1 \cdot 6 + 0 = 0
 $$  
 
-:::
-
-:::collapsible{title="5. Tipp: Konstante $ C_1 $ berechnen" id="int-4-3-tipp-30"}
+**Konstante $ C_1 $ berechnen**
 
 - Einsetzen von $ x = 6 $:
 
@@ -560,9 +565,7 @@ $$
 C_1 = 24
 $$  
 
-:::
-
-:::collapsible{title="6. Tipp: Endgültige Funktion" id="int-4-3-tipp-31"}
+**Endgültige Funktion**
 
 - Damit lautet die Durchbiegungsfunktion:
 
@@ -574,7 +577,9 @@ $$
 
 c) Bestimme die maximale Durchbiegung der Brücke.  
 
-:::collapsible{title="7. Tipp: Extremstelle bestimmen" id="int-4-3-tipp-32"}
+:::protect{password="int-4-3-15" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Extremstelle bestimmen**
 
 - Die maximale Durchbiegung tritt dort auf, wo die Steigung $ y'(x) $ null ist:
 
@@ -596,9 +601,7 @@ $$
 x = \sqrt{12} \approx 3{,}46
 $$  
 
-:::
-
-:::collapsible{title="8. Tipp: Maximalen Wert berechnen" id="int-4-3-tipp-33"}
+**Maximalen Wert berechnen**
 
 - Setze $ x = \sqrt{12} $ in $ y(x) $ ein. Wegen $(\sqrt{12})^3 = 12\sqrt{12}$ gilt:
 

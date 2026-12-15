@@ -1070,11 +1070,11 @@ ShowLabel(P, false)
 Circle(P,0.1)
 :::
 
-a) Bestimme die Funktiongleichungen der beiden Funktionen. Nehme dafür an, dass die Funktion $f$ einen Tiefpunkt $T(0|-0.25)$ und zwei Hochpunkte bei $H_1(-1|0)$ und $H_2(1|0)$ hat.
+a) Bestimme die Funktionsgleichungen der beiden Funktionen. Nehme dafür an, dass die Funktion $f$ einen Tiefpunkt $T(0|-0.25)$ und zwei Hochpunkte bei $H_1(-1|0)$ und $H_2(1|0)$ hat.
 
 :::protect{password="int-6-2-24" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-Zunächst bestimmen wir die Funktiongleichung der Funktion $f$.
+Zunächst bestimmen wir die Funktionsgleichung der Funktion $f$.
 
 Dazu nutzen wir die allgemeine Form einer ganzrationalen Funktion vierten Grades:
 
@@ -1128,7 +1128,7 @@ c &= 0.5
 
 $$
 
-Die Funktion $f$ hat also die Funktiongleichung:
+Die Funktion $f$ hat also die Funktionsgleichung:
 
 $$
 
@@ -1136,7 +1136,7 @@ f(x) = -0.25x^4 + 0.5x^2 - 0.25
 
 $$
 
-Die Funktion $g$ ist die Spiegelung der Funktion $f$ an der x-Achse. Das bedeutet, dass die Funktion $g$ die Funktiongleichung $g(x) = -f(x)$ hat.
+Die Funktion $g$ ist die Spiegelung der Funktion $f$ an der x-Achse. Das bedeutet, dass die Funktion $g$ die Funktionsgleichung $g(x) = -f(x)$ hat.
 
 $$
 
@@ -1177,11 +1177,11 @@ $$
 
 :::
 
-c) Die Form der Funktionen $f$ und $g$ sollen durch eine Streckung in Richtung der y-Achse so verändert werden, dass das Logo weniger Breit wird. Dazu wurde entschieden, dass die Schnittstellen der Funktionen bei $S_1(-0.5|0.25)$ und $S_2(0.5|0.25)$ liegen sollen. Bestimme die Funktiongleichungen der beiden Funktionen.
+c) Die Form der Funktionen $f$ und $g$ sollen durch eine Streckung in Richtung der y-Achse so verändert werden, dass das Logo weniger Breit wird. Dazu wurde entschieden, dass die Schnittstellen der Funktionen bei $S_1(-0.5|0.25)$ und $S_2(0.5|0.25)$ liegen sollen. Bestimme die Funktionsgleichungen der beiden Funktionen.
 
 :::protect{password="int-6-2-26" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-Die ursprüngliche Funktion $f$ hat die Funktiongleichung:
+Die ursprüngliche Funktion $f$ hat die Funktionsgleichung:
 
 $$
 
@@ -1189,7 +1189,7 @@ f(x) = -0.25x^4 + 0.5x^2 - 0.25
 
 $$
 
-Eine Streckung in Richtung der y-Achse bedeutet, dass die Funktion $f$ die Funktiongleichung $f(x) = a(-0.25x^4 + 0.5x^2 - 0.25)$ hat.
+Eine Streckung in Richtung der y-Achse bedeutet, dass die Funktion $f$ die Funktionsgleichung $f(x) = a(-0.25x^4 + 0.5x^2 - 0.25)$ hat.
 
 Wir bestimmen jetzt den Parameter $a$, sodass die Funktionen $f$ und $g$ die Schnittstellen bei $x_1 = -0.5$ und $x_2 = 0.5$ haben.
 
@@ -1217,7 +1217,7 @@ a &= \frac{0.25}{0.11} \approx 2.27
 
 $$
 
-Die neue Funktion $f$ hat also die Funktiongleichung:
+Die neue Funktion $f$ hat also die Funktionsgleichung:
 
 $$
 
@@ -1225,7 +1225,7 @@ f(x) = 2.27(-0.25x^4 + 0.5x^2 - 0.25)
 
 $$
 
-Die Funktion $g$ ist die Spiegelung der Funktion $f$ an der x-Achse. Das bedeutet, dass die Funktion $g$ die Funktiongleichung $g(x) = -f(x)$ hat.
+Die Funktion $g$ ist die Spiegelung der Funktion $f$ an der x-Achse. Das bedeutet, dass die Funktion $g$ die Funktionsgleichung $g(x) = -f(x)$ hat.
 
 $$
 
@@ -1283,11 +1283,11 @@ a) Berechne den Flächeninhalt des Querschnitts des Kanals.
 
 :::protect{password="int-6-2-28" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
 
-Zunächst bestimmen wir die Funktiongleichung der Parabel, die den Boden des Kanals beschreibt.
+Zunächst bestimmen wir die Funktionsgleichung der Parabel, die den Boden des Kanals beschreibt.
 
 Aus der Abbildung können wir entnehmen, dass die Parabel durch den Punkt $P(3|1)$ verläuft und den Scheitelpunkt $S(0|0)$ hat.
 
-Mit der Scheitelpunktform einer Parabel können wir die Funktiongleichung bestimmen:
+Mit der Scheitelpunktform einer Parabel können wir die Funktionsgleichung bestimmen:
 
 $$
 
@@ -1295,19 +1295,17 @@ f(x) = a(x - 0)^2 + 0
 
 $$
 
-Da die Parabel durch den Punkt $P(3|1)$ verläuft, können wir die Funktiongleichung aufstellen:
+Da die Parabel durch den Punkt $P(3|1)$ verläuft, können wir die Funktionsgleichung aufstellen:
 
 $$
-
-1 = a(3 - 0)^2 \\
-
-1 = 9a \\
-
-a = \frac{1}{9}
-
+\begin{align*}
+1 &= a(3 - 0)^2 \\
+1 &= 9a \\
+a &= \frac{1}{9}
+\end{align*}
 $$
 
-Die Funktiongleichung der Parabel lautet also:
+Die Funktionsgleichung der Parabel lautet also:
 
 $$
 

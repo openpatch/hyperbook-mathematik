@@ -186,3 +186,10 @@ c) Summenregel: $\int_{-1}^{1} x^5\,dx + \int_{-1}^{1} 2\,dx = 0 + 4 = 4$
 Paul behauptet: „Wenn $\int_a^b f(x)\,dx = 0$ ist, dann ist $f(x) = 0$ für alle $x$ zwischen $a$ und $b$." Widerlege die Behauptung mit einem Gegenbeispiel und einer Skizze.
 
 :::
+
+
+:::protect{password="int-3-8-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+Gegenbeispiel: $f(x) = x$ auf $[-1; 1]$. Es gilt $\int_{-1}^{1} x\,dx = -\frac{1}{2} + \frac{1}{2} = 0$, aber $f(x) \neq 0$ zum Beispiel für $x = 1$. Die Fläche unter der x-Achse und die Fläche über der x-Achse sind gleich groß und heben sich im Integral auf.
+
+:::

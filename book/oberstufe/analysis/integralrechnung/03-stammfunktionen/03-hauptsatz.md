@@ -177,3 +177,10 @@ c) $G(2) - G(0) = (6 + 100) - (0 + 100) = 6$. Die 100 kommt in beiden Termen vor
 Der Hauptsatz verbindet zwei Fragen, die auf den ersten Blick nichts miteinander zu tun haben: „Wie steil ist ein Graph?" (Differentialrechnung) und „Wie groß ist eine Fläche?" (Integralrechnung). Erkläre mit eigenen Worten an einem Sachbeispiel, etwa Geschwindigkeit und Weg, warum beide Fragen zusammengehören.
 
 :::
+
+
+:::protect{password="int-3-3-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+Ein Beispiel: Ein Auto fährt mit der Geschwindigkeit $v(t)$. Die zurückgelegte Strecke $s(t)$ ist die Fläche unter dem Graphen von $v$ (Integralrechnung). Gleichzeitig ist die Geschwindigkeit die momentane Änderungsrate der Strecke, also die Steigung des Graphen von $s$ (Differentialrechnung). Strecke und Geschwindigkeit hängen also in beide Richtungen zusammen: $s' = v$ und $s(b) - s(a) = \int_a^b v(t)\,dt$. Genau das sagt der Hauptsatz.
+
+:::

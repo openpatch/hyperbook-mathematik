@@ -1,0 +1,969 @@
+{
+  "version": 1,
+  "meta": {
+    "id": "zinsrechnung-training",
+    "title": "Training: Zinsrechnung",
+    "locale": "de",
+    "askConfidence": false,
+    "askReasoning": false,
+    "navigation": "back",
+    "allowSkip": false,
+    "pools": [],
+    "sections": []
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "type": "start-simple",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "title": "Training: Zinsrechnung",
+        "markdown": "Zehn Aufgaben zu Zinsen und Zinseszinsen. Rechne im Heft. Bei einem Fehler bekommst du einen Hinweis und einen zweiten Versuch.",
+        "showOutline": false
+      }
+    },
+    {
+      "id": "t1",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Welcher Begriff der Zinsrechnung entspricht dem **Grundwert**?",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "Kapital",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "Zinsen",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Die Zinsen entsprechen dem Prozentwert.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "Zinssatz",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Der Zinssatz entspricht dem Prozentsatz.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 140
+      }
+    },
+    {
+      "id": "hilfe-t1",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 140
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Das Kapital ist das Ganze, also das angelegte oder geliehene Geld."
+      }
+    },
+    {
+      "id": "t2",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Wie viel Euro Jahreszinsen bringen $2\\,500$ € zu $1{,}2\\,\\%$?",
+        "expected": "30",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "300",
+            "feedback": {
+              "message": "1,2 % = 0,012, nicht 0,12.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "2530",
+            "feedback": {
+              "message": "Gefragt sind nur die Zinsen, nicht der neue Kontostand.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 280
+      }
+    },
+    {
+      "id": "hilfe-t2",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 280
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$Z = 2\\,500 \\text{ €} \\cdot 0{,}012 = 30$ €"
+      }
+    },
+    {
+      "id": "t3",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Ein Kredit kostet bei $4\\,\\%$ im Jahr $240$ € Zinsen. Wie hoch ist der Kredit?",
+        "expected": "6000",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "9,6",
+            "feedback": {
+              "message": "Du hast 4 % von 240 € berechnet. Gesucht ist das Kapital.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "60",
+            "feedback": {
+              "message": "Das ist 1 %. Rechne noch mal 100.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 420
+      }
+    },
+    {
+      "id": "hilfe-t3",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 420
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$4\\,\\% \\to 240$ €, $1\\,\\% \\to 60$ €, $100\\,\\% \\to 6\\,000$ €"
+      }
+    },
+    {
+      "id": "t4",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "$1\\,600$ € bringen in einem Jahr $12$ € Zinsen. Wie hoch ist der Zinssatz in Prozent?",
+        "expected": "0,75",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "0,0075",
+            "feedback": {
+              "message": "Das ist die Dezimalzahl. Gib den Zinssatz in Prozent an.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "133,33",
+            "feedback": {
+              "message": "Teile die Zinsen durch das Kapital, nicht umgekehrt.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 560
+      }
+    },
+    {
+      "id": "hilfe-t4",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 560
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$p\\,\\% = \\dfrac{12}{1\\,600} = 0{,}0075 = 0{,}75\\,\\%$"
+      }
+    },
+    {
+      "id": "t5",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "$3\\,000$ € werden zu $2\\,\\%$ angelegt, aber schon nach $4$ Monaten abgehoben. Wie viel Euro Zinsen gibt es?",
+        "expected": "20",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "60",
+            "feedback": {
+              "message": "Das sind die Zinsen für ein ganzes Jahr. Nimm davon 4/12.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "240",
+            "feedback": {
+              "message": "Teile die Jahreszinsen durch 12 und multipliziere mit 4.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 700
+      }
+    },
+    {
+      "id": "hilfe-t5",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 700
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Jahreszinsen: $60$ €. Für $4$ Monate: $60 \\text{ €} \\cdot \\dfrac{4}{12} = 20$ €"
+      }
+    },
+    {
+      "id": "t6",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Wie viel Euro Zinsen bringen $7\\,200$ € zu $1{,}5\\,\\%$ in $90$ Tagen?",
+        "expected": "27",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "108",
+            "feedback": {
+              "message": "Das sind die Jahreszinsen. Das Bankjahr hat 360 Tage.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "26,63",
+            "feedback": {
+              "message": "Bei Banken hat das Jahr 360 Zinstage, nicht 365.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 840
+      }
+    },
+    {
+      "id": "hilfe-t6",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 840
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Jahreszinsen: $108$ €. $90$ Tage sind $\\dfrac{90}{360} = \\dfrac{1}{4}$ Jahr, also $27$ €."
+      }
+    },
+    {
+      "id": "t7",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Ein Kapital wird zu $3\\,\\%$ mit Zinseszinsen angelegt. Womit multiplizierst du es, um das Kapital nach $2$ Jahren zu erhalten?",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "$1{,}03^2$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "$1{,}06$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Die Zinsen im zweiten Jahr gibt es auch auf die Zinsen des ersten Jahres.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "$0{,}03 \\cdot 2$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "So erhältst du nur einen Anteil, nicht das ganze Kapital.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "$1{,}3^2$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "3 % ergeben den Faktor 1,03.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 980
+      }
+    },
+    {
+      "id": "hilfe-t7",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 980
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Jedes Jahr wird mit $q = 1{,}03$ multipliziert: $1{,}03 \\cdot 1{,}03 = 1{,}03^2$."
+      }
+    },
+    {
+      "id": "t8",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "$2\\,000$ € werden $3$ Jahre zu $5\\,\\%$ mit Zinseszinsen angelegt. Wie hoch ist das Kapital danach?",
+        "expected": "2315,25",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "2300",
+            "feedback": {
+              "message": "Das wäre ohne Zinseszinsen. Rechne 2 000 € · 1,05³.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "2315,3",
+            "feedback": {
+              "message": "Runde auf Cent, also auf zwei Stellen.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1120
+      }
+    },
+    {
+      "id": "hilfe-t8",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1120
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$2\\,000 \\text{ €} \\cdot 1{,}05^3 = 2\\,000 \\text{ €} \\cdot 1{,}157625 = 2\\,315{,}25$ €"
+      }
+    },
+    {
+      "id": "t9",
+      "type": "task-yes-no",
+      "data": {
+        "question": "Lukas sagt: „Bei $10\\,\\%$ Zinseszinsen hat sich mein Geld nach $10$ Jahren genau verdoppelt.“ Stimmt das?",
+        "correctAnswer": false,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1260
+      }
+    },
+    {
+      "id": "hilfe-t9",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1260
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$1{,}1^{10} \\approx 2{,}59$. Das Geld hat sich schon nach etwa $7{,}3$ Jahren verdoppelt, nach $10$ Jahren ist es mehr als das Doppelte."
+      }
+    },
+    {
+      "id": "t10",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Nach wie vielen ganzen Jahren hat sich ein Kapital bei $8\\,\\%$ Zinseszinsen mindestens verdoppelt?",
+        "expected": "10",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "12,5",
+            "feedback": {
+              "message": "Ohne Zinseszinsen wären es 12,5 Jahre. Mit Zinseszinsen geht es schneller.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "9",
+            "feedback": {
+              "message": "Prüfe: 1,08⁹ ≈ 1,999. Das ist noch knapp unter 2.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1400
+      }
+    },
+    {
+      "id": "hilfe-t10",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1400
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Probiere: $1{,}08^9 \\approx 1{,}999$ und $1{,}08^{10} \\approx 2{,}159$."
+      }
+    },
+    {
+      "id": "ende",
+      "type": "end-tries",
+      "position": {
+        "x": 0,
+        "y": 1540
+      },
+      "data": {
+        "title": "Geschafft",
+        "markdown": "Schau in der Übersicht nach, was schon gut klappt.",
+        "showBreakdown": true,
+        "showScore": true,
+        "allowReview": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-start-t1",
+      "source": "start",
+      "target": "t1"
+    },
+    {
+      "id": "e-t1-a-falsch",
+      "source": "t1",
+      "target": "hilfe-t1",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t1",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t1-a-zurueck",
+      "source": "hilfe-t1",
+      "target": "t1",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t1"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t1-z-t2",
+      "source": "hilfe-t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t1-z-t2",
+      "source": "t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t2-a-falsch",
+      "source": "t2",
+      "target": "hilfe-t2",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t2",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t2-a-zurueck",
+      "source": "hilfe-t2",
+      "target": "t2",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t2"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t2-z-t3",
+      "source": "hilfe-t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t2-z-t3",
+      "source": "t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t3-a-falsch",
+      "source": "t3",
+      "target": "hilfe-t3",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t3",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t3-a-zurueck",
+      "source": "hilfe-t3",
+      "target": "t3",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t3"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t3-z-t4",
+      "source": "hilfe-t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t3-z-t4",
+      "source": "t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t4-a-falsch",
+      "source": "t4",
+      "target": "hilfe-t4",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t4",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t4-a-zurueck",
+      "source": "hilfe-t4",
+      "target": "t4",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t4"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t4-z-t5",
+      "source": "hilfe-t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t4-z-t5",
+      "source": "t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t5-a-falsch",
+      "source": "t5",
+      "target": "hilfe-t5",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t5",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t5-a-zurueck",
+      "source": "hilfe-t5",
+      "target": "t5",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t5"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t5-z-t6",
+      "source": "hilfe-t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t5-z-t6",
+      "source": "t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t6-a-falsch",
+      "source": "t6",
+      "target": "hilfe-t6",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t6",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t6-a-zurueck",
+      "source": "hilfe-t6",
+      "target": "t6",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t6"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t6-z-t7",
+      "source": "hilfe-t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t6-z-t7",
+      "source": "t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t7-a-falsch",
+      "source": "t7",
+      "target": "hilfe-t7",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t7",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t7-a-zurueck",
+      "source": "hilfe-t7",
+      "target": "t7",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t7"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t7-z-t8",
+      "source": "hilfe-t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t7-z-t8",
+      "source": "t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t8-a-falsch",
+      "source": "t8",
+      "target": "hilfe-t8",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t8",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t8-a-zurueck",
+      "source": "hilfe-t8",
+      "target": "t8",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t8"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t8-z-t9",
+      "source": "hilfe-t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t8-z-t9",
+      "source": "t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t9-a-falsch",
+      "source": "t9",
+      "target": "hilfe-t9",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t9",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t9-a-zurueck",
+      "source": "hilfe-t9",
+      "target": "t9",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t9"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t9-z-t10",
+      "source": "hilfe-t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t9-z-t10",
+      "source": "t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t10-a-falsch",
+      "source": "t10",
+      "target": "hilfe-t10",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t10",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t10-a-zurueck",
+      "source": "hilfe-t10",
+      "target": "t10",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t10"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t10-z-ende",
+      "source": "hilfe-t10",
+      "target": "ende"
+    },
+    {
+      "id": "e-t10-z-ende",
+      "source": "t10",
+      "target": "ende"
+    }
+  ]
+}

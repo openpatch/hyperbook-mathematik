@@ -31,14 +31,16 @@ Bestimme die Bestandsfunktion $H(t)$.
 
 :::
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-2-tipp-1"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-2-tipp-1"}
 
 - Funktion analysieren: Die gegebene Funktion $g(t)=0,5t^2−3t$ beschreibt die momentane Produktionsrate der Wärme in Megajoule pro Tag.
 - Bedeutung der Variablen: Hierbei ist $t$ die Zeit in Tagen und $g(t)$ die produzierte Wärme pro Tag.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Funktion" id="int-4-2-tipp-2"}
+:::protect{password="int-4-2-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Funktion**
 
 - Bestandsfunktion finden: Um die Gesamtmenge der Wärme zu bestimmen, muss die Funktion $g(t)$ integriert werden. Also die Stammfunktion gefunden werden.
 
@@ -65,9 +67,7 @@ $$
 
 Wobei c die Integrationskonstante ist.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-2-tipp-3"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $c$ kann bestimmt werden, indem die Anfangsbedingung $H(60) = 0$ eingesetzt wird.
 
@@ -84,9 +84,7 @@ c &= -30600
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Bestandsfunktion aufstellen" id="int-4-2-tipp-4"}
+**Bestandsfunktion aufstellen**
 
 - Bestandsfunktion aufstellen: Die Integrationskonstante $c$ ist $-30600$. Die Bestandsfunktion $H(t)$ lautet also:
 
@@ -120,14 +118,16 @@ Bestimme die Bestandsfunktion $E(t)$.
 
 :::
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-2-tipp-5"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-2-tipp-5"}
 
 - Funktion analysieren: Die gegebene Funktion $f(t)=0,4t^2−2t$ beschreibt die momentane Produktionsrate der elektrischen Energie in Megawattstunden pro Tag.
 - Bedeutung der Variablen: Hierbei ist $t$ die Zeit in Tagen und $f(t)$ die produzierte Energie pro Tag.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Funktion" id="int-4-2-tipp-6"}
+:::protect{password="int-4-2-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Funktion**
 
 - Bestandsfunktion finden: Um die Gesamtmenge der Energie zu bestimmen, muss die Funktion $f(t)$ integriert werden. Also die Stammfunktion gefunden werden.
 
@@ -154,9 +154,7 @@ $$
 
 Wobei $c$ die Integrationskonstante ist.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-2-tipp-7"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $c$ kann bestimmt werden, indem die Anfangsbedingung $E(30) = 0$ eingesetzt wird.
 
@@ -172,9 +170,7 @@ c &= -2700
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Bestandsfunktion aufstellen" id="int-4-2-tipp-8"}
+**Bestandsfunktion aufstellen**
 
 - Bestandsfunktion aufstellen: Die Integrationskonstante $c$ ist $-2700$. Die Bestandsfunktion $E(t)$ lautet also:
 
@@ -208,14 +204,16 @@ Bestimme die Bestandsfunktion $W(t)$.
 
 :::
 
-:::collapsible{title="1. Tipp: Verstehen der Funktion" id="int-4-2-tipp-9"}
+:::collapsible{title="Tipp: Verstehen der Funktion" id="int-4-2-tipp-9"}
 
 - Funktion analysieren: Die gegebene Funktion $p(t)=0,3t^2−1,5t$ beschreibt die momentane Füllrate des Wassers in Litern pro Stunde.
 - Bedeutung der Variablen: Hierbei ist $t$ die Zeit in Stunden und $p(t)$ die gefüllte Wassermenge pro Stunde.
 
 :::
 
-:::collapsible{title="2. Tipp: Integration der Funktion" id="int-4-2-tipp-10"}
+:::protect{password="int-4-2-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+**Integration der Funktion**
 
 - Bestandsfunktion finden: Um die Gesamtmenge des Wassers zu bestimmen, muss die Funktion $p(t)$ integriert werden. Also die Stammfunktion gefunden werden.
 
@@ -242,9 +240,7 @@ $$
 
 Wobei $c$ die Integrationskonstante ist.
 
-:::
-
-:::collapsible{title="3. Tipp: Bestimmung der Integrationskonstante" id="int-4-2-tipp-11"}
+**Bestimmung der Integrationskonstante**
 
 - Anfangsbedingung einsetzen: Die Integrationskonstante $c$ kann bestimmt werden, indem die Anfangsbedingung $W(20) = 0$ eingesetzt wird.
 
@@ -260,9 +256,7 @@ c &= -500
 \end{align*}
 $$
 
-:::
-
-:::collapsible{title="4. Tipp: Bestandsfunktion aufstellen" id="int-4-2-tipp-12"}
+**Bestandsfunktion aufstellen**
 
 - Bestandsfunktion aufstellen: Die Integrationskonstante $c$ ist $-500$. Die Bestandsfunktion $W(t)$ lautet also:
 

@@ -155,3 +155,10 @@ c) Man lässt $n$ immer größer werden und bestimmt den **Grenzwert** der Produ
 Bei der Treppenfunktion oben ist der Graph der Wassermenge aus Strecken zusammengesetzt. Wie sieht er aus, wenn die Zuflussrate wie im Applet durch eine Parabel beschrieben wird? Begründe mit der Steigung.
 
 :::
+
+
+:::protect{password="int-1-3-3" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+Die Zuflussrate ist die **Steigung** des Graphen der Wassermenge. Ist die Rate konstant, ist die Steigung konstant: Es entsteht eine Strecke. Ändert sich die Rate stetig wie bei der Parabel, ändert sich auch die Steigung stetig: Der Graph der Wassermenge ist eine **glatte Kurve**. Sie ist am steilsten, wo die Rate am größten ist ($t = 30$), und wird am Anfang und am Ende flach, weil die Rate dort nahe 0 ist.
+
+:::

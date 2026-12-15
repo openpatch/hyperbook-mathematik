@@ -47,3 +47,11 @@ Verschiebe die Punkte $P_1$ und $P_2$. Dadurch verändert sich die Gerade $g$.
 a) Beschreibe, wie sich die markierte Fläche verändert.
 
 b) Finde eine Lage der Geraden, bei der die beiden Teilflächen gleich groß sind.
+
+:::protect{password="int-5-4-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+a) Je nach Lage der Geraden ändern sich die Schnittstellen und damit die Grenzen der Teilflächen. Liegt die Gerade steiler, werden die eingeschlossenen Flächen größer. Schneidet die Gerade den Graphen nur noch einmal, gibt es keine eingeschlossene Fläche mehr.
+
+b) Zum Beispiel jede Gerade durch den Ursprung, die den Graphen dreimal schneidet, etwa $g(x) = x$ (mit $P_1 = (0|0)$ und $P_2 = (2|2)$). Der Graph von $f(x) = 0{,}125x^3$ ist punktsymmetrisch zum Ursprung, ebenso die Gerade. Deshalb sind beide Teilflächen gleich groß.
+
+:::

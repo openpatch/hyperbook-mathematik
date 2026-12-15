@@ -40,3 +40,17 @@ Untersuche mit GeoGebra die Funktion $f(x) = x^2$ auf dem Intervall $[-1; 3]$.
 a) Berechne Unter- und Obersumme für $n = 5$, $n = 10$ und $n = 100$ und notiere die Werte in einer Tabelle.
 
 b) Der Flächeninhalt unter dem Graphen beträgt genau $\frac{28}{3} \approx 9{,}33$. Beschreibe, wie sich Unter- und Obersumme diesem Wert nähern.
+
+:::protect{password="int-2-3-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft oder sieh auf der Seite Lösungspasswörter nach."}
+
+a)
+
+| $n$ | Untersumme | Obersumme |
+| --- | --- | --- |
+| 5 | 5,76 | 13,73 |
+| 10 | 7,44 | 11,42 |
+| 100 | 9,13 | 9,53 |
+
+b) Die Untersumme wird mit wachsendem $n$ größer, die Obersumme kleiner. Beide nähern sich von unten bzw. oben dem Wert $\frac{28}{3} \approx 9{,}33$.
+
+:::

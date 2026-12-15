@@ -1,0 +1,974 @@
+{
+  "version": 1,
+  "meta": {
+    "id": "prozentuale-aenderungen-training",
+    "title": "Training: Prozentuale Änderungen",
+    "locale": "de",
+    "askConfidence": false,
+    "askReasoning": false,
+    "navigation": "back",
+    "allowSkip": false,
+    "pools": [],
+    "sections": []
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "type": "start-simple",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "title": "Training: Prozentuale Änderungen",
+        "markdown": "Zehn Aufgaben zu Zunahme, Abnahme und Wachstumsfaktor. Bei einem Fehler bekommst du einen Hinweis und einen zweiten Versuch.",
+        "showOutline": false
+      }
+    },
+    {
+      "id": "t1",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Ein Preis steigt um $7\\,\\%$. Wie lautet der Wachstumsfaktor?",
+        "expected": "1,07",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "1,7",
+            "feedback": {
+              "message": "Um 7 % mehr heißt auf 107 %, also 1,07.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "0,07",
+            "feedback": {
+              "message": "Das ist nur die Änderung. Der alte Wert (100 %) kommt dazu.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "0,93",
+            "feedback": {
+              "message": "0,93 gehört zu einer Abnahme um 7 %.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 140
+      }
+    },
+    {
+      "id": "hilfe-t1",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 140
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$100\\,\\% + 7\\,\\% = 107\\,\\% = 1{,}07$"
+      }
+    },
+    {
+      "id": "t2",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Ein Bestand nimmt um $35\\,\\%$ ab. Wie lautet der Wachstumsfaktor?",
+        "expected": "0,65",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "0,35",
+            "feedback": {
+              "message": "0,35 ist die Abnahme. Übrig bleiben 65 %.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "1,35",
+            "feedback": {
+              "message": "1,35 gehört zu einer Zunahme.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 280
+      }
+    },
+    {
+      "id": "hilfe-t2",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 280
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$100\\,\\% - 35\\,\\% = 65\\,\\% = 0{,}65$"
+      }
+    },
+    {
+      "id": "t3",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Eine Jacke kostet $80$ €. Sie wird um $15\\,\\%$ reduziert. Wie viel kostet sie jetzt?",
+        "expected": "68",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "12",
+            "feedback": {
+              "message": "12 € ist der Rabatt. Gesucht ist der neue Preis.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "92",
+            "feedback": {
+              "message": "Reduziert heißt: Der Preis wird kleiner.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 420
+      }
+    },
+    {
+      "id": "hilfe-t3",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 420
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$80 \\text{ €} \\cdot 0{,}85 = 68$ €"
+      }
+    },
+    {
+      "id": "t4",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Ein Preis steigt auf das $1{,}3$-Fache. Um wie viel Prozent ist er gestiegen?",
+        "variant": "single",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "um $30\\,\\%$",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "um $130\\,\\%$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Auf 130 % bedeutet um 30 %.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o3",
+            "markdown": "um $3\\,\\%$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Das wäre der Faktor 1,03.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "um $1{,}3\\,\\%$",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Das wäre der Faktor 1,013.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 560
+      }
+    },
+    {
+      "id": "hilfe-t4",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 560
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$1{,}3 = 130\\,\\%$. Das sind $30\\,\\%$ mehr als $100\\,\\%$."
+      }
+    },
+    {
+      "id": "t5",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Nach einer Erhöhung um $25\\,\\%$ kostet ein Ticket $15$ €. Wie viel kostete es vorher?",
+        "expected": "12",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "11,25",
+            "feedback": {
+              "message": "Du hast 25 % vom neuen Preis abgezogen. Die 25 % beziehen sich auf den alten Preis.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "18,75",
+            "feedback": {
+              "message": "Du hast noch einmal erhöht. Rechne zurück: Teile durch 1,25.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 700
+      }
+    },
+    {
+      "id": "hilfe-t5",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 700
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$15 \\text{ €} : 1{,}25 = 12$ €"
+      }
+    },
+    {
+      "id": "t6",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Die Zahl der Vereinsmitglieder stieg von $240$ auf $276$. Um wie viel Prozent?",
+        "expected": "15",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "36",
+            "feedback": {
+              "message": "36 ist die Zunahme in Mitgliedern, nicht in Prozent.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "13,04",
+            "feedback": {
+              "message": "Der alte Wert 240 ist der Grundwert, nicht 276.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 840
+      }
+    },
+    {
+      "id": "hilfe-t6",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 840
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Zunahme: $36$. $\\dfrac{36}{240} = 0{,}15 = 15\\,\\%$"
+      }
+    },
+    {
+      "id": "t7",
+      "type": "task-yes-no",
+      "data": {
+        "question": "Ein Preis wird erst um $10\\,\\%$ erhöht und dann um $10\\,\\%$ gesenkt. Ist er danach wieder genauso hoch wie am Anfang?",
+        "correctAnswer": false,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 980
+      }
+    },
+    {
+      "id": "hilfe-t7",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 980
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$1{,}1 \\cdot 0{,}9 = 0{,}99$. Der Preis ist danach um $1\\,\\%$ niedriger."
+      }
+    },
+    {
+      "id": "t8",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Ein Preis wird zweimal nacheinander um $10\\,\\%$ erhöht. Um wie viel Prozent ist er insgesamt gestiegen?",
+        "expected": "21",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "20",
+            "feedback": {
+              "message": "Die zweite Erhöhung bezieht sich auf den schon erhöhten Preis. Multipliziere die Faktoren.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1120
+      }
+    },
+    {
+      "id": "hilfe-t8",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1120
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$1{,}1 \\cdot 1{,}1 = 1{,}21$, also um $21\\,\\%$."
+      }
+    },
+    {
+      "id": "t9",
+      "type": "task-numeric",
+      "data": {
+        "instruction": "Ein Handy kostet $238$ € einschließlich $19\\,\\%$ Mehrwertsteuer. Wie viel kostet es ohne Mehrwertsteuer?",
+        "expected": "200",
+        "tolerance": "exact",
+        "decimalSeparator": "both",
+        "allowExpression": false,
+        "valueFeedback": [
+          {
+            "value": "192,78",
+            "feedback": {
+              "message": "Du hast 19 % von 238 € abgezogen. Die 19 % beziehen sich auf den Preis ohne Steuer.",
+              "severity": "warning"
+            }
+          },
+          {
+            "value": "45,22",
+            "feedback": {
+              "message": "Das ist ungefähr die Steuer. Gesucht ist der Preis ohne Steuer.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1260
+      }
+    },
+    {
+      "id": "hilfe-t9",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1260
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "$238 \\text{ €} : 1{,}19 = 200$ €"
+      }
+    },
+    {
+      "id": "t10",
+      "type": "task-choice",
+      "data": {
+        "instruction": "Die Wahlbeteiligung stieg von $40\\,\\%$ auf $50\\,\\%$. Was ist richtig?",
+        "variant": "multiple",
+        "choices": [
+          {
+            "id": "o1",
+            "markdown": "Sie stieg um $10$ Prozentpunkte.",
+            "correct": true
+          },
+          {
+            "id": "o2",
+            "markdown": "Sie stieg um $25\\,\\%$.",
+            "correct": true
+          },
+          {
+            "id": "o3",
+            "markdown": "Sie stieg um $10\\,\\%$.",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Die Differenz 10 gibt man in Prozentpunkten an. In Prozent ist es 10 : 40.",
+              "severity": "warning"
+            }
+          },
+          {
+            "id": "o4",
+            "markdown": "Sie stieg um $50\\,\\%$.",
+            "correct": false,
+            "feedbackWhenChecked": {
+              "message": "Bezugsgröße ist der alte Wert 40 %.",
+              "severity": "warning"
+            }
+          }
+        ],
+        "shuffle": true,
+        "partialCredit": false,
+        "patternFeedback": [],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": false,
+          "showFeedback": true,
+          "allowSkip": false
+        }
+      },
+      "position": {
+        "x": 0,
+        "y": 1400
+      }
+    },
+    {
+      "id": "hilfe-t10",
+      "type": "title-simple",
+      "position": {
+        "x": 360,
+        "y": 1400
+      },
+      "data": {
+        "title": "Tipp",
+        "markdown": "Differenz: $50 - 40 = 10$ Prozentpunkte. Prozentuale Änderung: $\\dfrac{10}{40} = 25\\,\\%$. Es gibt zwei richtige Antworten."
+      }
+    },
+    {
+      "id": "ende",
+      "type": "end-tries",
+      "position": {
+        "x": 0,
+        "y": 1540
+      },
+      "data": {
+        "title": "Geschafft",
+        "markdown": "Schau in der Übersicht nach, was schon gut klappt.",
+        "showBreakdown": true,
+        "showScore": true,
+        "allowReview": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-start-t1",
+      "source": "start",
+      "target": "t1"
+    },
+    {
+      "id": "e-t1-a-falsch",
+      "source": "t1",
+      "target": "hilfe-t1",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t1",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t1-a-zurueck",
+      "source": "hilfe-t1",
+      "target": "t1",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t1"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t1-z-t2",
+      "source": "hilfe-t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t1-z-t2",
+      "source": "t1",
+      "target": "t2"
+    },
+    {
+      "id": "e-t2-a-falsch",
+      "source": "t2",
+      "target": "hilfe-t2",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t2",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t2-a-zurueck",
+      "source": "hilfe-t2",
+      "target": "t2",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t2"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t2-z-t3",
+      "source": "hilfe-t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t2-z-t3",
+      "source": "t2",
+      "target": "t3"
+    },
+    {
+      "id": "e-t3-a-falsch",
+      "source": "t3",
+      "target": "hilfe-t3",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t3",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t3-a-zurueck",
+      "source": "hilfe-t3",
+      "target": "t3",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t3"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t3-z-t4",
+      "source": "hilfe-t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t3-z-t4",
+      "source": "t3",
+      "target": "t4"
+    },
+    {
+      "id": "e-t4-a-falsch",
+      "source": "t4",
+      "target": "hilfe-t4",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t4",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t4-a-zurueck",
+      "source": "hilfe-t4",
+      "target": "t4",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t4"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t4-z-t5",
+      "source": "hilfe-t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t4-z-t5",
+      "source": "t4",
+      "target": "t5"
+    },
+    {
+      "id": "e-t5-a-falsch",
+      "source": "t5",
+      "target": "hilfe-t5",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t5",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t5-a-zurueck",
+      "source": "hilfe-t5",
+      "target": "t5",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t5"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t5-z-t6",
+      "source": "hilfe-t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t5-z-t6",
+      "source": "t5",
+      "target": "t6"
+    },
+    {
+      "id": "e-t6-a-falsch",
+      "source": "t6",
+      "target": "hilfe-t6",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t6",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t6-a-zurueck",
+      "source": "hilfe-t6",
+      "target": "t6",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t6"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t6-z-t7",
+      "source": "hilfe-t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t6-z-t7",
+      "source": "t6",
+      "target": "t7"
+    },
+    {
+      "id": "e-t7-a-falsch",
+      "source": "t7",
+      "target": "hilfe-t7",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t7",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t7-a-zurueck",
+      "source": "hilfe-t7",
+      "target": "t7",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t7"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t7-z-t8",
+      "source": "hilfe-t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t7-z-t8",
+      "source": "t7",
+      "target": "t8"
+    },
+    {
+      "id": "e-t8-a-falsch",
+      "source": "t8",
+      "target": "hilfe-t8",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t8",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t8-a-zurueck",
+      "source": "hilfe-t8",
+      "target": "t8",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t8"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t8-z-t9",
+      "source": "hilfe-t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t8-z-t9",
+      "source": "t8",
+      "target": "t9"
+    },
+    {
+      "id": "e-t9-a-falsch",
+      "source": "t9",
+      "target": "hilfe-t9",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t9",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t9-a-zurueck",
+      "source": "hilfe-t9",
+      "target": "t9",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t9"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t9-z-t10",
+      "source": "hilfe-t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t9-z-t10",
+      "source": "t9",
+      "target": "t10"
+    },
+    {
+      "id": "e-t10-a-falsch",
+      "source": "t10",
+      "target": "hilfe-t10",
+      "label": "noch nicht",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "result",
+          "nodeId": "t10",
+          "path": "state"
+        },
+        "op": "eq",
+        "right": "wrong"
+      }
+    },
+    {
+      "id": "e-hilfe-t10-a-zurueck",
+      "source": "hilfe-t10",
+      "target": "t10",
+      "label": "noch ein Versuch",
+      "condition": {
+        "type": "compare",
+        "left": {
+          "kind": "visits",
+          "nodeId": "t10"
+        },
+        "op": "lt",
+        "right": 2
+      },
+      "resetTarget": "result"
+    },
+    {
+      "id": "e-hilfe-t10-z-ende",
+      "source": "hilfe-t10",
+      "target": "ende"
+    },
+    {
+      "id": "e-t10-z-ende",
+      "source": "t10",
+      "target": "ende"
+    }
+  ]
+}
